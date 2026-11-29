@@ -5,7 +5,7 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-11-28 06:44",
+  "actualizado": "2026-11-29 06:44",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
    "baseDatos": 1795738627047,
@@ -17,36 +17,36 @@
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "28 nov 2026",
-   "diasAcumulados": 27,
+   "corte": "29 nov 2026",
+   "diasAcumulados": 28,
    "total": {
-    "dia": 89,
-    "acum": 2982,
+    "dia": 104,
+    "acum": 3123,
     "meta": 3692,
-    "plan": 3323,
-    "pctProgramado": 90
+    "plan": 3446,
+    "pctProgramado": 93
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 5,
-     "acum": 85,
+     "dia": 3,
+     "acum": 88,
      "meta": 136,
-     "plan": 122
+     "plan": 127
     },
     {
      "nombre": "Supervisores",
-     "dia": 10,
-     "acum": 535,
+     "dia": 36,
+     "acum": 596,
      "meta": 580,
-     "plan": 522
+     "plan": 541
     },
     {
      "nombre": "Operadores",
-     "dia": 74,
-     "acum": 2362,
+     "dia": 65,
+     "acum": 2439,
      "meta": 2976,
-     "plan": 2678
+     "plan": 2778
     }
    ],
    "toleranciaAmarillo": 5
@@ -64,29 +64,29 @@
  },
  "resultados": {
   "dia": {
-   "extraccionSecas": 3727.23,
-   "extraccionHumedas": 3923.4,
-   "planExtraccion": 3981.08,
-   "desarrollo": 28.6,
-   "planDesarrollo": 28.1,
-   "disparos": 8.0,
-   "disparosPlan": 9.0,
+   "extraccionSecas": 3144.71,
+   "extraccionHumedas": 3310.22,
+   "planExtraccion": 4331.3,
+   "desarrollo": 17.9,
+   "planDesarrollo": 26.2,
+   "disparos": 5.0,
+   "disparosPlan": 7.0,
    "rellenoRF": 0.0,
    "rellenoCRF": 0.0,
    "extraccionPendiente": false
   },
   "mes": {
-   "extraccionSecas": 79203.01,
-   "extraccionHumedas": 83371.59,
-   "planExtraccion": 91866.95,
-   "desarrollo": 516.9,
-   "planDesarrollo": 706.6,
+   "extraccionSecas": 90718.63,
+   "extraccionHumedas": 95493.3,
+   "planExtraccion": 103511.36,
+   "desarrollo": 572.7,
+   "planDesarrollo": 787.5,
    "rellenoRF": 549.0,
    "rellenoCRF": 2893.4
   },
-  "corte": "24 nov 2026",
-  "diaReporte": 24,
-  "fuente": "11_Reporte_Noviembre_DesaProd 2026.xlsx · hoja Resumen"
+  "corte": "27 nov 2026",
+  "diaReporte": 27,
+  "fuente": "Reporte_Noviembre_DesaProd 2026.xlsx · hoja Resumen"
  },
  "personal": [
   {
