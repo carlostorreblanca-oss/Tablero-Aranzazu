@@ -5,7 +5,7 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-11-29 06:44",
+  "actualizado": "2026-11-29 17:43",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
    "baseDatos": 1795738627047,
@@ -64,28 +64,28 @@
  },
  "resultados": {
   "dia": {
-   "extraccionSecas": 3144.71,
-   "extraccionHumedas": 3310.22,
-   "planExtraccion": 4331.3,
-   "desarrollo": 17.9,
-   "planDesarrollo": 26.2,
+   "extraccionSecas": 2763.73,
+   "extraccionHumedas": 2909.19,
+   "planExtraccion": 3618.81,
+   "desarrollo": 20.1,
+   "planDesarrollo": 23.8,
    "disparos": 5.0,
-   "disparosPlan": 7.0,
+   "disparosPlan": 6.0,
    "rellenoRF": 0.0,
    "rellenoCRF": 0.0,
    "extraccionPendiente": false
   },
   "mes": {
-   "extraccionSecas": 90718.63,
-   "extraccionHumedas": 95493.3,
-   "planExtraccion": 103511.36,
-   "desarrollo": 572.7,
-   "planDesarrollo": 787.5,
+   "extraccionSecas": 93482.36,
+   "extraccionHumedas": 98402.49,
+   "planExtraccion": 107130.17,
+   "desarrollo": 592.8,
+   "planDesarrollo": 811.3,
    "rellenoRF": 549.0,
    "rellenoCRF": 2893.4
   },
-  "corte": "27 nov 2026",
-  "diaReporte": 27,
+  "corte": "28 nov 2026",
+  "diaReporte": 28,
   "fuente": "Reporte_Noviembre_DesaProd 2026.xlsx · hoja Resumen"
  },
  "personal": [
