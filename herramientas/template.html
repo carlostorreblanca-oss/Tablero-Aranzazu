@@ -618,6 +618,92 @@ button{font:inherit;color:inherit}
 .azp-frase svg{flex:none}
 .slide.azp.on .azp-in>*{animation:csin .8s both}
 .slide.azp.on .azp-in>*:nth-child(2){animation-delay:.12s}.slide.azp.on .azp-in>*:nth-child(3){animation-delay:.24s}.slide.azp.on .azp-in>*:nth-child(4){animation-delay:.36s}.slide.azp.on .azp-in>*:nth-child(5){animation-delay:.48s}
+/* ===== Navidad CoMinVi (1 dic – 6 ene): nieve, guirnalda de luces, árbol animado ===== */
+.nv-capa{position:absolute;inset:0;pointer-events:none;z-index:30;overflow:hidden}
+.nv-copo{position:absolute;top:-24px;left:var(--x);width:var(--w);height:var(--w);border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.95) 0 35%,rgba(255,255,255,0) 70%);opacity:var(--o);animation:nvcae var(--d) linear infinite;animation-delay:var(--dl);will-change:transform}
+.nv-copo.st{opacity:calc(var(--o) * .6);border-radius:0;background:none;width:auto;height:auto;color:#fff;font:400 var(--w)/1 var(--f-body)}
+@keyframes nvcae{0%{transform:translate3d(0,0,0) rotate(0)}25%{transform:translate3d(var(--s),280px,0) rotate(90deg)}50%{transform:translate3d(0,560px,0) rotate(180deg)}75%{transform:translate3d(calc(var(--s) * -1),840px,0) rotate(270deg)}100%{transform:translate3d(0,1120px,0) rotate(360deg)}}
+.nv-guir{position:absolute;left:0;top:104px;width:1920px;height:34px;overflow:visible}
+.nv-guir .cable{fill:none;stroke:#0B2B1A;stroke-width:3}
+.nv-guir .fase{animation:nvfoco 1.6s ease-in-out infinite;animation-delay:var(--dl)}
+@keyframes nvfoco{0%,100%{opacity:1}50%{opacity:.35}}
+.nv-fugaz{position:absolute;top:30px;left:-200px;width:180px;height:2px;background:linear-gradient(90deg,rgba(255,255,255,0),#FFF6D6);border-radius:2px;transform:rotate(-12deg);animation:nvfug 16s linear infinite;animation-delay:4s;opacity:0}
+.nv-fugaz::after{content:"";position:absolute;right:-4px;top:-3px;width:8px;height:8px;border-radius:50%;background:#FFF6D6;box-shadow:0 0 12px 4px rgba(233,196,106,.9)}
+@keyframes nvfug{0%{opacity:0;transform:translate3d(0,0,0) rotate(-12deg)}2%{opacity:1}10%{opacity:1;transform:translate3d(2300px,-60px,0) rotate(-12deg)}11%,100%{opacity:0;transform:translate3d(2300px,-60px,0) rotate(-12deg)}}
+.chip.theme.nv{border-color:#E9C46A;background:linear-gradient(90deg,rgba(200,30,45,.32),rgba(15,107,58,.32));box-shadow:0 0 18px rgba(233,196,106,.35)}
+.chip.theme.nv .ico{color:#E9C46A;animation:nvgiro 3s ease-in-out infinite}
+@keyframes nvgiro{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg) scale(1.1)}}
+/* Portadas */
+.slide.nvp{background:radial-gradient(55% 70% at 78% 40%,rgba(233,196,106,.20),transparent 70%),radial-gradient(60% 60% at 0% 100%,rgba(200,30,45,.30),transparent 70%),linear-gradient(160deg,#0E3B26 0%,#072114 60%,#04150C 100%);color:#FFF8EA;overflow:hidden}
+.slide.nvp::after{display:none}
+.nvp-bokeh{position:absolute;inset:0;pointer-events:none}
+.nvp-bokeh i{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--w);border-radius:50%;background:radial-gradient(circle,var(--c) 0,transparent 70%);opacity:.0;animation:nvbok var(--d) ease-in-out infinite;animation-delay:var(--dl)}
+@keyframes nvbok{0%,100%{opacity:0;transform:scale(.6)}50%{opacity:.55;transform:scale(1)}}
+.nvp-in{position:absolute;inset:40px 40px 32px;display:grid;z-index:2}
+.nvp-kick{justify-self:start;display:inline-flex;align-items:center;gap:8px;font:800 15px/1 var(--f-body);letter-spacing:.18em;text-transform:uppercase;color:#3A0A10;background:linear-gradient(90deg,#F6DE9A,#E9C46A);padding:9px 16px;border-radius:99px}
+.nvp-h{margin:0;padding-top:.08em;font:900 92px/.92 var(--f-display);text-transform:uppercase;letter-spacing:.01em;background:linear-gradient(100deg,#FFFFFF 0%,#F6DE9A 45%,#E9C46A 70%,#FFFFFF 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 20px rgba(0,0,0,.45));animation:nvbrillo 6s linear infinite}
+@keyframes nvbrillo{from{background-position:120% 0}to{background-position:-100% 0}}
+.nvp-h2{margin:0;font:800 44px/1 var(--f-display);text-transform:uppercase;letter-spacing:.02em;color:#fff}
+.nvp-h2 span{color:#E9C46A}
+.nvp p{margin:0;font:500 22px/1.38 var(--f-body);color:rgba(255,248,234,.92)}
+.nvp p b{color:#F6DE9A}
+/* Portada 1 */
+.nvp1 .nvp-in{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);column-gap:16px}
+.nvp1 .izq{display:grid;grid-template-columns:minmax(0,1fr);align-content:center;row-gap:18px;min-width:0}
+.nvp-cuenta{display:flex;align-items:center;gap:18px;padding:14px 20px;border-radius:16px;background:rgba(4,21,12,.7);border:1px solid rgba(233,196,106,.45);justify-self:start}
+.nvp-cuenta b{font:900 88px/.8 var(--f-display);color:#E9C46A;font-variant-numeric:tabular-nums;animation:nvlatido 2s ease-in-out infinite}
+@keyframes nvlatido{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+.nvp-cuenta span{font:700 24px/1.12 var(--f-display);text-transform:uppercase;letter-spacing:.05em}
+.nvp-cuenta span small{display:block;font:600 16px/1.2 var(--f-body);letter-spacing:.02em;text-transform:none;color:rgba(255,248,234,.75);margin-top:4px}
+.nvp-firma{font:700 30px/1 'Caveat',cursive;color:#F6DE9A;white-space:nowrap}
+.nvp1 .der{position:relative;display:grid;place-items:center;min-height:0}
+.nv-arbol{width:100%;max-width:420px;max-height:100%;overflow:visible}
+.nv-arbol .estrella{transform-box:fill-box;transform-origin:50% 50%;animation:nvestrella 3s ease-in-out infinite}
+@keyframes nvestrella{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.15) rotate(10deg)}}
+.nv-arbol .rayos{transform-box:fill-box;transform-origin:50% 50%;animation:nvrayos 14s linear infinite}
+@keyframes nvrayos{to{transform:rotate(360deg)}}
+.nv-arbol .esfera{animation:nvfoco 1.8s ease-in-out infinite;animation-delay:var(--dl)}
+.nv-arbol .guir{stroke-dasharray:10 9;animation:nvguir 2.4s linear infinite}
+@keyframes nvguir{to{stroke-dashoffset:-38}}
+.nv-arbol .regalo{transform-box:fill-box;transform-origin:50% 100%;animation:nvbrinco 2.6s ease-in-out infinite}
+.nv-arbol .regalo.b{animation-delay:1.3s}
+@keyframes nvbrinco{0%,70%,100%{transform:translateY(0)}78%{transform:translateY(-14px) rotate(-4deg)}86%{transform:translateY(0)}92%{transform:translateY(-5px)}}
+.nv-arbol .gorro{transform-box:fill-box;transform-origin:20% 100%;animation:nvgorro 3.2s ease-in-out infinite}
+@keyframes nvgorro{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(6deg)}}
+.nv-arbol .haz{animation:azhaz 2.2s ease-in-out infinite alternate}
+/* Portada 2 */
+.nvp2 .nvp-in{grid-template-rows:auto minmax(0,1fr) auto;row-gap:18px}
+.nvp-cards{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:16px;min-height:0}
+.nvp-c{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:18px;align-items:center;padding:16px 20px 16px 24px;border-radius:14px;background:linear-gradient(160deg,rgba(17,64,40,.92),rgba(6,33,19,.92));border:1px solid rgba(233,196,106,.3);overflow:hidden}
+.nvp-c::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:repeating-linear-gradient(180deg,#C81E2D 0 12px,#FFF8EA 12px 24px)}
+.nvp-c .n{width:70px;height:70px;border-radius:14px;display:grid;place-items:center;background:rgba(233,196,106,.16);color:#E9C46A;border:1px solid rgba(233,196,106,.4)}
+.nvp-c b{display:block;font:800 32px/1.02 var(--f-display);text-transform:uppercase;letter-spacing:.02em;color:#fff;margin-bottom:6px}
+.nvp-c span{font:500 20px/1.3 var(--f-body);color:rgba(255,248,234,.9)}
+.slide.nvp.on .nvp-c{animation:azin .7s cubic-bezier(.2,.8,.25,1.1) both}
+.slide.nvp.on .nvp-c:nth-child(2){animation-delay:.15s}.slide.nvp.on .nvp-c:nth-child(3){animation-delay:.3s}.slide.nvp.on .nvp-c:nth-child(4){animation-delay:.45s}
+.nvp-frase{display:flex;align-items:center;gap:14px;padding:14px 20px;border-radius:12px;background:linear-gradient(90deg,#9F1239,#C81E2D 55%,#9F1239);color:#fff;font:700 23px/1.25 var(--f-body);animation:nvfr 3s ease-in-out infinite}
+.nvp-frase .ico{color:#F6DE9A;flex:none}
+@keyframes nvfr{0%,100%{box-shadow:0 0 0 rgba(233,196,106,0)}50%{box-shadow:0 0 30px rgba(233,196,106,.55)}}
+/* Portada 3 */
+.nvp3 .nvp-in{grid-template-rows:auto minmax(0,1fr) auto;row-gap:18px}
+.nvp-fechas{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:14px;min-height:0}
+.nvp-f{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:14px;align-items:center;padding:12px 14px;border-radius:14px;background:rgba(6,33,19,.82);border:1px solid rgba(233,196,106,.28)}
+.nvp-f .d{display:grid;justify-items:center;width:74px;padding:8px 0;border-radius:10px;background:linear-gradient(160deg,#C81E2D,#7F1020);color:#fff;box-shadow:inset 0 -4px 0 rgba(0,0,0,.2)}
+.nvp-f .d b{font:900 40px/.85 var(--f-display)}.nvp-f .d small{font:800 13px/1 var(--f-body);letter-spacing:.14em;margin-top:3px}
+.nvp-f .t{font:700 22px/1.1 var(--f-display);text-transform:uppercase;letter-spacing:.03em;color:#fff}
+.nvp-f em{display:block;font:800 13px/1 var(--f-body);font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:#E9C46A;margin-top:7px}
+.nvp-f.ya>*{opacity:.45}
+.nvp-f.hoy{border-color:#E9C46A;background:rgba(80,60,10,.55);box-shadow:0 0 0 2px rgba(233,196,106,.4),0 0 26px rgba(233,196,106,.45)}
+.nvp-f.hoy .d{background:linear-gradient(160deg,#F6DE9A,#E9C46A);color:#3A0A10}
+.slide.nvp.on .nvp-f{animation:azin .6s cubic-bezier(.2,.8,.25,1.1) both}
+.slide.nvp.on .nvp-f:nth-child(2){animation-delay:.1s}.slide.nvp.on .nvp-f:nth-child(3){animation-delay:.2s}.slide.nvp.on .nvp-f:nth-child(4){animation-delay:.3s}.slide.nvp.on .nvp-f:nth-child(5){animation-delay:.4s}.slide.nvp.on .nvp-f:nth-child(6){animation-delay:.5s}
+.nvp-nota{font:600 19px/1.3 var(--f-body);color:rgba(255,248,234,.85);display:flex;gap:10px;align-items:center}
+.nvp-nota .ico{color:#E9C46A}
+.slide.nvp.on .nvp-in>*{animation:csin .8s both}
+.slide.nvp.on .nvp-in>*:nth-child(2){animation-delay:.12s}.slide.nvp.on .nvp-in>*:nth-child(3){animation-delay:.24s}
+.slide.nvp:not(.on) *{animation-play-state:paused!important}
+.slide.nvp:not(.on) .nvp-bokeh{display:none}
+@media (prefers-reduced-motion:reduce){.nv-capa,.nvp-bokeh{display:none}}
 /* ===== Mensaje de nuestro Presidente (Código de Conducta) ===== */
 .slide.mp{overflow:hidden;color:#F8FAFC;background:radial-gradient(70% 80% at 100% 0%,var(--acc-glow),transparent 60%),radial-gradient(60% 70% at 0% 100%,var(--deep-soft),transparent 70%),linear-gradient(155deg,var(--t-surf2) 0%,var(--t-bg) 70%)}
 .slide.mp::after{display:none}
@@ -748,6 +834,7 @@ const ICONS = {
   flower:'<circle cx="12" cy="12" r="3"/><path d="M12 16.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 1 1 12 7.5a4.5 4.5 0 1 1 4.5 4.5 4.5 4.5 0 1 1-4.5 4.5"/><path d="M12 7.5V9"/><path d="M7.5 12H9"/><path d="M16.5 12H15"/><path d="M12 16.5V15"/><path d="m8 8 1.88 1.88"/><path d="M14.12 9.88 16 8"/><path d="m8 16 1.88-1.88"/><path d="M14.12 14.12 16 16"/>',
   gift:'<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/>',
   flame:'<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>',
+  tree:'<path d="M12 2 6.5 9H9l-4 6h3.5L5 20h14l-3.5-5H19l-4-6h2.5Z"/><path d="M12 20v2"/>',
   gem:'<path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/>',
   ribbon:'<path d="M12 11.22C11 9.997 10 9 10 8a2 2 0 0 1 4 0c0 1-.998 2.002-2.01 3.22"/><path d="m12 18 2.57-3.5"/><path d="M6.243 9.016a7 7 0 0 1 11.507-.009"/><path d="M9.35 14.53 12 11.22"/><path d="M9.35 14.53C7.728 12.246 6 10.221 6 7a6 5 0 0 1 12 0c-.005 3.22-1.778 5.235-3.43 7.5l3.557 4.527a1 1 0 0 1-.203 1.43l-1.894 1.36a1 1 0 0 1-1.384-.215L12 18l-2.679 3.593a1 1 0 0 1-1.39.213l-1.865-1.353a1 1 0 0 1-.203-1.422z"/>',
   skull:'<circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><path d="M8 20v2h8v-2"/><path d="m12.5 17-.5-1-.5 1h1z"/><path d="M16 20a2 2 0 0 0 1.56-3.25 8 8 0 1 0-11.12 0A2 2 0 0 0 8 20"/>',
@@ -896,7 +983,7 @@ function Header({ meta, theme, pantalla, clima }) {
       <div className="unit"><b>${meta.unidad}</b><small>${meta.ubicacion}</small></div>
     </div>
     <div className="hdr-mid">
-      ${theme.id !== 'core' && html`<span className=${'chip theme' + (theme.id === 'muertos' ? ' dm' : theme.id === 'novazul' ? ' az' : '')}><${Icon} name=${theme.icon} size=${22}/>${theme.nombre}</span>`}
+      ${theme.id !== 'core' && html`<span className=${'chip theme' + (theme.id === 'muertos' ? ' dm' : theme.id === 'novazul' ? ' az' : theme.id === 'navidad' ? ' nv' : '')}><${Icon} name=${theme.icon} size=${22}/>${theme.nombre}</span>`}
       <${Weather} clima=${clima} p=${p}/>
       ${meta.esDemo && html`<span className="chip demo"><${Icon} name="alert" size=${18}/>${meta.demoTexto || 'Datos de ejemplo'}</span>`}
     </div>
@@ -1231,6 +1318,141 @@ const AZ_AVISOS = today => {
   return out;
 };
 
+/* ===== Navidad CoMinVi (1 dic 00:00 – 6 ene 23:59, hora del centro de México) ===== */
+function enNavidad(t) { return t.m === 12 || (t.m === 1 && t.d <= 6); }
+const NV_TEMA = { id:'navidad', nombre:'Felices Fiestas', meses:'1 dic – 6 ene', icon:'tree', months:[],
+  acc:'#E9C46A', acc2:'#E5484D', deep:'#0F6B3A', inkL:'#0F6B3A', bg:'#071A10', surf:'#0D2618', surf2:'#12311F', line:'#24503A',
+  stripe:'repeating-linear-gradient(90deg,#C81E2D 0 28px,#E9C46A 28px 40px,#0F6B3A 40px 68px,#E9C46A 68px 80px)' };
+/* Fase de la temporada: título de la portada y cuenta regresiva */
+function nvFase(t) {
+  const anio = t.m === 12 ? t.y + 1 : t.y, d = t.d;
+  const dias = (m, dd, y) => Math.round((utc(y, m, dd) - utc(t.y, t.m, t.d)) / DAY);
+  if (t.m === 12 && d < 24) return { h: '¡Feliz Navidad!', n: dias(12, 25, t.y), u: 'para Navidad', s: 'Nochebuena: 24 de diciembre' };
+  if (t.m === 12 && d === 24) return { h: '¡Hoy es Nochebuena!', n: null, u: 'Mañana es Navidad', s: 'Disfruta en familia y con responsabilidad' };
+  if (t.m === 12 && d === 25) return { h: '¡Feliz Navidad!', n: null, u: 'Hoy es Navidad', s: 'Paz, salud y unión para tu familia' };
+  if (t.m === 12 && d < 31) return { h: `¡Próspero ${anio}!`, n: dias(1, 1, anio), u: `para el ${anio}`, s: 'Cerramos el año con cero incidentes' };
+  if (t.m === 12) return { h: '¡Feliz Año Nuevo!', n: null, u: 'Hoy despedimos el año', s: `Mañana arrancamos el ${anio} con nuevas metas` };
+  if (d === 1) return { h: `¡Feliz Año ${t.y}!`, n: null, u: 'Arrancamos con nuevas metas', s: 'Que sea un año seguro para todos' };
+  if (d < 6) return { h: `¡Feliz ${t.y}!`, n: dias(1, 6, t.y), u: 'para el Día de Reyes', s: '6 de enero: rosca y convivencia' };
+  return { h: '¡Feliz Día de Reyes!', n: null, u: 'Hoy es 6 de enero', s: 'Comparte la rosca con tu equipo' };
+}
+const NV_COLORES = ['#E5484D', '#E9C46A', '#34D399', '#FFF8EA', '#60A5FA'];
+/* Guirnalda de luces bajo el encabezado */
+const NV_GUIR = (() => {
+  const W = 1920, n = 12, ancho = W / n, caida = 18, focos = [];
+  let d = 'M0 2';
+  for (let k = 0; k < n; k++) {
+    const x0 = k * ancho;
+    d += ` Q${x0 + ancho / 2} ${2 + caida * 2} ${x0 + ancho} 2`;
+    for (let j = 1; j <= 4; j++) { const t = j / 5; focos.push({ x: x0 + ancho * t, y: 2 + 2 * caida * 2 * t * (1 - t) + 6, c: NV_COLORES[(k * 4 + j) % 5], dl: (((k * 4 + j) * 0.37) % 1.6).toFixed(2) }); }
+  }
+  const fase = q => focos.filter((_, k) => k % 4 === q);
+  const casq = focos.map(f => `<rect x="${(f.x - 2.5).toFixed(1)}" y="${(f.y - 9).toFixed(1)}" width="5" height="5" rx="1" fill="#2B3A2F"/>`).join('');
+  return `<svg class="nv-guir" viewBox="0 0 1920 34" xmlns="http://www.w3.org/2000/svg"><path class="cable" d="${d}"/>${casq}${[0, 1, 2, 3].map(q => `<g class="fase" style="--dl:-${(q * 0.4).toFixed(1)}s">${fase(q).map(f => `<circle cx="${f.x.toFixed(1)}" cy="${f.y.toFixed(1)}" r="10" fill="${f.c}" opacity=".28"/><ellipse cx="${f.x.toFixed(1)}" cy="${f.y.toFixed(1)}" rx="4.5" ry="6" fill="${f.c}"/>`).join('')}</g>`).join('')}</svg>`;
+})();
+const NV_COPOS = Array.from({ length: 26 }, (_, k) => ({
+  x: ((k * 57.3 + 11) % 99).toFixed(1) + '%', w: (k % 5 === 0 ? 18 : 4 + (k * 3) % 7) + 'px', o: (0.35 + (k % 4) * 0.12).toFixed(2),
+  d: (16 + (k * 7) % 14) + 's', dl: '-' + ((k * 3.7) % 28).toFixed(1) + 's', s: (20 + (k * 11) % 40) + 'px', st: k % 5 === 0
+}));
+function NavidadCapa() {
+  return html`<div className="nv-capa" aria-hidden="true">
+    ${NV_COPOS.map((f, k) => html`<span key=${'c' + k} className=${'nv-copo' + (f.st ? ' st' : '')} style=${{ '--x': f.x, '--w': f.w, '--o': f.o, '--d': f.d, '--dl': f.dl, '--s': f.s }}>${f.st ? '❄' : ''}</span>`)}
+    <div dangerouslySetInnerHTML=${{ __html: NV_GUIR }}></div>
+    <span className="nv-fugaz"></span>
+  </div>`;
+}
+/* Árbol navideño con casco minero (ilustración original) */
+const NV_ESFERAS = [[180,118],[214,132],[150,146],[196,170],[126,196],[236,190],[164,214],[208,222],[110,250],[256,246],[150,262],[196,268],[240,284],[96,300],[130,306],[176,310],[222,318],[268,304]];
+const NV_ARBOL = `<svg class="nv-arbol" viewBox="0 0 400 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Árbol de Navidad con regalos y casco minero">
+  <defs><linearGradient id="nvpino" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2FA36B"/><stop offset="1" stop-color="#0B4D2C"/></linearGradient>
+  <radialGradient id="nvluz" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="rgba(255,236,170,.9)"/><stop offset="1" stop-color="rgba(255,236,170,0)"/></radialGradient>
+  <linearGradient id="nvcasco" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD84D"/><stop offset="1" stop-color="#F2A900"/></linearGradient></defs>
+  <ellipse cx="200" cy="404" rx="190" ry="22" fill="rgba(255,255,255,.85)"/>
+  <g class="rayos"><circle cx="180" cy="46" r="62" fill="url(#nvluz)"/>${Array.from({ length: 12 }, (_, k) => `<rect x="178" y="-14" width="4" height="34" rx="2" fill="rgba(255,236,170,.55)" transform="rotate(${k * 30} 180 46)"/>`).join('')}</g>
+  <rect x="166" y="344" width="28" height="44" rx="4" fill="#6B3E1E"/>
+  <path d="M180 64 L110 158 H250 Z" fill="url(#nvpino)"/>
+  <path d="M180 112 L84 240 H276 Z" fill="url(#nvpino)"/>
+  <path d="M180 176 L52 350 H308 Z" fill="url(#nvpino)"/>
+  <path class="guir" d="M128 150 Q184 172 238 142" fill="none" stroke="#E9C46A" stroke-width="4" stroke-linecap="round"/>
+  <path class="guir" d="M104 230 Q184 262 260 214" fill="none" stroke="#E9C46A" stroke-width="4" stroke-linecap="round"/>
+  <path class="guir" d="M76 332 Q186 366 290 300" fill="none" stroke="#E9C46A" stroke-width="4" stroke-linecap="round"/>
+  ${[0, 1, 2].map(q => `<g class="esfera" style="--dl:-${(q * 0.6).toFixed(1)}s">${NV_ESFERAS.map(([x, y], k) => k % 3 === q ? `<circle cx="${x}" cy="${y}" r="${k % 3 ? 7 : 9}" fill="${NV_COLORES[k % 5]}"/>` : '').join('')}</g>`).join('')}
+  <path class="estrella" d="M180 18 L189 39 L212 41 L194 56 L200 78 L180 66 L160 78 L166 56 L148 41 L171 39 Z" fill="#F6DE9A" stroke="#E9C46A" stroke-width="2"/>
+  <g class="regalo"><rect x="40" y="350" width="62" height="50" rx="4" fill="#C81E2D"/><rect x="66" y="350" width="10" height="50" fill="#E9C46A"/><rect x="36" y="342" width="70" height="14" rx="3" fill="#E5484D"/><path d="M71 342 C58 326 46 332 56 342 M71 342 C84 326 96 332 86 342" fill="none" stroke="#E9C46A" stroke-width="5" stroke-linecap="round"/></g>
+  <g class="regalo b"><rect x="214" y="366" width="48" height="36" rx="4" fill="#1D6FB8"/><rect x="233" y="366" width="9" height="36" fill="#FFF8EA"/><rect x="210" y="358" width="56" height="12" rx="3" fill="#3B8FD9"/></g>
+  <g transform="translate(276 334)">
+    <path class="haz" d="M54 26 L124 4 L124 52 Z" fill="rgba(255,250,200,.45)"/>
+    <ellipse cx="44" cy="62" rx="56" ry="9" fill="#C98A00"/>
+    <path d="M2 60 C2 24 20 8 44 8 C68 8 86 24 86 60 Z" fill="url(#nvcasco)"/>
+    <rect x="36" y="22" width="18" height="16" rx="4" fill="#1E293B"/><circle cx="45" cy="30" r="5" fill="#FFF7C2"/>
+    <g class="gorro"><path d="M10 22 C18 -4 50 -16 72 -2 C84 6 92 18 98 30 L84 30 C78 18 70 12 62 14 C46 16 30 20 10 22 Z" fill="#C81E2D"/><rect x="4" y="16" width="62" height="12" rx="6" fill="#FFF8EA" transform="rotate(-8 4 16)"/><circle cx="96" cy="34" r="9" fill="#FFF8EA"/></g>
+  </g>
+</svg>`;
+const NV_BOKEH = Array.from({ length: 10 }, (_, k) => ({ x: ((k * 37 + 7) % 92) + '%', y: ((k * 53 + 13) % 85) + '%', w: (60 + (k * 23) % 90) + 'px', c: ['rgba(233,196,106,.8)', 'rgba(229,72,77,.7)', 'rgba(255,248,234,.6)'][k % 3], d: (5 + k % 4) + 's', dl: '-' + (k * 1.3).toFixed(1) + 's' }));
+function nvFalta(today, m, d) {
+  const y = today.m === 12 && m === 1 ? today.y + 1 : today.m === 1 && m === 12 ? today.y - 1 : today.y;
+  const dd = Math.round((utc(y, m, d) - utc(today.y, today.m, today.d)) / DAY);
+  return { dd, txt: dd === 0 ? 'Hoy' : dd === 1 ? 'Mañana' : dd > 1 ? `Faltan ${dd} días` : 'Ya pasó' };
+}
+const NV_FECHAS = [
+  { m: 12, d: 12, mes: 'DIC', t: 'Virgen de Guadalupe' },
+  { m: 12, d: 16, hasta: 24, mes: 'DIC', t: 'Posadas' },
+  { m: 12, d: 24, mes: 'DIC', t: 'Nochebuena' },
+  { m: 12, d: 25, mes: 'DIC', t: 'Navidad' },
+  { m: 12, d: 31, mes: 'DIC', t: 'Fin de año' },
+  { m: 1, d: 6, mes: 'ENE', t: 'Día de Reyes' },
+];
+const NV_PUNTOS = [
+  { i: 'truck', t: 'Si tomas, no manejes', x: 'En posadas y cenas designa a un conductor o pide un taxi.' },
+  { i: 'moon', t: 'Llega descansado', x: 'Duerme 7 a 8 horas antes de tu turno. La fatiga también es un riesgo.' },
+  { i: 'flame', t: 'Sin pirotecnia', x: 'Evita quemaduras y lesiones en manos y ojos. Cuida a los niños.' },
+  { i: 'shield', t: 'En carretera', x: 'Cinturón siempre, velocidad moderada y cero celular al volante.' },
+];
+function PortadaNavidad({ cls, pag, today }) {
+  const f = nvFase(today);
+  const bokeh = html`<div className="nvp-bokeh">${NV_BOKEH.map((b, k) => html`<i key=${'b' + k} style=${{ '--x': b.x, '--y': b.y, '--w': b.w, '--c': b.c, '--d': b.d, '--dl': b.dl }}></i>`)}</div>`;
+  return html`<div className=${cls + ' nvp nvp' + (pag + 1)}>
+    ${bokeh}
+    ${pag === 0 && html`<div className="nvp-in">
+      <div className="izq">
+        <span className="nvp-kick"><${Icon} name="tree" size=${16}/>Temporada navideña</span>
+        <h2 className="nvp-h">${f.h}</h2>
+        ${f.n != null
+          ? html`<div className="nvp-cuenta"><b>${f.n}</b><span>${f.n === 1 ? 'día' : 'días'} ${f.u}<small>${f.s}</small></span></div>`
+          : html`<div className="nvp-cuenta"><span>${f.u}<small>${f.s}</small></span></div>`}
+        <p>Gracias por un año de <b>trabajo seguro y en equipo</b>. Que estas fiestas lleguen con paz, salud y unión para ti y tu familia.</p>
+        <div className="nvp-firma">— Familia CoMinVi</div>
+      </div>
+      <div className="der" dangerouslySetInnerHTML=${{ __html: NV_ARBOL }}></div>
+    </div>`}
+    ${pag === 1 && html`<div className="nvp-in">
+      <h3 className="nvp-h2">El mejor regalo es <span>volver a casa</span></h3>
+      <div className="nvp-cards">${NV_PUNTOS.map((q, j) => html`<div className="nvp-c" key=${'c' + j}><div className="n"><${Icon} name=${q.i} size=${32}/></div><div><b>${q.t}</b><span>${q.x}</span></div></div>`)}</div>
+      <div className="nvp-frase"><${Icon} name="heart" size=${28}/>Tu familia te espera: celebremos con cero incidentes en estas fiestas.</div>
+    </div>`}
+    ${pag === 2 && html`<div className="nvp-in">
+      <h3 className="nvp-h2">Fechas de la <span>temporada</span></h3>
+      <div className="nvp-fechas">${NV_FECHAS.map((q, j) => {
+        const a = nvFalta(today, q.m, q.d), b = q.hasta ? nvFalta(today, q.m, q.hasta) : a;
+        const hoy = a.dd <= 0 && b.dd >= 0, ya = b.dd < 0;
+        const txt = hoy ? (q.hasta && a.dd < 0 ? 'Hoy hay posada' : 'Hoy') : ya ? 'Ya pasó' : a.txt;
+        return html`<div className=${'nvp-f' + (hoy ? ' hoy' : ya ? ' ya' : '')} key=${'f' + j}><div className="d"><b>${q.d}</b><small>${q.mes}</small></div><div><div className="t">${q.t}</div><em>${q.hasta && !ya ? `16 al 24 · ${txt}` : txt}</em></div></div>`;
+      })}</div>
+      <div className="nvp-nota"><${Icon} name="star" size=${22}/>Celebra con responsabilidad: tu seguridad y la de tu familia son lo primero.</div>
+    </div>`}
+  </div>`;
+}
+const NV_AVISOS = today => {
+  const f = nvFase(today), out = [];
+  if (f.n != null) out.push(`${f.h} Faltan ${f.n} ${f.n === 1 ? 'día' : 'días'} ${f.u}`);
+  else out.push(`${f.h} ${f.u}`);
+  out.push('Felices fiestas de parte de toda la familia CoMinVi · Unidad Aranzazu');
+  out.push('El mejor regalo es volver a casa: si tomas, no manejes');
+  out.push('Llega descansado a tu turno: la fatiga también es un riesgo');
+  out.push('Evita la pirotecnia: protege tus manos, tus ojos y a los niños');
+  return out;
+};
+
 /* ===== Mensaje de nuestro Presidente (Código de Conducta) ===== */
 /* Se muestra al inicio del carrusel entre MP_DESDE y MP_HASTA (AAAA-MM-DD, hora del centro de México) */
 const MP_DESDE = '2026-11-07', MP_HASTA = '2026-12-31';
@@ -1271,11 +1493,11 @@ function MensajePresidente({ cls, pag }) {
 }
 
 function Carousel({ items, interval, portada, today, presidente, hombre }) {
-  const slides = useMemo(() => (hombre ? [{ tipo: 'hombre', key: 'dh-portada', e: {} }] : []).concat(presidente ? [0, 1].map(q => ({ tipo: 'pres', pag: q, key: 'mp-' + q, e: {} })) : []).concat(portada === 'muertos' ? [{ tipo: 'muertos', key: 'dm-portada', e: {} }] : portada === 'azul' ? [0, 1, 2].map(q => ({ tipo: 'azul', pag: q, key: 'az-' + q, e: {} })) : []).concat(armarDiapositivas(items)), [items, portada, presidente, hombre]);
+  const slides = useMemo(() => (hombre ? [{ tipo: 'hombre', key: 'dh-portada', e: {} }] : []).concat(presidente ? [0, 1].map(q => ({ tipo: 'pres', pag: q, key: 'mp-' + q, e: {} })) : []).concat(portada === 'muertos' ? [{ tipo: 'muertos', key: 'dm-portada', e: {} }] : portada === 'azul' ? [0, 1, 2].map(q => ({ tipo: 'azul', pag: q, key: 'az-' + q, e: {} })) : portada === 'navidad' ? [0, 1, 2].map(q => ({ tipo: 'navidad', pag: q, key: 'nv-' + q, e: {} })) : []).concat(armarDiapositivas(items)), [items, portada, presidente, hombre]);
   const [i, setI] = useState(0);
   const prev = useRef(-1);
   const n = slides.length;
-  const dur = s => (s && s.tipo === 'hombre' ? Math.round(interval * 2) : s && s.tipo === 'scrap' ? Math.round(interval * 1.8) : s && s.tipo === 'muertos' ? Math.round(interval * 2) : s && s.tipo === 'azul' ? Math.round(interval * 1.4) : s && s.tipo === 'pres' ? Math.round(interval * (s.pag ? 3 : 1.6)) : interval);
+  const dur = s => (s && s.tipo === 'hombre' ? Math.round(interval * 2) : s && s.tipo === 'scrap' ? Math.round(interval * 1.8) : s && s.tipo === 'muertos' ? Math.round(interval * 2) : s && s.tipo === 'azul' ? Math.round(interval * 1.4) : s && s.tipo === 'navidad' ? Math.round(interval * (s.pag ? 1.5 : 1.8)) : s && s.tipo === 'pres' ? Math.round(interval * (s.pag ? 3 : 1.6)) : interval);
   useEffect(() => { if (i >= n) setI(0); }, [n]);
   useEffect(() => {
     if (n < 2) return;
@@ -1291,6 +1513,7 @@ function Carousel({ items, interval, portada, today, presidente, hombre }) {
       const e = s.e;
       const ic = CAT_ICON[e.categoria] || 'camera';
       if (s.tipo === 'pres') return html`<${MensajePresidente} key=${s.key} pag=${s.pag} cls=${'slide' + (k === cur ? ' on' : k === prev.current ? ' prev' : '')}/>`;
+      if (s.tipo === 'navidad') return html`<${PortadaNavidad} key=${s.key} pag=${s.pag} today=${today} cls=${'slide' + (k === cur ? ' on' : k === prev.current ? ' prev' : '')}/>`;
       if (s.tipo === 'azul') return html`<${PortadaAzul} key=${s.key} pag=${s.pag} today=${today} cls=${'slide' + (k === cur ? ' on' : k === prev.current ? ' prev' : '')}/>`;
       if (s.tipo === 'hombre') return html`<${PortadaHombre} key=${s.key} cls=${'slide' + (k === cur ? ' on' : k === prev.current ? ' prev' : '')}/>`;
       if (s.tipo === 'muertos') return html`<${PortadaMuertos} key=${s.key} cls=${'slide' + (k === cur ? ' on' : k === prev.current ? ' prev' : '')}/>`;
@@ -1553,6 +1776,9 @@ function Capacitacion({ cap, today, fin }) {
 /* =====================================================================
    APP
    ===================================================================== */
+/* Prueba: ?fecha=AAAA-MM-DD simula ese día (solo en esa pantalla) para revisar temas antes de su fecha */
+const FECHA_PRUEBA = (() => { try { const m = /[?&]fecha=(\d{4})-(\d{2})-(\d{2})/.exec(location.search); return m ? { y: +m[1], m: +m[2], d: +m[3] } : null; } catch (e) { return null; } })();
+function conFechaPrueba(t) { return FECHA_PRUEBA ? Object.assign({}, t, FECHA_PRUEBA) : t; }
 function App() {
   const [data, setData] = useState(DATOS_RESPALDO);
   const [cfg, setCfgState] = useState(loadCfg);
@@ -1561,12 +1787,13 @@ function App() {
   const set = patch => setCfgState(c => { const n = Object.assign({}, c, patch); saveCfg(n); return n; });
   const meta = data.meta || {};
   const tick = useNow(30000);
-  const today = partsInTZ(tick, meta.zonaHoraria);
+  const today = conFechaPrueba(partsInTZ(tick, meta.zonaHoraria));
   const autoTheme = themeForMonth(today.m);
   const byId = id => THEMES.find(t => t.id === id);
   const muertos = enDiaDeMuertos(today);
   const azul = enNoviembreAzul(today);
-  const theme = muertos ? DM_TEMA : azul ? AZ_TEMA : cfg.override
+  const navidad = enNavidad(today);
+  const theme = muertos ? DM_TEMA : azul ? AZ_TEMA : navidad ? NV_TEMA : cfg.override
     ? (cfg.auto ? autoTheme : (byId(cfg.themeId) || THEMES[0]))
     : (meta.tema === 'auto' ? autoTheme : (byId(meta.tema) || THEMES[0]));
 
@@ -1665,6 +1892,7 @@ function App() {
       ? data.avisos.filter(a => a && a.texto && (!a.desde || a.desde <= kHoy) && (!a.hasta || kHoy <= a.hasta)).map(a => a.texto)
       : [].concat(data.avisosTicker || []);
     if (enNoviembreAzul(today)) { const az = AZ_AVISOS(today); items.splice(0, 0, ...az.slice(0, 3)); items.push(...az.slice(3)); }
+    if (enNavidad(today)) { const nv = NV_AVISOS(today); items.splice(0, 0, ...nv.slice(0, 2)); items.push(...nv.slice(2)); }
     if (enMensajePresidente(today)) items.unshift('Mensaje de nuestro Presidente: cumplir nuestro Código de Conducta es una responsabilidad compartida');
     if (enDiaDeMuertos(today)) items.unshift('Día de Muertos · 1 y 2 de noviembre: recordamos con cariño a nuestros fieles difuntos');
     if (hoy.length) items.splice(1, 0, `Hoy celebramos el cumpleaños de ${hoy.length > 1 ? hoy.slice(0, -1).join(', ') + ' y ' + hoy[hoy.length - 1] : hoy[0]}. ¡Muchas felicidades de parte de toda la familia CoMinVi!`);
@@ -1679,7 +1907,7 @@ function App() {
           <main className="main">
             <div className="col left"><${Safety} seg=${data.seguridad || {}} today=${today} soloContador=${capOn}/>${capOn ? html`<${Capacitacion} cap=${cap} today=${today} fin=${capFin}/>` : html`<${Cultura} items=${data.cultura || []}/>`}</div>
             <div className="col mid">
-              <${Carousel} items=${data.eventosFotos || []} interval=${cfg.interval} portada=${muertos ? 'muertos' : azul ? 'azul' : null} presidente=${enMensajePresidente(today)} hombre=${enDiaDelHombre(today)} today=${today}/>
+              <${Carousel} items=${data.eventosFotos || []} interval=${cfg.interval} portada=${muertos ? 'muertos' : azul ? 'azul' : navidad ? 'navidad' : null} presidente=${enMensajePresidente(today)} hombre=${enDiaDelHombre(today)} today=${today}/>
               <${Results} res=${data.resultados || {}} today=${today}/>
             </div>
             <div className="col right"><${People} personal=${data.personal || []} today=${today}/></div>
@@ -1687,6 +1915,7 @@ function App() {
           <${Ticker} items=${tickerItems}/>
           ${muertos && html`<${DiaDeMuertosCapa}/>`}
           ${azul && html`<${AzulCapa}/>`}
+          ${navidad && html`<${NavidadCapa}/>`}
         </div>
       </div>
     </div>
