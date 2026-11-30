@@ -773,7 +773,7 @@ button{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){.dhp-rayas,.dhp-luz,.slide.dhp.on .dhp-kb,.slide.dhp.on .dhp-txt>*,.slide.dhp.on .dhp-val span,.slide.dhp.on .dhp-foto,.slide.dhp.on .dhp-borde{animation:none}}
 </style>
 
-<meta name="tablero-build" content="b43ed58f9ac0">
+<meta name="tablero-build" content="19ed6d5728bf">
 <div id="app"></div>
 
 <div id="boot-err" hidden style="position:fixed;left:16px;right:16px;top:16px;z-index:99;padding:16px;border-radius:8px;background:#7F1D1D;color:#FFFFFF;font:600 15px/1.4 system-ui,sans-serif"></div>
@@ -1612,9 +1612,9 @@ const AZ_AVISOS = today => {
   return out;
 };
 
-/* ===== Navidad CoMinVi (1 dic 00:00 – 31 dic 23:59, hora del centro de México) ===== */
-function enNavidad(t) { return t.m === 12; }
-const NV_TEMA = { id:'navidad', nombre:'Felices Fiestas', meses:'1 – 31 dic', icon:'tree', months:[],
+/* ===== Navidad CoMinVi (1 dic 00:00 – 6 ene 23:59, hora del centro de México) ===== */
+function enNavidad(t) { return t.m === 12 || (t.m === 1 && t.d <= 6); }
+const NV_TEMA = { id:'navidad', nombre:'Felices Fiestas', meses:'1 dic – 6 ene', icon:'tree', months:[],
   acc:'#E9C46A', acc2:'#E5484D', deep:'#0F6B3A', inkL:'#0F6B3A', bg:'#071A10', surf:'#0D2618', surf2:'#12311F', line:'#24503A',
   stripe:'repeating-linear-gradient(90deg,#C81E2D 0 28px,#E9C46A 28px 40px,#0F6B3A 40px 68px,#E9C46A 68px 80px)' };
 /* Fase de la temporada: título de la portada y cuenta regresiva */
