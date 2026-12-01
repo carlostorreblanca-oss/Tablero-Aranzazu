@@ -689,6 +689,20 @@ button{font:inherit;color:inherit}
 .slide.nvp:not(.on) *{animation-play-state:paused!important}
 .slide.nvp:not(.on) .nvp-bokeh{display:none}
 @media (prefers-reduced-motion:reduce){.nv-capa,.nvp-bokeh{display:none}}
+/* Fondo bokeh navideño (luces desenfocadas que parpadean detrás de los paneles) */
+.stage.nvf{background:radial-gradient(60% 80% at 0% 0%,#7A1018 0%,transparent 65%),radial-gradient(60% 80% at 100% 100%,#0E5530 0%,transparent 65%),radial-gradient(50% 60% at 60% 30%,#4A0F12 0%,transparent 70%),linear-gradient(135deg,#4A0B12 0%,#2A0C10 45%,#0C3A20 100%)}
+.stage.nvf>*{position:relative;z-index:1}
+.stage.nvf>.nvf-bk{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.stage.nvf>.nv-capa{position:absolute;z-index:30}
+.stage.nvf{--surface:rgba(8,20,14,.58);--surface-2:rgba(14,36,24,.55);--line:rgba(255,236,170,.20)}
+.stage.nvf .hdr,.stage.nvf .ticker{background:rgba(8,18,13,.55)}
+.nvf-bk i{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--w);margin:calc(var(--w) / -2) 0 0 calc(var(--w) / -2);border-radius:50%;
+  background:radial-gradient(circle,var(--c) 0,var(--c) var(--n),transparent 71%);opacity:var(--o0);will-change:opacity,transform;
+  animation:nvfpar var(--d) ease-in-out infinite,nvfflo var(--f) ease-in-out infinite alternate;animation-delay:var(--dl),var(--dl)}
+.nvf-bk i.aro{background:radial-gradient(circle,var(--c) 0,var(--c) 52%,var(--c2) 64%,transparent 70%)}
+@keyframes nvfpar{0%,100%{opacity:var(--o0)}18%{opacity:var(--o1)}30%{opacity:calc(var(--o0) * 1.3)}55%{opacity:var(--o1)}75%{opacity:var(--o0)}}
+@keyframes nvfflo{from{transform:translate3d(0,0,0) scale(.92)}to{transform:translate3d(var(--mx),var(--my),0) scale(1.06)}}
+@media (prefers-reduced-motion:reduce){.nvf-bk i{animation:none;opacity:var(--o1)}}
 /* ===== Mensaje de nuestro Presidente (Código de Conducta) ===== */
 .slide.mp{overflow:hidden;color:#F8FAFC;background:radial-gradient(70% 80% at 100% 0%,var(--acc-glow),transparent 60%),radial-gradient(60% 70% at 0% 100%,var(--deep-soft),transparent 70%),linear-gradient(155deg,var(--t-surf2) 0%,var(--t-bg) 70%)}
 .slide.mp::after{display:none}
@@ -767,7 +781,7 @@ button{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){.dhp-rayas,.dhp-luz,.slide.dhp.on .dhp-kb,.slide.dhp.on .dhp-txt>*,.slide.dhp.on .dhp-val span,.slide.dhp.on .dhp-foto,.slide.dhp.on .dhp-borde{animation:none}}
 </style>
 
-<meta name="tablero-build" content="19ed6d5728bf">
+<meta name="tablero-build" content="ac8c6221ee11">
 <div id="app"></div>
 
 <div id="boot-err" hidden style="position:fixed;left:16px;right:16px;top:16px;z-index:99;padding:16px;border-radius:8px;background:#7F1D1D;color:#FFFFFF;font:600 15px/1.4 system-ui,sans-serif"></div>
@@ -1642,6 +1656,22 @@ const NV_COPOS = Array.from({ length: 26 }, (_, k) => ({
   x: ((k * 57.3 + 11) % 99).toFixed(1) + '%', w: (k % 5 === 0 ? 18 : 4 + (k * 3) % 7) + 'px', o: (0.35 + (k % 4) * 0.12).toFixed(2),
   d: (16 + (k * 7) % 14) + 's', dl: '-' + ((k * 3.7) % 28).toFixed(1) + 's', s: (20 + (k * 11) % 40) + 'px', st: k % 5 === 0
 }));
+/* Fondo bokeh: luces desenfocadas rojas, verdes, doradas y blancas que parpadean a destiempo */
+const NVF_COL = [['rgba(229,72,77,.85)','rgba(255,140,140,.9)'],['rgba(16,185,129,.75)','rgba(130,240,190,.85)'],['rgba(233,196,106,.85)','rgba(255,236,170,.95)'],
+  ['rgba(245,140,40,.8)','rgba(255,200,120,.9)'],['rgba(255,248,234,.55)','rgba(255,255,255,.8)'],['rgba(190,30,45,.8)','rgba(240,110,120,.85)'],['rgba(20,120,70,.8)','rgba(90,200,140,.85)'],['rgba(56,189,248,.55)','rgba(170,225,255,.8)']];
+const NVF_LUCES = (() => {
+  let s = 20261201; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  return Array.from({ length: 84 }, (_, k) => {
+    const grande = k < 22, w = grande ? 160 + r() * 240 : 26 + r() * 80, c = NVF_COL[Math.floor(r() * NVF_COL.length)];
+    const o1 = grande ? 0.7 + r() * 0.3 : 0.85 + r() * 0.15;
+    return { x: (r() * 100).toFixed(1) + '%', y: (r() * 100).toFixed(1) + '%', w: w.toFixed(0) + 'px', c: c[0], c2: c[1], n: grande ? '32%' : '50%',
+      o0: (o1 * (0.12 + r() * 0.18)).toFixed(2), o1: o1.toFixed(2), d: (grande ? 5 + r() * 5 : 1.8 + r() * 3.2).toFixed(1) + 's', f: (10 + r() * 14).toFixed(1) + 's',
+      dl: '-' + (r() * 10).toFixed(1) + 's', mx: ((r() - .5) * 60).toFixed(0) + 'px', my: ((r() - .5) * 40).toFixed(0) + 'px', aro: !grande && r() < 0.45 };
+  });
+})();
+function NavidadFondo() {
+  return html`<div className="nvf-bk" aria-hidden="true">${NVF_LUCES.map((b, k) => html`<i key=${'f' + k} className=${b.aro ? 'aro' : ''} style=${{ '--x': b.x, '--y': b.y, '--w': b.w, '--c': b.c, '--c2': b.c2, '--n': b.n, '--o0': b.o0, '--o1': b.o1, '--d': b.d, '--f': b.f, '--dl': b.dl, '--mx': b.mx, '--my': b.my }}></i>`)}</div>`;
+}
 function NavidadCapa() {
   return html`<div className="nv-capa" aria-hidden="true">
     ${NV_COPOS.map((f, k) => html`<span key=${'c' + k} className=${'nv-copo' + (f.st ? ' st' : '')} style=${{ '--x': f.x, '--w': f.w, '--o': f.o, '--d': f.d, '--dl': f.dl, '--s': f.s }}>${f.st ? '❄' : ''}</span>`)}
@@ -2167,7 +2197,8 @@ function App() {
   return html`<${React.Fragment}>
     <div className="viewport" ref=${vp}>
       <div className="stage-box">
-        <div className="stage" style=${{ transform: `scale(${scale})` }}>
+        <div className=${'stage' + (navidad ? ' nvf' : '')} style=${{ transform: `scale(${scale})` }}>
+          ${navidad && html`<${NavidadFondo}/>`}
           <${Header} meta=${meta} theme=${theme} pantalla=${cfg.pantalla} clima=${climaHoy}/>
           <main className="main">
             <div className="col left"><${Safety} seg=${data.seguridad || {}} today=${today} soloContador=${capOn}/>${capOn ? html`<${Capacitacion} cap=${cap} today=${today} fin=${capFin}/>` : html`<${Cultura} items=${data.cultura || []}/>`}</div>
