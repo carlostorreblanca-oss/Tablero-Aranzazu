@@ -5,48 +5,48 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-11-30 17:44",
+  "actualizado": "2026-12-01 06:45",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1795738627047,
+   "baseDatos": 1796087379564,
    "csvh": "69a0cafa8c99"
   },
-  "tema": "nov"
+  "tema": "dic"
  },
  "seguridad": {
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "30 nov 2026",
-   "diasAcumulados": 29,
+   "corte": "1 dic 2026",
+   "diasAcumulados": 30,
    "total": {
-    "dia": 149,
-    "acum": 3285,
+    "dia": 204,
+    "acum": 3569,
     "meta": 3692,
-    "plan": 3569,
-    "pctProgramado": 97
+    "plan": 3692,
+    "pctProgramado": 100
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 4,
-     "acum": 94,
+     "dia": 8,
+     "acum": 105,
      "meta": 136,
-     "plan": 131
+     "plan": 136
     },
     {
      "nombre": "Supervisores",
-     "dia": 53,
-     "acum": 653,
+     "dia": 46,
+     "acum": 722,
      "meta": 580,
-     "plan": 561
+     "plan": 580
     },
     {
      "nombre": "Operadores",
-     "dia": 92,
-     "acum": 2538,
+     "dia": 150,
+     "acum": 2742,
      "meta": 2976,
-     "plan": 2877
+     "plan": 2976
     }
    ],
    "toleranciaAmarillo": 5
@@ -1482,15 +1482,6 @@
    "unidad": "Mantenimiento",
    "cumpleanos": "10-24",
    "ingreso": "2023-06-28",
-   "foto": ""
-  },
-  {
-   "id": 173,
-   "nombre": "Rangel Salas Luis Fernando",
-   "puesto": "Ayudante de Topografo",
-   "unidad": "Operaciones",
-   "cumpleanos": "07-28",
-   "ingreso": "2025-07-04",
    "foto": ""
   },
   {
@@ -3051,15 +3042,6 @@
    "foto": ""
   },
   {
-   "id": 386,
-   "nombre": "Guerra Fraga Uriel Alejandro",
-   "puesto": "Capitan de Mina",
-   "unidad": "Operaciones",
-   "cumpleanos": "12-30",
-   "ingreso": "2025-07-04",
-   "foto": ""
-  },
-  {
    "id": 387,
    "nombre": "Barrera Hernandez Elvis",
    "puesto": "Supervisor de Mantenimiento",
@@ -3728,6 +3710,222 @@
  ],
  "eventosFotos": [
   {
+   "id": "diahombre-0",
+   "evento": "diahombre",
+   "categoria": "Convivencia",
+   "titulo": "Día del Hombre",
+   "fecha": "29 nov",
+   "lugar": "Mina Aranzazu · Taller",
+   "descripcion": "Al inicio del turno se reunió al personal para reconocer el Día del Hombre con unas palabras y un detalle.",
+   "imagen": "eventos/diahombre1.jpg",
+   "foto": 1,
+   "fotosEvento": 8
+  },
+  {
+   "id": "diahombre-1",
+   "evento": "diahombre",
+   "categoria": "Convivencia",
+   "titulo": "Día del Hombre",
+   "fecha": "29 nov",
+   "lugar": "Mina Aranzazu · Taller",
+   "descripcion": "Al inicio del turno se reunió al personal para reconocer el Día del Hombre con unas palabras y un detalle.",
+   "imagen": "eventos/diahombre2.jpg",
+   "foto": 2,
+   "fotosEvento": 8
+  },
+  {
+   "id": "diahombre-2",
+   "evento": "diahombre",
+   "categoria": "Convivencia",
+   "titulo": "Día del Hombre",
+   "fecha": "29 nov",
+   "lugar": "Mina Aranzazu · Taller",
+   "descripcion": "Al inicio del turno se reunió al personal para reconocer el Día del Hombre con unas palabras y un detalle.",
+   "imagen": "eventos/diahombre3.jpg",
+   "foto": 3,
+   "fotosEvento": 8
+  },
+  {
+   "id": "diahombre-3",
+   "evento": "diahombre",
+   "categoria": "Convivencia",
+   "titulo": "Día del Hombre",
+   "fecha": "29 nov",
+   "lugar": "Mina Aranzazu · Taller",
+   "descripcion": "Al inicio del turno se reunió al personal para reconocer el Día del Hombre con unas palabras y un detalle.",
+   "imagen": "eventos/diahombre4.jpg",
+   "foto": 4,
+   "fotosEvento": 8
+  },
+  {
+   "id": "diahombre-4",
+   "evento": "diahombre",
+   "categoria": "Convivencia",
+   "titulo": "Día del Hombre",
+   "fecha": "29 nov",
+   "lugar": "Mina Aranzazu · Taller",
+   "descripcion": "Al inicio del turno se reunió al personal para reconocer el Día del Hombre con unas palabras y un detalle.",
+   "imagen": "eventos/diahombre5.jpg",
+   "foto": 5,
+   "fotosEvento": 8
+  },
+  {
+   "id": "diahombre-5",
+   "evento": "diahombre",
+   "categoria": "Convivencia",
+   "titulo": "Día del Hombre",
+   "fecha": "29 nov",
+   "lugar": "Mina Aranzazu · Taller",
+   "descripcion": "Al inicio del turno se reunió al personal para reconocer el Día del Hombre con unas palabras y un detalle.",
+   "imagen": "eventos/diahombre6.jpg",
+   "foto": 6,
+   "fotosEvento": 8
+  },
+  {
+   "id": "diahombre-6",
+   "evento": "diahombre",
+   "categoria": "Convivencia",
+   "titulo": "Día del Hombre",
+   "fecha": "29 nov",
+   "lugar": "Mina Aranzazu · Taller",
+   "descripcion": "Al inicio del turno se reunió al personal para reconocer el Día del Hombre con unas palabras y un detalle.",
+   "imagen": "eventos/diahombre7.jpg",
+   "foto": 7,
+   "fotosEvento": 8
+  },
+  {
+   "id": "diahombre-7",
+   "evento": "diahombre",
+   "categoria": "Convivencia",
+   "titulo": "Día del Hombre",
+   "fecha": "29 nov",
+   "lugar": "Mina Aranzazu · Taller",
+   "descripcion": "Al inicio del turno se reunió al personal para reconocer el Día del Hombre con unas palabras y un detalle.",
+   "imagen": "eventos/diahombre8.jpg",
+   "foto": 8,
+   "fotosEvento": 8
+  },
+  {
+   "id": "cumplenov-0",
+   "evento": "cumplenov",
+   "categoria": "Celebración",
+   "titulo": "Cumpleañeros de noviembre",
+   "fecha": "28 nov",
+   "lugar": "Mina Aranzazu · RIT",
+   "descripcion": "Pastel Cominvi, café y bolsas de regalo para los cumpleañeros de noviembre durante el RIT.",
+   "imagen": "eventos/cumplenov1.jpg",
+   "foto": 1,
+   "fotosEvento": 8
+  },
+  {
+   "id": "cumplenov-1",
+   "evento": "cumplenov",
+   "categoria": "Celebración",
+   "titulo": "Cumpleañeros de noviembre",
+   "fecha": "28 nov",
+   "lugar": "Mina Aranzazu · RIT",
+   "descripcion": "Pastel Cominvi, café y bolsas de regalo para los cumpleañeros de noviembre durante el RIT.",
+   "imagen": "eventos/cumplenov2.jpg",
+   "foto": 2,
+   "fotosEvento": 8
+  },
+  {
+   "id": "cumplenov-2",
+   "evento": "cumplenov",
+   "categoria": "Celebración",
+   "titulo": "Cumpleañeros de noviembre",
+   "fecha": "28 nov",
+   "lugar": "Mina Aranzazu · RIT",
+   "descripcion": "Pastel Cominvi, café y bolsas de regalo para los cumpleañeros de noviembre durante el RIT.",
+   "imagen": "eventos/cumplenov3.jpg",
+   "foto": 3,
+   "fotosEvento": 8
+  },
+  {
+   "id": "cumplenov-3",
+   "evento": "cumplenov",
+   "categoria": "Celebración",
+   "titulo": "Cumpleañeros de noviembre",
+   "fecha": "28 nov",
+   "lugar": "Mina Aranzazu · RIT",
+   "descripcion": "Pastel Cominvi, café y bolsas de regalo para los cumpleañeros de noviembre durante el RIT.",
+   "imagen": "eventos/cumplenov4.jpg",
+   "foto": 4,
+   "fotosEvento": 8
+  },
+  {
+   "id": "cumplenov-4",
+   "evento": "cumplenov",
+   "categoria": "Celebración",
+   "titulo": "Cumpleañeros de noviembre",
+   "fecha": "28 nov",
+   "lugar": "Mina Aranzazu · RIT",
+   "descripcion": "Pastel Cominvi, café y bolsas de regalo para los cumpleañeros de noviembre durante el RIT.",
+   "imagen": "eventos/cumplenov5.jpg",
+   "foto": 5,
+   "fotosEvento": 8
+  },
+  {
+   "id": "cumplenov-5",
+   "evento": "cumplenov",
+   "categoria": "Celebración",
+   "titulo": "Cumpleañeros de noviembre",
+   "fecha": "28 nov",
+   "lugar": "Mina Aranzazu · RIT",
+   "descripcion": "Pastel Cominvi, café y bolsas de regalo para los cumpleañeros de noviembre durante el RIT.",
+   "imagen": "eventos/cumplenov6.jpg",
+   "foto": 6,
+   "fotosEvento": 8
+  },
+  {
+   "id": "cumplenov-6",
+   "evento": "cumplenov",
+   "categoria": "Celebración",
+   "titulo": "Cumpleañeros de noviembre",
+   "fecha": "28 nov",
+   "lugar": "Mina Aranzazu · RIT",
+   "descripcion": "Pastel Cominvi, café y bolsas de regalo para los cumpleañeros de noviembre durante el RIT.",
+   "imagen": "eventos/cumplenov7.jpg",
+   "foto": 7,
+   "fotosEvento": 8
+  },
+  {
+   "id": "cumplenov-7",
+   "evento": "cumplenov",
+   "categoria": "Celebración",
+   "titulo": "Cumpleañeros de noviembre",
+   "fecha": "28 nov",
+   "lugar": "Mina Aranzazu · RIT",
+   "descripcion": "Pastel Cominvi, café y bolsas de regalo para los cumpleañeros de noviembre durante el RIT.",
+   "imagen": "eventos/cumplenov8.jpg",
+   "foto": 8,
+   "fotosEvento": 8
+  },
+  {
+   "id": "concursobrig-0",
+   "evento": "concursobrig",
+   "categoria": "Capacitación",
+   "titulo": "XVIII Competencia Nacional de Cuadrillas de Rescate",
+   "fecha": "25 nov",
+   "lugar": "Torreón, Coahuila",
+   "descripcion": "La cuadrilla de rescate de Aranzazu participó en la XVIII Competencia Nacional de Cuadrillas de Rescate.",
+   "imagen": "eventos/concursobr1.jpg",
+   "foto": 1,
+   "fotosEvento": 2
+  },
+  {
+   "id": "concursobrig-1",
+   "evento": "concursobrig",
+   "categoria": "Capacitación",
+   "titulo": "XVIII Competencia Nacional de Cuadrillas de Rescate",
+   "fecha": "25 nov",
+   "lugar": "Torreón, Coahuila",
+   "descripcion": "La cuadrilla de rescate de Aranzazu participó en la XVIII Competencia Nacional de Cuadrillas de Rescate.",
+   "imagen": "eventos/concursobr2.jpg",
+   "foto": 2,
+   "fotosEvento": 2
+  },
+  {
    "id": "brigadanov18-0",
    "evento": "brigadanov18",
    "categoria": "Capacitación",
@@ -3786,222 +3984,6 @@
    "imagen": "eventos/brigadanov5.jpg",
    "foto": 5,
    "fotosEvento": 5
-  },
-  {
-   "id": "turnonov17-0",
-   "evento": "turnonov17",
-   "categoria": "Convivencia",
-   "titulo": "Convivencia de cambio de turno · tacos, tamales y pastel",
-   "fecha": "17 nov",
-   "lugar": "Comedor del proyecto",
-   "descripcion": "Convivencia en el comedor por el cambio de turno, con tacos, tamales y pastel de chocolate para el personal.",
-   "imagen": "eventos/turnonov171.jpg",
-   "foto": 1,
-   "fotosEvento": 8
-  },
-  {
-   "id": "turnonov17-1",
-   "evento": "turnonov17",
-   "categoria": "Convivencia",
-   "titulo": "Convivencia de cambio de turno · tacos, tamales y pastel",
-   "fecha": "17 nov",
-   "lugar": "Comedor del proyecto",
-   "descripcion": "Convivencia en el comedor por el cambio de turno, con tacos, tamales y pastel de chocolate para el personal.",
-   "imagen": "eventos/turnonov172.jpg",
-   "foto": 2,
-   "fotosEvento": 8
-  },
-  {
-   "id": "turnonov17-2",
-   "evento": "turnonov17",
-   "categoria": "Convivencia",
-   "titulo": "Convivencia de cambio de turno · tacos, tamales y pastel",
-   "fecha": "17 nov",
-   "lugar": "Comedor del proyecto",
-   "descripcion": "Convivencia en el comedor por el cambio de turno, con tacos, tamales y pastel de chocolate para el personal.",
-   "imagen": "eventos/turnonov173.jpg",
-   "foto": 3,
-   "fotosEvento": 8
-  },
-  {
-   "id": "turnonov17-3",
-   "evento": "turnonov17",
-   "categoria": "Convivencia",
-   "titulo": "Convivencia de cambio de turno · tacos, tamales y pastel",
-   "fecha": "17 nov",
-   "lugar": "Comedor del proyecto",
-   "descripcion": "Convivencia en el comedor por el cambio de turno, con tacos, tamales y pastel de chocolate para el personal.",
-   "imagen": "eventos/turnonov174.jpg",
-   "foto": 4,
-   "fotosEvento": 8
-  },
-  {
-   "id": "turnonov17-4",
-   "evento": "turnonov17",
-   "categoria": "Convivencia",
-   "titulo": "Convivencia de cambio de turno · tacos, tamales y pastel",
-   "fecha": "17 nov",
-   "lugar": "Comedor del proyecto",
-   "descripcion": "Convivencia en el comedor por el cambio de turno, con tacos, tamales y pastel de chocolate para el personal.",
-   "imagen": "eventos/turnonov175.jpg",
-   "foto": 5,
-   "fotosEvento": 8
-  },
-  {
-   "id": "turnonov17-5",
-   "evento": "turnonov17",
-   "categoria": "Convivencia",
-   "titulo": "Convivencia de cambio de turno · tacos, tamales y pastel",
-   "fecha": "17 nov",
-   "lugar": "Comedor del proyecto",
-   "descripcion": "Convivencia en el comedor por el cambio de turno, con tacos, tamales y pastel de chocolate para el personal.",
-   "imagen": "eventos/turnonov176.jpg",
-   "foto": 6,
-   "fotosEvento": 8
-  },
-  {
-   "id": "turnonov17-6",
-   "evento": "turnonov17",
-   "categoria": "Convivencia",
-   "titulo": "Convivencia de cambio de turno · tacos, tamales y pastel",
-   "fecha": "17 nov",
-   "lugar": "Comedor del proyecto",
-   "descripcion": "Convivencia en el comedor por el cambio de turno, con tacos, tamales y pastel de chocolate para el personal.",
-   "imagen": "eventos/turnonov177.jpg",
-   "foto": 7,
-   "fotosEvento": 8
-  },
-  {
-   "id": "turnonov17-7",
-   "evento": "turnonov17",
-   "categoria": "Convivencia",
-   "titulo": "Convivencia de cambio de turno · tacos, tamales y pastel",
-   "fecha": "17 nov",
-   "lugar": "Comedor del proyecto",
-   "descripcion": "Convivencia en el comedor por el cambio de turno, con tacos, tamales y pastel de chocolate para el personal.",
-   "imagen": "eventos/turnonov178.jpg",
-   "foto": 8,
-   "fotosEvento": 8
-  },
-  {
-   "id": "turnonov07-0",
-   "evento": "turnonov07",
-   "categoria": "Convivencia",
-   "titulo": "Comida de cambio de turno · hotdogs estilo Sonora",
-   "fecha": "7 nov",
-   "lugar": "Proyecto Aranzazu",
-   "descripcion": "Comida de cambio de turno con hotdogs estilo Sonora para el personal.",
-   "imagen": "eventos/turnonov071.jpg",
-   "foto": 1,
-   "fotosEvento": 6
-  },
-  {
-   "id": "turnonov07-1",
-   "evento": "turnonov07",
-   "categoria": "Convivencia",
-   "titulo": "Comida de cambio de turno · hotdogs estilo Sonora",
-   "fecha": "7 nov",
-   "lugar": "Proyecto Aranzazu",
-   "descripcion": "Comida de cambio de turno con hotdogs estilo Sonora para el personal.",
-   "imagen": "eventos/turnonov072.jpg",
-   "foto": 2,
-   "fotosEvento": 6
-  },
-  {
-   "id": "turnonov07-2",
-   "evento": "turnonov07",
-   "categoria": "Convivencia",
-   "titulo": "Comida de cambio de turno · hotdogs estilo Sonora",
-   "fecha": "7 nov",
-   "lugar": "Proyecto Aranzazu",
-   "descripcion": "Comida de cambio de turno con hotdogs estilo Sonora para el personal.",
-   "imagen": "eventos/turnonov073.jpg",
-   "foto": 3,
-   "fotosEvento": 6
-  },
-  {
-   "id": "turnonov07-3",
-   "evento": "turnonov07",
-   "categoria": "Convivencia",
-   "titulo": "Comida de cambio de turno · hotdogs estilo Sonora",
-   "fecha": "7 nov",
-   "lugar": "Proyecto Aranzazu",
-   "descripcion": "Comida de cambio de turno con hotdogs estilo Sonora para el personal.",
-   "imagen": "eventos/turnonov074.jpg",
-   "foto": 4,
-   "fotosEvento": 6
-  },
-  {
-   "id": "turnonov07-4",
-   "evento": "turnonov07",
-   "categoria": "Convivencia",
-   "titulo": "Comida de cambio de turno · hotdogs estilo Sonora",
-   "fecha": "7 nov",
-   "lugar": "Proyecto Aranzazu",
-   "descripcion": "Comida de cambio de turno con hotdogs estilo Sonora para el personal.",
-   "imagen": "eventos/turnonov075.jpg",
-   "foto": 5,
-   "fotosEvento": 6
-  },
-  {
-   "id": "turnonov07-5",
-   "evento": "turnonov07",
-   "categoria": "Convivencia",
-   "titulo": "Comida de cambio de turno · hotdogs estilo Sonora",
-   "fecha": "7 nov",
-   "lugar": "Proyecto Aranzazu",
-   "descripcion": "Comida de cambio de turno con hotdogs estilo Sonora para el personal.",
-   "imagen": "eventos/turnonov076.jpg",
-   "foto": 6,
-   "fotosEvento": 6
-  },
-  {
-   "id": "primerosaux1-0",
-   "evento": "primerosaux1",
-   "categoria": "Capacitación",
-   "titulo": "Capacitación: primeros auxilios · sesión 1",
-   "fecha": "4 nov",
-   "lugar": "Comedor / sala de capacitación",
-   "descripcion": "Sesión teórico-práctica de primeros auxilios con apoyo de presentación en pantalla.",
-   "imagen": "eventos/primerosau1.jpg",
-   "foto": 1,
-   "fotosEvento": 4
-  },
-  {
-   "id": "primerosaux1-1",
-   "evento": "primerosaux1",
-   "categoria": "Capacitación",
-   "titulo": "Capacitación: primeros auxilios · sesión 1",
-   "fecha": "4 nov",
-   "lugar": "Comedor / sala de capacitación",
-   "descripcion": "Sesión teórico-práctica de primeros auxilios con apoyo de presentación en pantalla.",
-   "imagen": "eventos/primerosau2.jpg",
-   "foto": 2,
-   "fotosEvento": 4
-  },
-  {
-   "id": "primerosaux1-2",
-   "evento": "primerosaux1",
-   "categoria": "Capacitación",
-   "titulo": "Capacitación: primeros auxilios · sesión 1",
-   "fecha": "4 nov",
-   "lugar": "Comedor / sala de capacitación",
-   "descripcion": "Sesión teórico-práctica de primeros auxilios con apoyo de presentación en pantalla.",
-   "imagen": "eventos/primerosau3.jpg",
-   "foto": 3,
-   "fotosEvento": 4
-  },
-  {
-   "id": "primerosaux1-3",
-   "evento": "primerosaux1",
-   "categoria": "Capacitación",
-   "titulo": "Capacitación: primeros auxilios · sesión 1",
-   "fecha": "4 nov",
-   "lugar": "Comedor / sala de capacitación",
-   "descripcion": "Sesión teórico-práctica de primeros auxilios con apoyo de presentación en pantalla.",
-   "imagen": "eventos/primerosau4.jpg",
-   "foto": 4,
-   "fotosEvento": 4
   }
  ],
  "avisosTicker": [
