@@ -5,7 +5,7 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-02 06:44",
+  "actualizado": "2026-12-02 17:44",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
    "baseDatos": 1796087379564,
@@ -22,8 +22,8 @@
    "total": {
     "dia": 92,
     "acum": 92,
-    "meta": 2948,
-    "plan": 95,
+    "meta": 4892,
+    "plan": 158,
     "pctProgramado": 3
    },
    "niveles": [
@@ -31,22 +31,22 @@
      "nombre": "Gerentes",
      "dia": 0,
      "acum": 0,
-     "meta": 136,
-     "plan": 4
+     "meta": 152,
+     "plan": 5
     },
     {
      "nombre": "Supervisores",
      "dia": 6,
      "acum": 6,
-     "meta": 580,
-     "plan": 19
+     "meta": 620,
+     "plan": 20
     },
     {
      "nombre": "Operadores",
      "dia": 86,
      "acum": 86,
-     "meta": 2232,
-     "plan": 72
+     "meta": 4120,
+     "plan": 133
     }
    ],
    "toleranciaAmarillo": 5

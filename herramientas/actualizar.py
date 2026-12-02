@@ -36,7 +36,11 @@ def tc(s):
 
 
 def num(s):
-    s = str(s or "").strip().replace(" ", "")
+    s = str(s or "").strip()
+    m = re.search(r"\[[=≈]\s*([^\]]+)\]", s)  # valor guardado que el lector agrega: "158 [≈157.8065]"
+    if m:
+        s = m.group(1)
+    s = s.replace(" ", "")
     if not s or s.startswith("#"):
         return None
     s = s.replace("%", "")
