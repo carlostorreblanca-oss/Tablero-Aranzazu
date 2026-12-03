@@ -5,10 +5,10 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-02 17:44",
+  "actualizado": "2026-12-03 06:44",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1796087379564,
+   "baseDatos": 1796261344000,
    "csvh": "69a0cafa8c99"
   },
   "tema": "dic"
@@ -17,36 +17,36 @@
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "2 dic 2026",
-   "diasAcumulados": 1,
+   "corte": "3 dic 2026",
+   "diasAcumulados": 2,
    "total": {
-    "dia": 92,
-    "acum": 92,
+    "dia": 119,
+    "acum": 214,
     "meta": 4892,
-    "plan": 158,
-    "pctProgramado": 3
+    "plan": 326,
+    "pctProgramado": 7
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 0,
-     "acum": 0,
+     "dia": 1,
+     "acum": 2,
      "meta": 152,
-     "plan": 5
+     "plan": 10
     },
     {
      "nombre": "Supervisores",
-     "dia": 6,
-     "acum": 6,
+     "dia": 10,
+     "acum": 18,
      "meta": 620,
-     "plan": 20
+     "plan": 41
     },
     {
      "nombre": "Operadores",
-     "dia": 86,
-     "acum": 86,
+     "dia": 108,
+     "acum": 194,
      "meta": 4120,
-     "plan": 133
+     "plan": 275
     }
    ],
    "toleranciaAmarillo": 5
@@ -2919,7 +2919,7 @@
    "id": 370,
    "nombre": "Monreal Sanchez Emmanuel",
    "puesto": "Supervisor de Procesos",
-   "unidad": "Mantenimiento",
+   "unidad": "Recursos Humanos",
    "cumpleanos": "12-14",
    "ingreso": "2023-01-06",
    "foto": ""
@@ -3101,7 +3101,7 @@
    "puesto": "Auxiliar de Calidad",
    "unidad": "Calidad",
    "cumpleanos": "03-17",
-   "ingreso": "2026-03-02",
+   "ingreso": "2026-02-03",
    "foto": ""
   },
   {
@@ -3704,7 +3704,7 @@
    "puesto": "Capitan de Mina",
    "unidad": "Operaciones",
    "cumpleanos": "11-27",
-   "ingreso": "2026-12-01",
+   "ingreso": "2026-11-21",
    "foto": ""
   }
  ],
