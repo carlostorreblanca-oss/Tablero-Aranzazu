@@ -5,11 +5,11 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-04 06:44",
+  "actualizado": "2026-12-04 17:45",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1796343360661,
-   "csvh": "69a0cafa8c99"
+   "baseDatos": 1796408126221,
+   "csvh": "cb9528575be7"
   },
   "tema": "dic"
  },
@@ -3669,6 +3669,15 @@
    "unidad": "Operaciones",
    "cumpleanos": "11-27",
    "ingreso": "2026-11-21",
+   "foto": ""
+  },
+  {
+   "id": 479,
+   "nombre": "Hernandez Lozano Eder Alexis",
+   "puesto": "Ingeniero En Desarrollo",
+   "unidad": "Mantenimiento",
+   "cumpleanos": "07-25",
+   "ingreso": "2026-12-01",
    "foto": ""
   }
  ],
