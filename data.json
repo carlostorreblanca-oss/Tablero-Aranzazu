@@ -5,10 +5,10 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-04 17:45",
+  "actualizado": "2026-12-05 06:44",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1796408126221,
+   "baseDatos": 1796429731136,
    "csvh": "cb9528575be7"
   },
   "tema": "dic"
@@ -17,36 +17,36 @@
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "4 dic 2026",
-   "diasAcumulados": 3,
+   "corte": "5 dic 2026",
+   "diasAcumulados": 4,
    "total": {
-    "dia": 104,
-    "acum": 336,
+    "dia": 117,
+    "acum": 456,
     "meta": 4892,
-    "plan": 489,
-    "pctProgramado": 10
+    "plan": 631,
+    "pctProgramado": 13
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 1,
+     "dia": 0,
      "acum": 3,
      "meta": 152,
-     "plan": 15
+     "plan": 20
     },
     {
      "nombre": "Supervisores",
-     "dia": 6,
-     "acum": 24,
+     "dia": 8,
+     "acum": 32,
      "meta": 620,
-     "plan": 62
+     "plan": 80
     },
     {
      "nombre": "Operadores",
-     "dia": 97,
-     "acum": 309,
+     "dia": 109,
+     "acum": 421,
      "meta": 4120,
-     "plan": 412
+     "plan": 532
     }
    ],
    "toleranciaAmarillo": 5
