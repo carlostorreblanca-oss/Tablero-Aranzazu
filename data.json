@@ -5,7 +5,7 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-05 06:44",
+  "actualizado": "2026-12-05 09:15",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
    "baseDatos": 1796429731136,
@@ -4032,7 +4032,7 @@
   }
  ],
  "avisosTicker": [
-  "Codigo de Etica - En CoMinVi: Actuar con integridad, respeto y responsabilidad es el reflejo de nuestros Valores"
+  "Reglas Que Salvan Vidas Y Gestion De Consecuencias"
  ],
  "clima": {
   "lugar": "Concepción del Oro",
@@ -4303,46 +4303,190 @@
  },
  "avisos": [
   {
-   "texto": "Voyager 1 - Alcanza 1 día Luz de distancia esta a 26,000 millones de kilometros de la Tierra",
-   "desde": "2026-11-18",
-   "hasta": "2026-11-20",
-   "depto": "Recursos Humanos"
+   "texto": "Resultados De Seguridad",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-01",
+   "depto": "Platica de Seguridad"
   },
   {
-   "texto": "HOY 19 de noviembre: Dia internacional del Hombre",
-   "desde": "2026-11-19",
-   "hasta": "2026-11-19",
-   "depto": "Recursos Humanos"
+   "texto": "Cominicacion De Riesgos Geomecanicos Actuales",
+   "desde": "2026-12-02",
+   "hasta": "2026-12-02",
+   "depto": "Platica de Seguridad"
   },
   {
-   "texto": "Busca resultados con seguridad",
-   "desde": "2026-11-01",
-   "hasta": "2026-11-25",
-   "depto": "Operación"
+   "texto": "Plan De Atencion A Emergencias (Pae)",
+   "desde": "2026-12-03",
+   "hasta": "2026-12-03",
+   "depto": "Platica de Seguridad"
   },
   {
-   "texto": "HOY 15 de Noviembre, Campaña de Amacice",
-   "desde": "2026-11-15",
-   "hasta": "2026-11-15",
-   "depto": "Operación"
+   "texto": "Parada De Seguridad",
+   "desde": "2026-12-04",
+   "hasta": "2026-12-04",
+   "depto": "Platica de Seguridad"
   },
   {
-   "texto": "Codigo de Etica - En CoMinVi: Actuar con integridad, respeto y responsabilidad es el reflejo de nuestros Valores",
-   "desde": "2026-11-01",
+   "texto": "Reglas Que Salvan Vidas Y Gestion De Consecuencias",
+   "desde": "2026-12-05",
    "hasta": "2026-12-05",
    "depto": "Platica de Seguridad"
   },
   {
-   "texto": "14 de Noviembre -  Dia mundial de la Diabetes",
-   "desde": "2026-11-14",
-   "hasta": "2026-11-15",
-   "depto": "Salud"
+   "texto": "Gestion Ambiental",
+   "desde": "2026-12-06",
+   "hasta": "2026-12-06",
+   "depto": "Platica de Seguridad"
   },
   {
-   "texto": "15 de Noviembre - Día mundial sin alcohol",
-   "desde": "2026-11-15",
-   "hasta": "2026-11-16",
-   "depto": "Salud"
+   "texto": "Procedimiento Seguro De Trabajo De Bloqueo De Energias",
+   "desde": "2026-12-07",
+   "hasta": "2026-12-07",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Difusion Reglamento De Transito",
+   "desde": "2026-12-08",
+   "hasta": "2026-12-08",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Calidad De Obra (Comunicación De Las Consecuencias De No Mantener Calidad; Condiciones De Riesgo, Retencion De Metros).",
+   "desde": "2026-12-09",
+   "hasta": "2026-12-09",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Alcoholismo",
+   "desde": "2026-12-10",
+   "hasta": "2026-12-10",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Parada De Seguridad",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Reglamento Interno De Trabajo",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Gmr Trabajos Espacios Confinados",
+   "desde": "2026-12-13",
+   "hasta": "2026-12-13",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Procedimiento Seguro De Trabajo De Cambio De Muelles A Camiones De Volteo",
+   "desde": "2026-12-14",
+   "hasta": "2026-12-14",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Procedimiento Seguro De Trabajo De Rezagado Con Scoop Tram A Control Remoto",
+   "desde": "2026-12-15",
+   "hasta": "2026-12-15",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Cominicacion De Riesgos Geomecanicos Actuales",
+   "desde": "2026-12-16",
+   "hasta": "2026-12-16",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Puntos De Hidratacion",
+   "desde": "2026-12-17",
+   "hasta": "2026-12-17",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Parada De Seguridad",
+   "desde": "2026-12-18",
+   "hasta": "2026-12-18",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Valores Cominvi",
+   "desde": "2026-12-19",
+   "hasta": "2026-12-19",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Senales De Lamapara En Interior Mina",
+   "desde": "2026-12-20",
+   "hasta": "2026-12-20",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Procedimiento Seguro De Trabajo De Corte Y Soldadura",
+   "desde": "2026-12-21",
+   "hasta": "2026-12-21",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Procedimiento Seguro De Trabajo De Barrenacion Con Jumbo",
+   "desde": "2026-12-22",
+   "hasta": "2026-12-22",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Tablero Geomecanico",
+   "desde": "2026-12-23",
+   "hasta": "2026-12-23",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Riesgo De Bebidas Energizantes",
+   "desde": "2026-12-24",
+   "hasta": "2026-12-24",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Parada De Seguridad",
+   "desde": "2026-12-25",
+   "hasta": "2026-12-25",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Ausentismo Laboral",
+   "desde": "2026-12-26",
+   "hasta": "2026-12-26",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "CCRM Desprendimiento De Roca (Controles Criticos)",
+   "desde": "2026-12-27",
+   "hasta": "2026-12-27",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Procedimiento Seguro De Trabajo De Mantenimiento Preventivo Y Correctivo Maquinaria Pesada",
+   "desde": "2026-12-28",
+   "hasta": "2026-12-28",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Procedimiento Seguro De Trabajo De Amacice Manual",
+   "desde": "2026-12-29",
+   "hasta": "2026-12-29",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Nom-036-1-Stps-2018 Manejo Manual De Cargas",
+   "desde": "2026-12-30",
+   "hasta": "2026-12-30",
+   "depto": "Platica de Seguridad"
+  },
+  {
+   "texto": "Riesgos De Hipertencion",
+   "desde": "2026-12-31",
+   "hasta": "2026-12-31",
+   "depto": "Platica de Seguridad"
   }
  ]
 }
