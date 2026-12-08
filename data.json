@@ -5,10 +5,10 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-07 06:44",
+  "actualizado": "2026-12-08 06:45",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1796602473734,
+   "baseDatos": 1796667266627,
    "csvh": "cb9528575be7"
   },
   "tema": "dic"
@@ -17,36 +17,36 @@
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "7 dic 2026",
-   "diasAcumulados": 6,
+   "corte": "8 dic 2026",
+   "diasAcumulados": 7,
    "total": {
-    "dia": 154,
-    "acum": 838,
+    "dia": 116,
+    "acum": 979,
     "meta": 4892,
-    "plan": 947,
-    "pctProgramado": 19
+    "plan": 1105,
+    "pctProgramado": 23
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 4,
+     "dia": 0,
      "acum": 15,
      "meta": 152,
-     "plan": 29
+     "plan": 34
     },
     {
      "nombre": "Supervisores",
-     "dia": 21,
-     "acum": 119,
+     "dia": 1,
+     "acum": 121,
      "meta": 620,
-     "plan": 120
+     "plan": 140
     },
     {
      "nombre": "Operadores",
-     "dia": 129,
-     "acum": 704,
+     "dia": 115,
+     "acum": 843,
      "meta": 4120,
-     "plan": 797
+     "plan": 930
     }
    ],
    "toleranciaAmarillo": 5
@@ -4014,7 +4014,7 @@
   }
  ],
  "avisosTicker": [
-  "Platica de Seguridad: Procedimiento Seguro De Trabajo De Bloqueo De Energias"
+  "Platica de Seguridad: Difusion Reglamento De Transito"
  ],
  "clima": {
   "lugar": "Concepción del Oro",
