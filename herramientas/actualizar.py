@@ -178,7 +178,7 @@ def leer_ccrm(path):
     bloques = []
     for i, r in enumerate(rows):
         for c, v in enumerate(r):
-            t = re.match(r"CCRM AL D[IÍ]A (\d{1,2}) (?:DE )?([A-ZÁÉÍÓÚ]+) (\d{4})", v.strip().upper())
+            t = re.match(r"CCRM (?:AL D[IÍ]A|AVANCE DIARIO) (\d{1,2}) (?:DE )?([A-ZÁÉÍÓÚ]+) (?:DE(?:L)? )?(\d{4})", v.strip().upper())
             if not t:
                 continue
             dia, mes_txt, anio = int(t.group(1)), t.group(2).lower(), int(t.group(3))
@@ -187,7 +187,7 @@ def leer_ccrm(path):
             b = {"dia": dia, "mes": MESES.index(mes_txt) + 1, "anio": anio, "dias": None, "filas": {}}
             for k in range(i + 1, min(i + 10, len(rows))):
                 lab = cell(k, c).upper()
-                if lab.startswith("CCRM AL D"):
+                if lab.startswith("CCRM AL D") or lab.startswith("CCRM AVANCE"):
                     break
                 if lab.startswith("DIAS ACUMULADOS"):
                     b["dias"] = ent(cell(k + 1, c))
