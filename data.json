@@ -5,10 +5,10 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-08 06:45",
+  "actualizado": "2026-12-09 06:45",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1796667266627,
+   "baseDatos": 1796775270629,
    "csvh": "cb9528575be7"
   },
   "tema": "dic"
@@ -2304,15 +2304,6 @@
    "foto": ""
   },
   {
-   "id": 283,
-   "nombre": "Torres Serna Uri Jahaziel",
-   "puesto": "Ayudante de Alpha",
-   "unidad": "Operaciones",
-   "cumpleanos": "08-15",
-   "ingreso": "2026-01-29",
-   "foto": ""
-  },
-  {
    "id": 284,
    "nombre": "Campa Lopez Cruz Refugio",
    "puesto": "Operador de Retroexcavadora",
@@ -3138,15 +3129,6 @@
    "unidad": "Mantenimiento",
    "cumpleanos": "06-26",
    "ingreso": "2026-07-17",
-   "foto": ""
-  },
-  {
-   "id": 411,
-   "nombre": "Cruz Martinez Mario Alberto",
-   "puesto": "Operador Minero Continuo",
-   "unidad": "Operaciones",
-   "cumpleanos": "11-20",
-   "ingreso": "2026-07-30",
    "foto": ""
   },
   {
@@ -4014,7 +3996,7 @@
   }
  ],
  "avisosTicker": [
-  "Platica de Seguridad: Difusion Reglamento De Transito"
+  "Platica de Seguridad: Calidad De Obra (Comunicación De Las Consecuencias De No Mantener Calidad; Condiciones De Riesgo, Retencion De Metros)."
  ],
  "clima": {
   "lugar": "Concepción del Oro",
