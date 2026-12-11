@@ -5,7 +5,7 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-11 05:56",
+  "actualizado": "2026-12-11 06:33",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
    "baseDatos": 1796861710990,
@@ -17,36 +17,36 @@
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "10 dic 2026",
-   "diasAcumulados": 9,
+   "corte": "11 dic 2026",
+   "diasAcumulados": 10,
    "total": {
-    "dia": 101,
-    "acum": 1226,
+    "dia": 122,
+    "acum": 1406,
     "meta": 4892,
-    "plan": 1420,
-    "pctProgramado": 29
+    "plan": 1578,
+    "pctProgramado": 32
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 0,
-     "acum": 18,
+     "dia": 1,
+     "acum": 19,
      "meta": 152,
-     "plan": 44
+     "plan": 49
     },
     {
      "nombre": "Supervisores",
-     "dia": 9,
-     "acum": 138,
+     "dia": 22,
+     "acum": 160,
      "meta": 620,
-     "plan": 180
+     "plan": 200
     },
     {
      "nombre": "Operadores",
-     "dia": 92,
-     "acum": 1070,
+     "dia": 99,
+     "acum": 1227,
      "meta": 4120,
-     "plan": 1196
+     "plan": 1329
     }
    ],
    "toleranciaAmarillo": 5
@@ -3996,7 +3996,7 @@
   }
  ],
  "avisosTicker": [
-  "Platica de Seguridad: Alcoholismo"
+  "Platica de Seguridad: Parada De Seguridad"
  ],
  "clima": {
   "lugar": "Concepción del Oro",
