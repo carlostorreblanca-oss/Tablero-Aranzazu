@@ -5,7 +5,7 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-11 06:33",
+  "actualizado": "2026-12-11 17:33",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
    "baseDatos": 1796861710990,
@@ -3647,6 +3647,54 @@
  ],
  "eventosFotos": [
   {
+   "id": "turnodic07-0",
+   "evento": "turnodic07",
+   "categoria": "Convivencia",
+   "titulo": "Comida de cambio de turno · hamburguesa de arrachera",
+   "fecha": "7 dic",
+   "lugar": "Comedor del proyecto",
+   "descripcion": "Comida en el comedor por el cambio de turno, con hamburguesa de arrachera, papas y refresco para el personal.",
+   "imagen": "eventos/turnodic071.jpg",
+   "foto": 1,
+   "fotosEvento": 4
+  },
+  {
+   "id": "turnodic07-1",
+   "evento": "turnodic07",
+   "categoria": "Convivencia",
+   "titulo": "Comida de cambio de turno · hamburguesa de arrachera",
+   "fecha": "7 dic",
+   "lugar": "Comedor del proyecto",
+   "descripcion": "Comida en el comedor por el cambio de turno, con hamburguesa de arrachera, papas y refresco para el personal.",
+   "imagen": "eventos/turnodic072.jpg",
+   "foto": 2,
+   "fotosEvento": 4
+  },
+  {
+   "id": "turnodic07-2",
+   "evento": "turnodic07",
+   "categoria": "Convivencia",
+   "titulo": "Comida de cambio de turno · hamburguesa de arrachera",
+   "fecha": "7 dic",
+   "lugar": "Comedor del proyecto",
+   "descripcion": "Comida en el comedor por el cambio de turno, con hamburguesa de arrachera, papas y refresco para el personal.",
+   "imagen": "eventos/turnodic073.jpg",
+   "foto": 3,
+   "fotosEvento": 4
+  },
+  {
+   "id": "turnodic07-3",
+   "evento": "turnodic07",
+   "categoria": "Convivencia",
+   "titulo": "Comida de cambio de turno · hamburguesa de arrachera",
+   "fecha": "7 dic",
+   "lugar": "Comedor del proyecto",
+   "descripcion": "Comida en el comedor por el cambio de turno, con hamburguesa de arrachera, papas y refresco para el personal.",
+   "imagen": "eventos/turnodic074.jpg",
+   "foto": 4,
+   "fotosEvento": 4
+  },
+  {
    "id": "diahombre-0",
    "evento": "diahombre",
    "categoria": "Convivencia",
@@ -3933,66 +3981,6 @@
    "imagen": "eventos/concursobr8.jpg",
    "foto": 8,
    "fotosEvento": 8
-  },
-  {
-   "id": "brigadanov18-0",
-   "evento": "brigadanov18",
-   "categoria": "Capacitación",
-   "titulo": "Brigada de emergencia: capacitación de primeros auxilios",
-   "fecha": "18 nov",
-   "lugar": "Sala de capacitación",
-   "descripcion": "Sesión de capacitación para la brigada de emergencia sobre primeros auxilios y las normas NOM-002, NOM-005, NOM-023 y NOM-030 de la STPS.",
-   "imagen": "eventos/brigadanov1.jpg",
-   "foto": 1,
-   "fotosEvento": 5
-  },
-  {
-   "id": "brigadanov18-1",
-   "evento": "brigadanov18",
-   "categoria": "Capacitación",
-   "titulo": "Brigada de emergencia: capacitación de primeros auxilios",
-   "fecha": "18 nov",
-   "lugar": "Sala de capacitación",
-   "descripcion": "Sesión de capacitación para la brigada de emergencia sobre primeros auxilios y las normas NOM-002, NOM-005, NOM-023 y NOM-030 de la STPS.",
-   "imagen": "eventos/brigadanov2.jpg",
-   "foto": 2,
-   "fotosEvento": 5
-  },
-  {
-   "id": "brigadanov18-2",
-   "evento": "brigadanov18",
-   "categoria": "Capacitación",
-   "titulo": "Brigada de emergencia: capacitación de primeros auxilios",
-   "fecha": "18 nov",
-   "lugar": "Sala de capacitación",
-   "descripcion": "Sesión de capacitación para la brigada de emergencia sobre primeros auxilios y las normas NOM-002, NOM-005, NOM-023 y NOM-030 de la STPS.",
-   "imagen": "eventos/brigadanov3.jpg",
-   "foto": 3,
-   "fotosEvento": 5
-  },
-  {
-   "id": "brigadanov18-3",
-   "evento": "brigadanov18",
-   "categoria": "Capacitación",
-   "titulo": "Brigada de emergencia: capacitación de primeros auxilios",
-   "fecha": "18 nov",
-   "lugar": "Sala de capacitación",
-   "descripcion": "Sesión de capacitación para la brigada de emergencia sobre primeros auxilios y las normas NOM-002, NOM-005, NOM-023 y NOM-030 de la STPS.",
-   "imagen": "eventos/brigadanov4.jpg",
-   "foto": 4,
-   "fotosEvento": 5
-  },
-  {
-   "id": "brigadanov18-4",
-   "evento": "brigadanov18",
-   "categoria": "Capacitación",
-   "titulo": "Brigada de emergencia: capacitación de primeros auxilios",
-   "fecha": "18 nov",
-   "lugar": "Sala de capacitación",
-   "descripcion": "Sesión de capacitación para la brigada de emergencia sobre primeros auxilios y las normas NOM-002, NOM-005, NOM-023 y NOM-030 de la STPS.",
-   "imagen": "eventos/brigadanov5.jpg",
-   "foto": 5,
-   "fotosEvento": 5
   }
  ],
  "avisosTicker": [
