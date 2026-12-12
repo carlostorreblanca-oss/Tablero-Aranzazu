@@ -5,7 +5,7 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-11 17:33",
+  "actualizado": "2026-12-12 06:33",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
    "baseDatos": 1796861710990,
@@ -17,36 +17,36 @@
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "11 dic 2026",
-   "diasAcumulados": 10,
+   "corte": "12 dic 2026",
+   "diasAcumulados": 11,
    "total": {
-    "dia": 122,
-    "acum": 1406,
+    "dia": 120,
+    "acum": 1595,
     "meta": 4892,
-    "plan": 1578,
-    "pctProgramado": 32
+    "plan": 1736,
+    "pctProgramado": 35
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 1,
-     "acum": 19,
+     "dia": 3,
+     "acum": 24,
      "meta": 152,
-     "plan": 49
+     "plan": 54
     },
     {
      "nombre": "Supervisores",
-     "dia": 22,
-     "acum": 160,
+     "dia": 27,
+     "acum": 202,
      "meta": 620,
-     "plan": 200
+     "plan": 220
     },
     {
      "nombre": "Operadores",
-     "dia": 99,
-     "acum": 1227,
+     "dia": 90,
+     "acum": 1369,
      "meta": 4120,
-     "plan": 1329
+     "plan": 1462
     }
    ],
    "toleranciaAmarillo": 5
@@ -3984,7 +3984,7 @@
   }
  ],
  "avisosTicker": [
-  "Platica de Seguridad: Parada De Seguridad"
+  "Platica de Seguridad: Reglamento Interno De Trabajo"
  ],
  "clima": {
   "lugar": "Concepción del Oro",
