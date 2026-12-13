@@ -5,7 +5,7 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-12 08:39",
+  "actualizado": "2026-12-13 06:33",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
    "baseDatos": 1796861710990,
@@ -17,36 +17,36 @@
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "12 dic 2026",
-   "diasAcumulados": 11,
+   "corte": "13 dic 2026",
+   "diasAcumulados": 12,
    "total": {
-    "dia": 120,
-    "acum": 1595,
+    "dia": 158,
+    "acum": 1797,
     "meta": 4892,
-    "plan": 1736,
-    "pctProgramado": 35
+    "plan": 1894,
+    "pctProgramado": 39
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 3,
-     "acum": 24,
+     "dia": 2,
+     "acum": 26,
      "meta": 152,
-     "plan": 54
+     "plan": 59
     },
     {
      "nombre": "Supervisores",
      "dia": 27,
-     "acum": 202,
+     "acum": 231,
      "meta": 620,
-     "plan": 220
+     "plan": 240
     },
     {
      "nombre": "Operadores",
-     "dia": 90,
-     "acum": 1369,
+     "dia": 129,
+     "acum": 1540,
      "meta": 4120,
-     "plan": 1462
+     "plan": 1595
     }
    ],
    "toleranciaAmarillo": 5
@@ -3984,7 +3984,7 @@
   }
  ],
  "avisosTicker": [
-  "Platica de Seguridad: Reglamento Interno De Trabajo"
+  "Platica de Seguridad: Gmr Trabajos Espacios Confinados"
  ],
  "clima": {
   "lugar": "Concepción del Oro",
