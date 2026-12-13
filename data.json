@@ -5,7 +5,7 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-13 06:33",
+  "actualizado": "2026-12-13 09:33",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
    "baseDatos": 1796861710990,
@@ -20,8 +20,8 @@
    "corte": "13 dic 2026",
    "diasAcumulados": 12,
    "total": {
-    "dia": 158,
-    "acum": 1797,
+    "dia": 164,
+    "acum": 1829,
     "meta": 4892,
     "plan": 1894,
     "pctProgramado": 39
@@ -43,8 +43,8 @@
     },
     {
      "nombre": "Operadores",
-     "dia": 129,
-     "acum": 1540,
+     "dia": 135,
+     "acum": 1572,
      "meta": 4120,
      "plan": 1595
     }
