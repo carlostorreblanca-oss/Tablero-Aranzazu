@@ -5,11 +5,11 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-14 06:33",
+  "actualizado": "2026-12-14 09:34",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1796861710990,
-   "csvh": "cb9528575be7"
+   "baseDatos": 1797252007488,
+   "csvh": "36416c645adf"
   },
   "tema": "dic"
  },
@@ -186,15 +186,6 @@
    "unidad": "Operaciones",
    "cumpleanos": "08-06",
    "ingreso": "2012-03-22",
-   "foto": ""
-  },
-  {
-   "id": 13,
-   "nombre": "Hernandez Ayala Edgar Rafael",
-   "puesto": "Operador de Jumbo Anclador",
-   "unidad": "Operaciones",
-   "cumpleanos": "08-22",
-   "ingreso": "2018-07-31",
    "foto": ""
   },
   {
@@ -563,15 +554,6 @@
    "puesto": "Operador de Barrenacion Larga",
    "unidad": "Operaciones",
    "cumpleanos": "03-16",
-   "ingreso": "2018-08-26",
-   "foto": ""
-  },
-  {
-   "id": 61,
-   "nombre": "Camacho Cruz Juan Carlos",
-   "puesto": "Electrico",
-   "unidad": "Mantenimiento",
-   "cumpleanos": "05-12",
    "ingreso": "2018-08-26",
    "foto": ""
   },
@@ -3159,15 +3141,6 @@
    "foto": ""
   },
   {
-   "id": 416,
-   "nombre": "Morales Moreno Oscar Guillermo",
-   "puesto": "Operador de Jumbo Lineal",
-   "unidad": "Operaciones",
-   "cumpleanos": "12-24",
-   "ingreso": "2026-07-30",
-   "foto": ""
-  },
-  {
    "id": 417,
    "nombre": "Saenz Rosales Raul Fernando",
    "puesto": "Operador de Jumbo Lineal",
@@ -3546,15 +3519,6 @@
    "foto": ""
   },
   {
-   "id": 468,
-   "nombre": "Serafin Pintor Hallyer de Rene",
-   "puesto": "Operador de Jumbo Anclador",
-   "unidad": "Operaciones",
-   "cumpleanos": "05-04",
-   "ingreso": "2026-10-22",
-   "foto": ""
-  },
-  {
    "id": 469,
    "nombre": "Muñoz Gutierrez Jose de Jesus",
    "puesto": "Operador de Scooptram",
@@ -3642,6 +3606,15 @@
    "unidad": "Mantenimiento",
    "cumpleanos": "07-25",
    "ingreso": "2026-12-01",
+   "foto": ""
+  },
+  {
+   "id": 480,
+   "nombre": "Garcia Martinez Ricardo Jeovanny",
+   "puesto": "Paramedico",
+   "unidad": "Seguridad",
+   "cumpleanos": "04-16",
+   "ingreso": "2026-12-12",
    "foto": ""
   }
  ],
