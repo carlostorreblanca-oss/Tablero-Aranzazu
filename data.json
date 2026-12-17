@@ -5,10 +5,10 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-16 06:32",
+  "actualizado": "2026-12-17 06:32",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1797252007488,
+   "baseDatos": 1797465736569,
    "csvh": "36416c645adf"
   },
   "tema": "dic"
@@ -17,36 +17,36 @@
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "16 dic 2026",
-   "diasAcumulados": 15,
+   "corte": "17 dic 2026",
+   "diasAcumulados": 16,
    "total": {
-    "dia": 78,
-    "acum": 2172,
+    "dia": 90,
+    "acum": 2316,
     "meta": 4892,
-    "plan": 2367,
-    "pctProgramado": 48
+    "plan": 2525,
+    "pctProgramado": 52
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 3,
-     "acum": 45,
+     "dia": 6,
+     "acum": 53,
      "meta": 152,
-     "plan": 74
+     "plan": 78
     },
     {
      "nombre": "Supervisores",
-     "dia": 2,
-     "acum": 288,
+     "dia": 11,
+     "acum": 302,
      "meta": 620,
-     "plan": 300
+     "plan": 320
     },
     {
      "nombre": "Operadores",
      "dia": 73,
-     "acum": 1839,
+     "acum": 1961,
      "meta": 4120,
-     "plan": 1994
+     "plan": 2126
     }
    ],
    "toleranciaAmarillo": 5
@@ -3957,7 +3957,7 @@
   }
  ],
  "avisosTicker": [
-  "Platica de Seguridad: Cominicacion De Riesgos Geomecanicos Actuales"
+  "Platica de Seguridad: Puntos De Hidratacion"
  ],
  "clima": {
   "lugar": "Concepción del Oro",
