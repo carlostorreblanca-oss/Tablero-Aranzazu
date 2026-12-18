@@ -4413,5 +4413,27 @@
    "hasta": "2026-12-31",
    "depto": "Platica de Seguridad"
   }
+ ],
+ "destacados": [
+  {
+   "id": "comite-rosa-2026-12-18",
+   "imagen": "eventos/comite-rosa-2026-12-18.jpg",
+   "desde": "2026-12-18",
+   "hasta": "2026-12-18",
+   "etiqueta": "Aviso importante · Hoy",
+   "titulo": "Capacitación para mujeres",
+   "subtitulo": "Proyecto Aranzazú",
+   "lema": "Reunión para la conformación del <b>Comité Rosa</b>",
+   "temas": [
+    "Equidad de género",
+    "Prevención de la violencia",
+    "Derechos de la mujer"
+   ],
+   "hora": "12:30 p. m.",
+   "fechaTexto": "Hoy · viernes 18 de diciembre",
+   "lugar": "Sala de Pueble",
+   "invitacion": "¡Te invitamos a participar!",
+   "aviso": "HOY 12:30 p. m. · Sala de Pueble: Capacitación para mujeres y reunión para la conformación del Comité Rosa. ¡Te invitamos a participar!"
+  }
  ]
 }

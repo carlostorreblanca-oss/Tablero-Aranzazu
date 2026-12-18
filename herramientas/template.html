@@ -779,6 +779,36 @@ button{font:inherit;color:inherit}
 .slide.dhp.on .dhp-foto{animation:dhfoto .9s cubic-bezier(.2,.8,.25,1) both}.slide.dhp.on .dhp-borde{animation:dhfoto .9s .1s cubic-bezier(.2,.8,.25,1) both}
 @keyframes dhfoto{from{opacity:0;translate:60px 0}to{opacity:1;translate:0 0}}
 @media (prefers-reduced-motion:reduce){.dhp-rayas,.dhp-luz,.slide.dhp.on .dhp-kb,.slide.dhp.on .dhp-txt>*,.slide.dhp.on .dhp-val span,.slide.dhp.on .dhp-foto,.slide.dhp.on .dhp-borde{animation:none}}
+
+/* ===== Aviso destacado con cartel (data.destacados, solo en su vigencia) ===== */
+.slide.dst{background:#2A0F1C;overflow:hidden}
+.slide.dst::after{display:none}
+.dst-bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(34px) saturate(1.3) brightness(.55);transform:scale(1.1)}
+.dst-velo{position:absolute;inset:0;background:radial-gradient(60% 80% at 75% 50%,rgba(232,93,143,.28),transparent 70%),linear-gradient(90deg,rgba(30,8,20,.92) 0%,rgba(30,8,20,.7) 45%,rgba(30,8,20,.15) 100%)}
+.dst-lay{position:absolute;inset:22px 30px 22px 38px;display:flex;gap:28px;align-items:stretch;z-index:3}
+.dst-cartel{position:relative;flex:none;height:100%;aspect-ratio:744/964;order:2;border-radius:10px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 4px rgba(255,255,255,.9),0 0 40px rgba(232,93,143,.55)}
+.dst-cartel img{width:100%;height:100%;object-fit:cover;display:block}
+.dst-txt{flex:1;min-width:0;padding:10px 0 6px;display:flex;flex-direction:column;gap:14px;z-index:3;color:#fff}
+.dst-pill{align-self:flex-start;display:inline-flex;align-items:center;gap:9px;font:800 15px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:#fff;background:#E85D8F;padding:9px 15px;border-radius:99px;box-shadow:0 0 0 0 rgba(232,93,143,.7);animation:dstpulso 2s infinite}
+.dst-pill i{width:9px;height:9px;border-radius:50%;background:#fff}
+@keyframes dstpulso{0%{box-shadow:0 0 0 0 rgba(232,93,143,.7)}70%{box-shadow:0 0 0 16px rgba(232,93,143,0)}100%{box-shadow:0 0 0 0 rgba(232,93,143,0)}}
+.dst-txt h2{margin:4px 0 0;font:900 44px/.95 var(--f-display);letter-spacing:-.01em}
+.dst-txt h2 span{display:block;color:#FFB3CC;font-weight:700;font-size:.78em}
+.dst-txt h4{margin:0;font:700 22px/1.2 var(--f-body);color:#fff}
+.dst-txt h4 b{color:#FF8FB5}
+.dst-temas{display:flex;flex-direction:column;gap:7px;margin:2px 0}
+.dst-temas span{font:600 17px/1.2 var(--f-body);color:rgba(255,255,255,.88);display:flex;align-items:center;gap:10px}
+.dst-temas span::before{content:"";width:8px;height:8px;border-radius:50%;background:#E85D8F;flex:none}
+.dst-cuando{margin-top:auto;display:grid;grid-template-columns:auto 1fr;gap:8px 12px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,179,204,.35);border-radius:12px;padding:14px 16px}
+.dst-cuando b{font:900 30px/1 var(--f-display);color:#fff}
+.dst-cuando small{font:700 14px/1.2 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:#FFB3CC}
+.dst-cuando em{font-style:normal;font:600 17px/1.25 var(--f-body);color:rgba(255,255,255,.9);grid-column:1/-1}
+.slide.dst.on .dst-txt>*{animation:csin .8s both}
+.slide.dst.on .dst-txt>*:nth-child(2){animation-delay:.12s}.slide.dst.on .dst-txt>*:nth-child(3){animation-delay:.24s}.slide.dst.on .dst-txt>*:nth-child(4){animation-delay:.36s}.slide.dst.on .dst-txt>*:nth-child(5){animation-delay:.5s}
+.slide.dst.on .dst-cartel{animation:dstin 1s cubic-bezier(.2,.8,.25,1.1) both,dstflota 6s 1s ease-in-out infinite}
+@keyframes dstin{from{opacity:0;transform:translateY(30px) rotate(3deg) scale(.94)}to{opacity:1;transform:none}}
+@keyframes dstflota{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.dst-pill,.slide.dst.on .dst-txt>*,.slide.dst.on .dst-cartel{animation:none}}
 </style>
 
 <meta name="tablero-build" content="/*__BUILD__*/">
@@ -1207,6 +1237,26 @@ function PortadaHombre({ cls }) {
     <div className="dhp-pie">¡Feliz Día a todos los hombres de la familia CoMinVi · Aranzazu!</div>
   </div>`;
 }
+
+/* ===== Avisos destacados con cartel: data.destacados = [{id, imagen, desde, hasta, ...}] (AAAA-MM-DD, hora de Zacatecas) ===== */
+function claveDia(t) { return `${t.y}-${String(t.m).padStart(2, '0')}-${String(t.d).padStart(2, '0')}`; }
+function destacadosVigentes(lista, t) { const k = claveDia(t); return (Array.isArray(lista) ? lista : []).filter(a => a && a.imagen && (!a.desde || a.desde <= k) && (!a.hasta || k <= a.hasta)); }
+function PortadaDestacado({ cls, d }) {
+  return html`<div className=${cls + ' dst'}>
+    <div className="dst-bg" style=${{ backgroundImage: `url(${d.imagen})` }}></div>
+    <div className="dst-velo"></div>
+    <div className="dst-lay">
+    <div className="dst-cartel"><img src=${d.imagen} alt=${d.titulo || 'Aviso'}/></div>
+    <div className="dst-txt">
+      <span className="dst-pill"><i></i>${d.etiqueta || 'Aviso importante · Hoy'}</span>
+      <h2>${d.titulo}${d.subtitulo && html`<span>${d.subtitulo}</span>`}</h2>
+      ${d.lema && html`<h4 dangerouslySetInnerHTML=${{ __html: d.lema }}></h4>`}
+      ${d.temas && d.temas.length && html`<div className="dst-temas">${d.temas.map(x => html`<span key=${x}>${x}</span>`)}</div>`}
+      ${(d.hora || d.lugar) && html`<div className="dst-cuando"><b>${d.hora}</b><small>${d.fechaTexto || ''}</small>${d.lugar && html`<em>📍 ${d.lugar}${d.invitacion ? ' · ' + d.invitacion : ''}</em>`}</div>`}
+    </div>
+    </div>
+  </div>`;
+}
 function PortadaMuertos({ cls }) {
   return html`<div className=${cls + ' dmp'}>
     <div className="dmp-picado" dangerouslySetInnerHTML=${{ __html: DM_PICADO_PORTADA }}></div>
@@ -1484,12 +1534,12 @@ function MensajePresidente({ cls, pag }) {
   </div>`;
 }
 
-function Carousel({ items, interval, portada, today, presidente, hombre }) {
-  const slides = useMemo(() => (hombre ? [{ tipo: 'hombre', key: 'dh-portada', e: {} }] : []).concat(presidente ? [0, 1].map(q => ({ tipo: 'pres', pag: q, key: 'mp-' + q, e: {} })) : []).concat(portada === 'muertos' ? [{ tipo: 'muertos', key: 'dm-portada', e: {} }] : portada === 'azul' ? [0, 1, 2].map(q => ({ tipo: 'azul', pag: q, key: 'az-' + q, e: {} })) : portada === 'navidad' ? [0, 1].map(q => ({ tipo: 'navidad', pag: q, key: 'nv-' + q, e: {} })) : []).concat(armarDiapositivas(items)), [items, portada, presidente, hombre]);
+function Carousel({ items, interval, portada, today, presidente, hombre, destacados }) {
+  const slides = useMemo(() => { const dst = (destacados || []).map(d => ({ tipo: 'dst', d, key: 'dst-' + d.id, e: {} })); const base = (hombre ? [{ tipo: 'hombre', key: 'dh-portada', e: {} }] : []).concat(presidente ? [0, 1].map(q => ({ tipo: 'pres', pag: q, key: 'mp-' + q, e: {} })) : []).concat(portada === 'muertos' ? [{ tipo: 'muertos', key: 'dm-portada', e: {} }] : portada === 'azul' ? [0, 1, 2].map(q => ({ tipo: 'azul', pag: q, key: 'az-' + q, e: {} })) : portada === 'navidad' ? [0, 1].map(q => ({ tipo: 'navidad', pag: q, key: 'nv-' + q, e: {} })) : []).concat(armarDiapositivas(items)); if (!dst.length) return base; const mid = Math.max(1, Math.floor(base.length / 2)); return dst.concat(base.slice(0, mid), dst.map(x => ({ ...x, key: x.key + '-b' })), base.slice(mid)); }, [items, portada, presidente, hombre, destacados]);
   const [i, setI] = useState(0);
   const prev = useRef(-1);
   const n = slides.length;
-  const dur = s => (s && s.tipo === 'hombre' ? Math.round(interval * 2) : s && s.tipo === 'scrap' ? Math.round(interval * 1.8) : s && s.tipo === 'muertos' ? Math.round(interval * 2) : s && s.tipo === 'azul' ? Math.round(interval * 1.4) : s && s.tipo === 'navidad' ? Math.round(interval * (s.pag ? 1.5 : 1.8)) : s && s.tipo === 'pres' ? Math.round(interval * (s.pag ? 3 : 1.6)) : interval);
+  const dur = s => (s && s.tipo === 'dst' ? Math.round(interval * 2.5) : s && s.tipo === 'hombre' ? Math.round(interval * 2) : s && s.tipo === 'scrap' ? Math.round(interval * 1.8) : s && s.tipo === 'muertos' ? Math.round(interval * 2) : s && s.tipo === 'azul' ? Math.round(interval * 1.4) : s && s.tipo === 'navidad' ? Math.round(interval * (s.pag ? 1.5 : 1.8)) : s && s.tipo === 'pres' ? Math.round(interval * (s.pag ? 3 : 1.6)) : interval);
   useEffect(() => { if (i >= n) setI(0); }, [n]);
   useEffect(() => {
     if (n < 2) return;
@@ -1504,6 +1554,7 @@ function Carousel({ items, interval, portada, today, presidente, hombre }) {
     ${slides.map((s, k) => {
       const e = s.e;
       const ic = CAT_ICON[e.categoria] || 'camera';
+      if (s.tipo === 'dst') return html`<${PortadaDestacado} key=${s.key} d=${s.d} cls=${'slide' + (k === cur ? ' on' : k === prev.current ? ' prev' : '')}/>`;
       if (s.tipo === 'pres') return html`<${MensajePresidente} key=${s.key} pag=${s.pag} cls=${'slide' + (k === cur ? ' on' : k === prev.current ? ' prev' : '')}/>`;
       if (s.tipo === 'navidad') return html`<${PortadaNavidad} key=${s.key} pag=${s.pag} today=${today} cls=${'slide' + (k === cur ? ' on' : k === prev.current ? ' prev' : '')}/>`;
       if (s.tipo === 'azul') return html`<${PortadaAzul} key=${s.key} pag=${s.pag} today=${today} cls=${'slide' + (k === cur ? ' on' : k === prev.current ? ' prev' : '')}/>`;
@@ -1785,6 +1836,7 @@ function App() {
   const muertos = enDiaDeMuertos(today);
   const azul = enNoviembreAzul(today);
   const navidad = enNavidad(today);
+  const destVig = useMemo(() => destacadosVigentes(data && data.destacados, today), [data, today.y, today.m, today.d]);
   const theme = muertos ? DM_TEMA : azul ? AZ_TEMA : navidad ? NV_TEMA : cfg.override
     ? (cfg.auto ? autoTheme : (byId(cfg.themeId) || THEMES[0]))
     : (meta.tema === 'auto' ? autoTheme : (byId(meta.tema) || THEMES[0]));
@@ -1887,6 +1939,7 @@ function App() {
     if (enNavidad(today)) { const nv = NV_AVISOS(today); items.splice(0, 0, ...nv.slice(0, 2)); items.push(...nv.slice(2)); }
     if (enMensajePresidente(today)) items.unshift('Mensaje de nuestro Presidente: cumplir nuestro Código de Conducta es una responsabilidad compartida');
     if (enDiaDeMuertos(today)) items.unshift('Día de Muertos · 1 y 2 de noviembre: recordamos con cariño a nuestros fieles difuntos');
+    destacadosVigentes(data.destacados, today).slice().reverse().forEach(d => { if (d.aviso) items.unshift(d.aviso); });
     if (hoy.length) items.splice(1, 0, `Hoy celebramos el cumpleaños de ${hoy.length > 1 ? hoy.slice(0, -1).join(', ') + ' y ' + hoy[hoy.length - 1] : hoy[0]}. ¡Muchas felicidades de parte de toda la familia CoMinVi!`);
     return items;
   }, [data, today.y, today.m, today.d]);
@@ -1900,7 +1953,7 @@ function App() {
           <main className="main">
             <div className="col left"><${Safety} seg=${data.seguridad || {}} today=${today} soloContador=${capOn}/>${capOn ? html`<${Capacitacion} cap=${cap} today=${today} fin=${capFin}/>` : html`<${Cultura} items=${data.cultura || []}/>`}</div>
             <div className="col mid">
-              <${Carousel} items=${data.eventosFotos || []} interval=${cfg.interval} portada=${muertos ? 'muertos' : azul ? 'azul' : navidad ? 'navidad' : null} presidente=${enMensajePresidente(today)} hombre=${enDiaDelHombre(today)} today=${today}/>
+              <${Carousel} items=${data.eventosFotos || []} interval=${cfg.interval} portada=${muertos ? 'muertos' : azul ? 'azul' : navidad ? 'navidad' : null} presidente=${enMensajePresidente(today)} hombre=${enDiaDelHombre(today)} destacados=${destVig} today=${today}/>
               <${Results} res=${data.resultados || {}} today=${today}/>
             </div>
             <div className="col right"><${People} personal=${data.personal || []} today=${today}/></div>
