@@ -811,7 +811,7 @@ button{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){.dst-pill,.slide.dst.on .dst-txt>*,.slide.dst.on .dst-cartel{animation:none}}
 </style>
 
-<meta name="tablero-build" content="be8a4ea783c8">
+<meta name="tablero-build" content="4c7582111cca">
 <div id="app"></div>
 
 <div id="boot-err" hidden style="position:fixed;left:16px;right:16px;top:16px;z-index:99;padding:16px;border-radius:8px;background:#7F1D1D;color:#FFFFFF;font:600 15px/1.4 system-ui,sans-serif"></div>
@@ -2147,7 +2147,7 @@ function App() {
   /* Datos: data.json publicado junto a la página */
   useEffect(() => {
     let alive = true;
-    const load = () => fetch('data.json', { cache:'no-store' }).then(r => r.ok ? r.json() : null).then(j => { if (alive && j && typeof j === 'object' && j.seguridad) setData(j); }).catch(() => {});
+    const load = () => fetch('data.json?v=' + Date.now(), { cache:'no-store' }).then(r => r.ok ? r.json() : null).then(j => { if (alive && j && typeof j === 'object' && j.seguridad) setData(j); }).catch(() => {});
     load(); const id = setInterval(load, 5 * 60 * 1000);
     return () => { alive = false; clearInterval(id); };
   }, []);

@@ -1844,7 +1844,7 @@ function App() {
   /* Datos: data.json publicado junto a la página */
   useEffect(() => {
     let alive = true;
-    const load = () => fetch('data.json', { cache:'no-store' }).then(r => r.ok ? r.json() : null).then(j => { if (alive && j && typeof j === 'object' && j.seguridad) setData(j); }).catch(() => {});
+    const load = () => fetch('data.json?v=' + Date.now(), { cache:'no-store' }).then(r => r.ok ? r.json() : null).then(j => { if (alive && j && typeof j === 'object' && j.seguridad) setData(j); }).catch(() => {});
     load(); const id = setInterval(load, 5 * 60 * 1000);
     return () => { alive = false; clearInterval(id); };
   }, []);
