@@ -5,10 +5,10 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-18 06:32",
+  "actualizado": "2026-12-19 06:32",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1797530541083,
+   "baseDatos": 1797638544898,
    "csvh": "36416c645adf"
   },
   "tema": "dic"
@@ -17,36 +17,36 @@
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "18 dic 2026",
-   "diasAcumulados": 17,
+   "corte": "19 dic 2026",
+   "diasAcumulados": 18,
    "total": {
-    "dia": 68,
-    "acum": 2414,
+    "dia": 95,
+    "acum": 2554,
     "meta": 4892,
-    "plan": 2683,
-    "pctProgramado": 55
+    "plan": 2841,
+    "pctProgramado": 58
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 1,
+     "dia": 0,
      "acum": 54,
      "meta": 152,
-     "plan": 83
+     "plan": 88
     },
     {
      "nombre": "Supervisores",
-     "dia": 6,
-     "acum": 318,
+     "dia": 22,
+     "acum": 345,
      "meta": 620,
-     "plan": 340
+     "plan": 360
     },
     {
      "nombre": "Operadores",
-     "dia": 61,
-     "acum": 2042,
+     "dia": 73,
+     "acum": 2155,
      "meta": 4120,
-     "plan": 2259
+     "plan": 2392
     }
    ],
    "toleranciaAmarillo": 5
@@ -3957,7 +3957,7 @@
   }
  ],
  "avisosTicker": [
-  "Platica de Seguridad: Parada De Seguridad"
+  "Platica de Seguridad: Valores Cominvi"
  ],
  "clima": {
   "lugar": "Concepción del Oro",
