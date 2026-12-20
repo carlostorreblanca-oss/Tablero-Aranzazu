@@ -1274,7 +1274,7 @@ function PortadaVideo({ cls, v, activo }) {
     <div className="vid-bg" style=${{ backgroundImage: `url(${v.poster || ''})` }}></div>
     <div className="vid-velo"></div>
     <div className="vid-lay">
-      <div className="vid-card"><video ref=${ref} src=${v.video} poster=${v.poster} muted playsInline preload="auto"></video></div>
+      <div className="vid-card"><video ref=${ref} src=${v.video} poster=${v.poster} muted playsInline preload="auto" loop=${!!v.exclusivo}></video></div>
       <div className="vid-txt">
         ${v.etiqueta && html`<span className="vid-pill"><i></i>${v.etiqueta}</span>`}
         <h2>${v.titulo}${v.subtitulo && html`<span>${v.subtitulo}</span>`}</h2>
@@ -1581,7 +1581,7 @@ function MensajePresidente({ cls, pag }) {
 }
 
 function Carousel({ items, interval, portada, today, presidente, hombre, destacados, videos }) {
-  const slides = useMemo(() => { const dst = (destacados || []).map(d => ({ tipo: 'dst', d, key: 'dst-' + d.id, e: {} })); const base = (videos || []).map(v => ({ tipo: 'vid', v, key: 'vid-' + v.id, e: {} })).concat(hombre ? [{ tipo: 'hombre', key: 'dh-portada', e: {} }] : []).concat(presidente ? [0, 1].map(q => ({ tipo: 'pres', pag: q, key: 'mp-' + q, e: {} })) : []).concat(portada === 'muertos' ? [{ tipo: 'muertos', key: 'dm-portada', e: {} }] : portada === 'azul' ? [0, 1, 2].map(q => ({ tipo: 'azul', pag: q, key: 'az-' + q, e: {} })) : portada === 'navidad' ? [0, 1].map(q => ({ tipo: 'navidad', pag: q, key: 'nv-' + q, e: {} })) : []).concat(armarDiapositivas(items)); if (!dst.length) return base; const mid = Math.max(1, Math.floor(base.length / 2)); return dst.concat(base.slice(0, mid), dst.map(x => ({ ...x, key: x.key + '-b' })), base.slice(mid)); }, [items, portada, presidente, hombre, destacados, videos]);
+  const slides = useMemo(() => { const excl = (videos || []).filter(v => v.exclusivo); if (excl.length) return excl.map(v => ({ tipo: 'vid', v, key: 'vid-' + v.id, e: {} })); const dst = (destacados || []).map(d => ({ tipo: 'dst', d, key: 'dst-' + d.id, e: {} })); const base = (videos || []).map(v => ({ tipo: 'vid', v, key: 'vid-' + v.id, e: {} })).concat(hombre ? [{ tipo: 'hombre', key: 'dh-portada', e: {} }] : []).concat(presidente ? [0, 1].map(q => ({ tipo: 'pres', pag: q, key: 'mp-' + q, e: {} })) : []).concat(portada === 'muertos' ? [{ tipo: 'muertos', key: 'dm-portada', e: {} }] : portada === 'azul' ? [0, 1, 2].map(q => ({ tipo: 'azul', pag: q, key: 'az-' + q, e: {} })) : portada === 'navidad' ? [0, 1].map(q => ({ tipo: 'navidad', pag: q, key: 'nv-' + q, e: {} })) : []).concat(armarDiapositivas(items)); if (!dst.length) return base; const mid = Math.max(1, Math.floor(base.length / 2)); return dst.concat(base.slice(0, mid), dst.map(x => ({ ...x, key: x.key + '-b' })), base.slice(mid)); }, [items, portada, presidente, hombre, destacados, videos]);
   const [i, setI] = useState(0);
   const prev = useRef(-1);
   const n = slides.length;

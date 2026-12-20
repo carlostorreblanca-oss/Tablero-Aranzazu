@@ -4367,7 +4367,8 @@
    "fechaTexto": "Domingo 27 de diciembre",
    "hora": "4:00 – 9:00 p. m.",
    "lugar": "Campamento Cabrestante",
-   "nota": "Solo quienes estén presentes en el evento participan en la rifa de regalos."
+   "nota": "Solo quienes estén presentes en el evento participan en la rifa de regalos.",
+   "exclusivo": true
   }
  ]
 }
