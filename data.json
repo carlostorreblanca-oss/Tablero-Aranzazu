@@ -4351,5 +4351,23 @@
    "invitacion": "¡Te invitamos a participar!",
    "aviso": "HOY 12:30 p. m. · Sala de Pueble: Capacitación para mujeres y reunión para la conformación del Comité Rosa. ¡Te invitamos a participar!"
   }
+ ],
+ "videos": [
+  {
+   "id": "posada-2026",
+   "video": "eventos/posada-2026.mp4",
+   "poster": "eventos/posada-2026.jpg",
+   "duracion": 12,
+   "desde": "2026-12-20T00:00",
+   "hasta": "2026-12-27T20:00",
+   "etiqueta": "Invitación · Domingo 27 dic",
+   "titulo": "Posada Navideña",
+   "subtitulo": "CoMinVi 2026",
+   "texto": "Una tarde con comida, música, show, regalos y muchas sorpresas. ¡Nos dará mucho gusto contar con la presencia de todos!",
+   "fechaTexto": "Domingo 27 de diciembre",
+   "hora": "4:00 – 9:00 p. m.",
+   "lugar": "Campamento Cabrestante",
+   "nota": "Solo quienes estén presentes en el evento participan en la rifa de regalos."
+  }
  ]
 }

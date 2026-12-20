@@ -809,6 +809,29 @@ button{font:inherit;color:inherit}
 @keyframes dstin{from{opacity:0;transform:translateY(30px) rotate(3deg) scale(.94)}to{opacity:1;transform:none}}
 @keyframes dstflota{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @media (prefers-reduced-motion:reduce){.dst-pill,.slide.dst.on .dst-txt>*,.slide.dst.on .dst-cartel{animation:none}}
+
+/* ===== Video de invitación (data.videos, vigencia por fecha y hora de Zacatecas; se reproduce una vez por vuelta) ===== */
+.slide.vid{background:#0E2A1C;overflow:hidden}
+.slide.vid::after{display:none}
+.vid-bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(30px) saturate(1.2) brightness(.5);transform:scale(1.1)}
+.vid-velo{position:absolute;inset:0;background:radial-gradient(60% 80% at 75% 50%,rgba(212,175,55,.22),transparent 70%),linear-gradient(90deg,rgba(8,24,16,.94) 0%,rgba(8,24,16,.72) 50%,rgba(8,24,16,.2) 100%)}
+.vid-lay{position:absolute;inset:20px 96px 20px 36px;display:flex;gap:28px;align-items:stretch;z-index:3}
+.vid-card{position:relative;flex:none;height:100%;aspect-ratio:720/1016;order:2;border-radius:10px;overflow:hidden;background:#000;box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 4px #D4AF37,0 0 40px rgba(212,175,55,.45)}
+.vid-card video,.vid-card img{width:100%;height:100%;object-fit:cover;display:block}
+.vid-txt{flex:1;min-width:0;padding:8px 0 4px;display:flex;flex-direction:column;gap:12px;color:#fff}
+.vid-pill{align-self:flex-start;display:inline-flex;align-items:center;gap:9px;font:800 14px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:#2A1A00;background:#D4AF37;padding:9px 15px;border-radius:99px}
+.vid-pill i{width:9px;height:9px;border-radius:50%;background:#B3122E}
+.vid-txt h2{margin:2px 0 0;font:900 46px/.95 var(--f-display);letter-spacing:-.01em}
+.vid-txt h2 span{display:block;color:#F3D77A;font-weight:700;font-size:.62em;margin-top:6px}
+.vid-txt p{margin:0;font:600 17px/1.3 var(--f-body);color:rgba(255,255,255,.9)}
+.vid-cuando{margin-top:auto;display:grid;grid-template-columns:1fr;gap:6px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(212,175,55,.45);border-radius:12px;padding:14px 16px}
+.vid-cuando b{font:900 34px/1.05 var(--f-display);color:#fff;white-space:nowrap;margin-bottom:4px}
+.vid-cuando small{font:700 14px/1.25 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:#F3D77A}
+.vid-cuando em{font-style:normal;font:600 15px/1.3 var(--f-body);color:rgba(255,255,255,.85)}
+.slide.vid.on .vid-txt>*{animation:csin .8s both}
+.slide.vid.on .vid-txt>*:nth-child(2){animation-delay:.12s}.slide.vid.on .vid-txt>*:nth-child(3){animation-delay:.24s}.slide.vid.on .vid-txt>*:nth-child(4){animation-delay:.36s}
+.slide.vid.on .vid-card{animation:dstin 1s cubic-bezier(.2,.8,.25,1.1) both}
+@media (prefers-reduced-motion:reduce){.slide.vid.on .vid-txt>*,.slide.vid.on .vid-card{animation:none}}
 </style>
 
 <meta name="tablero-build" content="/*__BUILD__*/">
@@ -1241,6 +1264,29 @@ function PortadaHombre({ cls }) {
 /* ===== Avisos destacados con cartel: data.destacados = [{id, imagen, desde, hasta, ...}] (AAAA-MM-DD, hora de Zacatecas) ===== */
 function claveDia(t) { return `${t.y}-${String(t.m).padStart(2, '0')}-${String(t.d).padStart(2, '0')}`; }
 function destacadosVigentes(lista, t) { const k = claveDia(t); return (Array.isArray(lista) ? lista : []).filter(a => a && a.imagen && (!a.desde || a.desde <= k) && (!a.hasta || k <= a.hasta)); }
+/* ===== Videos de invitación: data.videos = [{id, video, poster, desde, hasta, duracion, ...}] (desde/hasta AAAA-MM-DDTHH:MM, hora de Zacatecas) ===== */
+function claveHora(t) { return `${claveDia(t)}T${String(t.h).padStart(2, '0')}:${String(t.mi).padStart(2, '0')}`; }
+function videosVigentes(lista, t) { const k = claveHora(t); return (Array.isArray(lista) ? lista : []).filter(v => v && v.video && (!v.desde || v.desde <= k) && (!v.hasta || k < v.hasta)); }
+function PortadaVideo({ cls, v, activo }) {
+  const ref = useRef(null);
+  useEffect(() => { const el = ref.current; if (!el) return; if (activo) { try { el.currentTime = 0; const p = el.play(); if (p && p.catch) p.catch(() => {}); } catch (e) {} } else { try { el.pause(); } catch (e) {} } }, [activo]);
+  return html`<div className=${cls + ' vid'} aria-hidden=${!activo}>
+    <div className="vid-bg" style=${{ backgroundImage: `url(${v.poster || ''})` }}></div>
+    <div className="vid-velo"></div>
+    <div className="vid-lay">
+      <div className="vid-card"><video ref=${ref} src=${v.video} poster=${v.poster} muted playsInline preload="auto"></video></div>
+      <div className="vid-txt">
+        ${v.etiqueta && html`<span className="vid-pill"><i></i>${v.etiqueta}</span>`}
+        <h2>${v.titulo}${v.subtitulo && html`<span>${v.subtitulo}</span>`}</h2>
+        ${v.texto && html`<p>${v.texto}</p>`}
+        <div className="vid-cuando">
+          ${v.fechaTexto && html`<small>${v.fechaTexto}</small>`}${v.hora && html`<b>${v.hora}</b>`}
+          ${v.lugar && html`<em>📍 ${v.lugar}</em>`}${v.nota && html`<em>🎁 ${v.nota}</em>`}
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
 function PortadaDestacado({ cls, d }) {
   return html`<div className=${cls + ' dst'}>
     <div className="dst-bg" style=${{ backgroundImage: `url(${d.imagen})` }}></div>
@@ -1534,12 +1580,12 @@ function MensajePresidente({ cls, pag }) {
   </div>`;
 }
 
-function Carousel({ items, interval, portada, today, presidente, hombre, destacados }) {
-  const slides = useMemo(() => { const dst = (destacados || []).map(d => ({ tipo: 'dst', d, key: 'dst-' + d.id, e: {} })); const base = (hombre ? [{ tipo: 'hombre', key: 'dh-portada', e: {} }] : []).concat(presidente ? [0, 1].map(q => ({ tipo: 'pres', pag: q, key: 'mp-' + q, e: {} })) : []).concat(portada === 'muertos' ? [{ tipo: 'muertos', key: 'dm-portada', e: {} }] : portada === 'azul' ? [0, 1, 2].map(q => ({ tipo: 'azul', pag: q, key: 'az-' + q, e: {} })) : portada === 'navidad' ? [0, 1].map(q => ({ tipo: 'navidad', pag: q, key: 'nv-' + q, e: {} })) : []).concat(armarDiapositivas(items)); if (!dst.length) return base; const mid = Math.max(1, Math.floor(base.length / 2)); return dst.concat(base.slice(0, mid), dst.map(x => ({ ...x, key: x.key + '-b' })), base.slice(mid)); }, [items, portada, presidente, hombre, destacados]);
+function Carousel({ items, interval, portada, today, presidente, hombre, destacados, videos }) {
+  const slides = useMemo(() => { const dst = (destacados || []).map(d => ({ tipo: 'dst', d, key: 'dst-' + d.id, e: {} })); const base = (videos || []).map(v => ({ tipo: 'vid', v, key: 'vid-' + v.id, e: {} })).concat(hombre ? [{ tipo: 'hombre', key: 'dh-portada', e: {} }] : []).concat(presidente ? [0, 1].map(q => ({ tipo: 'pres', pag: q, key: 'mp-' + q, e: {} })) : []).concat(portada === 'muertos' ? [{ tipo: 'muertos', key: 'dm-portada', e: {} }] : portada === 'azul' ? [0, 1, 2].map(q => ({ tipo: 'azul', pag: q, key: 'az-' + q, e: {} })) : portada === 'navidad' ? [0, 1].map(q => ({ tipo: 'navidad', pag: q, key: 'nv-' + q, e: {} })) : []).concat(armarDiapositivas(items)); if (!dst.length) return base; const mid = Math.max(1, Math.floor(base.length / 2)); return dst.concat(base.slice(0, mid), dst.map(x => ({ ...x, key: x.key + '-b' })), base.slice(mid)); }, [items, portada, presidente, hombre, destacados, videos]);
   const [i, setI] = useState(0);
   const prev = useRef(-1);
   const n = slides.length;
-  const dur = s => (s && s.tipo === 'dst' ? Math.round(interval * 2.5) : s && s.tipo === 'hombre' ? Math.round(interval * 2) : s && s.tipo === 'scrap' ? Math.round(interval * 1.8) : s && s.tipo === 'muertos' ? Math.round(interval * 2) : s && s.tipo === 'azul' ? Math.round(interval * 1.4) : s && s.tipo === 'navidad' ? Math.round(interval * (s.pag ? 1.5 : 1.8)) : s && s.tipo === 'pres' ? Math.round(interval * (s.pag ? 3 : 1.6)) : interval);
+  const dur = s => (s && s.tipo === 'vid' ? Math.ceil((+s.v.duracion || 12) + 1.5) : s && s.tipo === 'dst' ? Math.round(interval * 2.5) : s && s.tipo === 'hombre' ? Math.round(interval * 2) : s && s.tipo === 'scrap' ? Math.round(interval * 1.8) : s && s.tipo === 'muertos' ? Math.round(interval * 2) : s && s.tipo === 'azul' ? Math.round(interval * 1.4) : s && s.tipo === 'navidad' ? Math.round(interval * (s.pag ? 1.5 : 1.8)) : s && s.tipo === 'pres' ? Math.round(interval * (s.pag ? 3 : 1.6)) : interval);
   useEffect(() => { if (i >= n) setI(0); }, [n]);
   useEffect(() => {
     if (n < 2) return;
@@ -1554,6 +1600,7 @@ function Carousel({ items, interval, portada, today, presidente, hombre, destaca
     ${slides.map((s, k) => {
       const e = s.e;
       const ic = CAT_ICON[e.categoria] || 'camera';
+      if (s.tipo === 'vid') return html`<${PortadaVideo} key=${s.key} v=${s.v} activo=${k === cur} cls=${'slide' + (k === cur ? ' on' : k === prev.current ? ' prev' : '')}/>`;
       if (s.tipo === 'dst') return html`<${PortadaDestacado} key=${s.key} d=${s.d} cls=${'slide' + (k === cur ? ' on' : k === prev.current ? ' prev' : '')}/>`;
       if (s.tipo === 'pres') return html`<${MensajePresidente} key=${s.key} pag=${s.pag} cls=${'slide' + (k === cur ? ' on' : k === prev.current ? ' prev' : '')}/>`;
       if (s.tipo === 'navidad') return html`<${PortadaNavidad} key=${s.key} pag=${s.pag} today=${today} cls=${'slide' + (k === cur ? ' on' : k === prev.current ? ' prev' : '')}/>`;
@@ -1837,6 +1884,7 @@ function App() {
   const azul = enNoviembreAzul(today);
   const navidad = enNavidad(today);
   const destVig = useMemo(() => destacadosVigentes(data && data.destacados, today), [data, today.y, today.m, today.d]);
+  const vidVig = useMemo(() => videosVigentes(data && data.videos, today), [data, today.y, today.m, today.d, today.h, today.mi]);
   const theme = muertos ? DM_TEMA : azul ? AZ_TEMA : navidad ? NV_TEMA : cfg.override
     ? (cfg.auto ? autoTheme : (byId(cfg.themeId) || THEMES[0]))
     : (meta.tema === 'auto' ? autoTheme : (byId(meta.tema) || THEMES[0]));
@@ -1953,7 +2001,7 @@ function App() {
           <main className="main">
             <div className="col left"><${Safety} seg=${data.seguridad || {}} today=${today} soloContador=${capOn}/>${capOn ? html`<${Capacitacion} cap=${cap} today=${today} fin=${capFin}/>` : html`<${Cultura} items=${data.cultura || []}/>`}</div>
             <div className="col mid">
-              <${Carousel} items=${data.eventosFotos || []} interval=${cfg.interval} portada=${muertos ? 'muertos' : azul ? 'azul' : navidad ? 'navidad' : null} presidente=${enMensajePresidente(today)} hombre=${enDiaDelHombre(today)} destacados=${destVig} today=${today}/>
+              <${Carousel} items=${data.eventosFotos || []} interval=${cfg.interval} portada=${muertos ? 'muertos' : azul ? 'azul' : navidad ? 'navidad' : null} presidente=${enMensajePresidente(today)} hombre=${enDiaDelHombre(today)} destacados=${destVig} videos=${vidVig} today=${today}/>
               <${Results} res=${data.resultados || {}} today=${today}/>
             </div>
             <div className="col right"><${People} personal=${data.personal || []} today=${today}/></div>
