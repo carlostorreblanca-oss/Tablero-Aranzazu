@@ -5,10 +5,10 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-20 16:30",
+  "actualizado": "2026-12-20 17:32",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1797638544898,
+   "baseDatos": 1797789765777,
    "csvh": "36416c645adf"
   },
   "tema": "dic"
@@ -3344,15 +3344,6 @@
    "puesto": "Mecanico",
    "unidad": "Mantenimiento",
    "cumpleanos": "09-25",
-   "ingreso": "2026-09-10",
-   "foto": ""
-  },
-  {
-   "id": 447,
-   "nombre": "Jaramillo Granados Luis Enrique",
-   "puesto": "Capitan de Mina",
-   "unidad": "Operaciones",
-   "cumpleanos": "07-15",
    "ingreso": "2026-09-10",
    "foto": ""
   },
