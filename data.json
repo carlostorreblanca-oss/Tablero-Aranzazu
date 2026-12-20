@@ -5,7 +5,7 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-19 10:52",
+  "actualizado": "2026-12-20 06:32",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
    "baseDatos": 1797638544898,
@@ -17,36 +17,36 @@
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "19 dic 2026",
-   "diasAcumulados": 18,
+   "corte": "20 dic 2026",
+   "diasAcumulados": 19,
    "total": {
-    "dia": 95,
-    "acum": 2554,
+    "dia": 117,
+    "acum": 2689,
     "meta": 4892,
-    "plan": 2841,
-    "pctProgramado": 58
+    "plan": 2998,
+    "pctProgramado": 61
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 0,
-     "acum": 54,
+     "dia": 11,
+     "acum": 66,
      "meta": 152,
-     "plan": 88
+     "plan": 93
     },
     {
      "nombre": "Supervisores",
-     "dia": 22,
-     "acum": 345,
+     "dia": 20,
+     "acum": 367,
      "meta": 620,
-     "plan": 360
+     "plan": 380
     },
     {
      "nombre": "Operadores",
-     "dia": 73,
-     "acum": 2155,
+     "dia": 86,
+     "acum": 2256,
      "meta": 4120,
-     "plan": 2392
+     "plan": 2525
     }
    ],
    "toleranciaAmarillo": 5
@@ -3620,6 +3620,114 @@
  ],
  "eventosFotos": [
   {
+   "id": "brigadadic18-0",
+   "evento": "brigadadic18",
+   "categoria": "Capacitación",
+   "titulo": "Brigada de emergencia: prevención y combate de incendios",
+   "fecha": "18 dic",
+   "lugar": "Sala de capacitación",
+   "descripcion": "Sesión de capacitación para la brigada de emergencia sobre la NOM-002-STPS-2010, prevención y combate de incendios.",
+   "imagen": "eventos/brigadadic1.jpg",
+   "foto": 1,
+   "fotosEvento": 5
+  },
+  {
+   "id": "brigadadic18-1",
+   "evento": "brigadadic18",
+   "categoria": "Capacitación",
+   "titulo": "Brigada de emergencia: prevención y combate de incendios",
+   "fecha": "18 dic",
+   "lugar": "Sala de capacitación",
+   "descripcion": "Sesión de capacitación para la brigada de emergencia sobre la NOM-002-STPS-2010, prevención y combate de incendios.",
+   "imagen": "eventos/brigadadic2.jpg",
+   "foto": 2,
+   "fotosEvento": 5
+  },
+  {
+   "id": "brigadadic18-2",
+   "evento": "brigadadic18",
+   "categoria": "Capacitación",
+   "titulo": "Brigada de emergencia: prevención y combate de incendios",
+   "fecha": "18 dic",
+   "lugar": "Sala de capacitación",
+   "descripcion": "Sesión de capacitación para la brigada de emergencia sobre la NOM-002-STPS-2010, prevención y combate de incendios.",
+   "imagen": "eventos/brigadadic3.jpg",
+   "foto": 3,
+   "fotosEvento": 5
+  },
+  {
+   "id": "brigadadic18-3",
+   "evento": "brigadadic18",
+   "categoria": "Capacitación",
+   "titulo": "Brigada de emergencia: prevención y combate de incendios",
+   "fecha": "18 dic",
+   "lugar": "Sala de capacitación",
+   "descripcion": "Sesión de capacitación para la brigada de emergencia sobre la NOM-002-STPS-2010, prevención y combate de incendios.",
+   "imagen": "eventos/brigadadic4.jpg",
+   "foto": 4,
+   "fotosEvento": 5
+  },
+  {
+   "id": "brigadadic18-4",
+   "evento": "brigadadic18",
+   "categoria": "Capacitación",
+   "titulo": "Brigada de emergencia: prevención y combate de incendios",
+   "fecha": "18 dic",
+   "lugar": "Sala de capacitación",
+   "descripcion": "Sesión de capacitación para la brigada de emergencia sobre la NOM-002-STPS-2010, prevención y combate de incendios.",
+   "imagen": "eventos/brigadadic5.jpg",
+   "foto": 5,
+   "fotosEvento": 5
+  },
+  {
+   "id": "comiterosa-0",
+   "evento": "comiterosa",
+   "categoria": "Capacitación",
+   "titulo": "Reunión para la conformación del Comité Rosa",
+   "fecha": "18 dic",
+   "lugar": "Sala de Pueble",
+   "descripcion": "Capacitación para las mujeres del proyecto y reunión para conformar el Comité Rosa, con presentación sobre el origen y la evolución de la equidad.",
+   "imagen": "eventos/comiterosa1.jpg",
+   "foto": 1,
+   "fotosEvento": 4
+  },
+  {
+   "id": "comiterosa-1",
+   "evento": "comiterosa",
+   "categoria": "Capacitación",
+   "titulo": "Reunión para la conformación del Comité Rosa",
+   "fecha": "18 dic",
+   "lugar": "Sala de Pueble",
+   "descripcion": "Capacitación para las mujeres del proyecto y reunión para conformar el Comité Rosa, con presentación sobre el origen y la evolución de la equidad.",
+   "imagen": "eventos/comiterosa2.jpg",
+   "foto": 2,
+   "fotosEvento": 4
+  },
+  {
+   "id": "comiterosa-2",
+   "evento": "comiterosa",
+   "categoria": "Capacitación",
+   "titulo": "Reunión para la conformación del Comité Rosa",
+   "fecha": "18 dic",
+   "lugar": "Sala de Pueble",
+   "descripcion": "Capacitación para las mujeres del proyecto y reunión para conformar el Comité Rosa, con presentación sobre el origen y la evolución de la equidad.",
+   "imagen": "eventos/comiterosa3.jpg",
+   "foto": 3,
+   "fotosEvento": 4
+  },
+  {
+   "id": "comiterosa-3",
+   "evento": "comiterosa",
+   "categoria": "Capacitación",
+   "titulo": "Reunión para la conformación del Comité Rosa",
+   "fecha": "18 dic",
+   "lugar": "Sala de Pueble",
+   "descripcion": "Capacitación para las mujeres del proyecto y reunión para conformar el Comité Rosa, con presentación sobre el origen y la evolución de la equidad.",
+   "imagen": "eventos/comiterosa4.jpg",
+   "foto": 4,
+   "fotosEvento": 4
+  },
+  {
    "id": "turnodic07-0",
    "evento": "turnodic07",
    "categoria": "Convivencia",
@@ -3762,202 +3870,10 @@
    "imagen": "eventos/diahombre8.jpg",
    "foto": 8,
    "fotosEvento": 8
-  },
-  {
-   "id": "cumplenov-0",
-   "evento": "cumplenov",
-   "categoria": "Celebración",
-   "titulo": "Cumpleañeros de noviembre",
-   "fecha": "28 nov",
-   "lugar": "Mina Aranzazu · RIT",
-   "descripcion": "Pastel Cominvi, café y bolsas de regalo para los cumpleañeros de noviembre durante el RIT.",
-   "imagen": "eventos/cumplenov1.jpg",
-   "foto": 1,
-   "fotosEvento": 8
-  },
-  {
-   "id": "cumplenov-1",
-   "evento": "cumplenov",
-   "categoria": "Celebración",
-   "titulo": "Cumpleañeros de noviembre",
-   "fecha": "28 nov",
-   "lugar": "Mina Aranzazu · RIT",
-   "descripcion": "Pastel Cominvi, café y bolsas de regalo para los cumpleañeros de noviembre durante el RIT.",
-   "imagen": "eventos/cumplenov2.jpg",
-   "foto": 2,
-   "fotosEvento": 8
-  },
-  {
-   "id": "cumplenov-2",
-   "evento": "cumplenov",
-   "categoria": "Celebración",
-   "titulo": "Cumpleañeros de noviembre",
-   "fecha": "28 nov",
-   "lugar": "Mina Aranzazu · RIT",
-   "descripcion": "Pastel Cominvi, café y bolsas de regalo para los cumpleañeros de noviembre durante el RIT.",
-   "imagen": "eventos/cumplenov3.jpg",
-   "foto": 3,
-   "fotosEvento": 8
-  },
-  {
-   "id": "cumplenov-3",
-   "evento": "cumplenov",
-   "categoria": "Celebración",
-   "titulo": "Cumpleañeros de noviembre",
-   "fecha": "28 nov",
-   "lugar": "Mina Aranzazu · RIT",
-   "descripcion": "Pastel Cominvi, café y bolsas de regalo para los cumpleañeros de noviembre durante el RIT.",
-   "imagen": "eventos/cumplenov4.jpg",
-   "foto": 4,
-   "fotosEvento": 8
-  },
-  {
-   "id": "cumplenov-4",
-   "evento": "cumplenov",
-   "categoria": "Celebración",
-   "titulo": "Cumpleañeros de noviembre",
-   "fecha": "28 nov",
-   "lugar": "Mina Aranzazu · RIT",
-   "descripcion": "Pastel Cominvi, café y bolsas de regalo para los cumpleañeros de noviembre durante el RIT.",
-   "imagen": "eventos/cumplenov5.jpg",
-   "foto": 5,
-   "fotosEvento": 8
-  },
-  {
-   "id": "cumplenov-5",
-   "evento": "cumplenov",
-   "categoria": "Celebración",
-   "titulo": "Cumpleañeros de noviembre",
-   "fecha": "28 nov",
-   "lugar": "Mina Aranzazu · RIT",
-   "descripcion": "Pastel Cominvi, café y bolsas de regalo para los cumpleañeros de noviembre durante el RIT.",
-   "imagen": "eventos/cumplenov6.jpg",
-   "foto": 6,
-   "fotosEvento": 8
-  },
-  {
-   "id": "cumplenov-6",
-   "evento": "cumplenov",
-   "categoria": "Celebración",
-   "titulo": "Cumpleañeros de noviembre",
-   "fecha": "28 nov",
-   "lugar": "Mina Aranzazu · RIT",
-   "descripcion": "Pastel Cominvi, café y bolsas de regalo para los cumpleañeros de noviembre durante el RIT.",
-   "imagen": "eventos/cumplenov7.jpg",
-   "foto": 7,
-   "fotosEvento": 8
-  },
-  {
-   "id": "cumplenov-7",
-   "evento": "cumplenov",
-   "categoria": "Celebración",
-   "titulo": "Cumpleañeros de noviembre",
-   "fecha": "28 nov",
-   "lugar": "Mina Aranzazu · RIT",
-   "descripcion": "Pastel Cominvi, café y bolsas de regalo para los cumpleañeros de noviembre durante el RIT.",
-   "imagen": "eventos/cumplenov8.jpg",
-   "foto": 8,
-   "fotosEvento": 8
-  },
-  {
-   "id": "concursobrig-0",
-   "evento": "concursobrig",
-   "categoria": "Capacitación",
-   "titulo": "XVIII Competencia Nacional de Cuadrillas de Rescate",
-   "fecha": "25 nov",
-   "lugar": "Torreón, Coahuila",
-   "descripcion": "La cuadrilla de rescate de Aranzazu participó en la XVIII Competencia Nacional de Cuadrillas de Rescate.",
-   "imagen": "eventos/concursobr1.jpg",
-   "foto": 1,
-   "fotosEvento": 8
-  },
-  {
-   "id": "concursobrig-1",
-   "evento": "concursobrig",
-   "categoria": "Capacitación",
-   "titulo": "XVIII Competencia Nacional de Cuadrillas de Rescate",
-   "fecha": "25 nov",
-   "lugar": "Torreón, Coahuila",
-   "descripcion": "La cuadrilla de rescate de Aranzazu participó en la XVIII Competencia Nacional de Cuadrillas de Rescate.",
-   "imagen": "eventos/concursobr2.jpg",
-   "foto": 2,
-   "fotosEvento": 8
-  },
-  {
-   "id": "concursobrig-2",
-   "evento": "concursobrig",
-   "categoria": "Capacitación",
-   "titulo": "XVIII Competencia Nacional de Cuadrillas de Rescate",
-   "fecha": "25 nov",
-   "lugar": "Torreón, Coahuila",
-   "descripcion": "La cuadrilla de rescate de Aranzazu participó en la XVIII Competencia Nacional de Cuadrillas de Rescate.",
-   "imagen": "eventos/concursobr3.jpg",
-   "foto": 3,
-   "fotosEvento": 8
-  },
-  {
-   "id": "concursobrig-3",
-   "evento": "concursobrig",
-   "categoria": "Capacitación",
-   "titulo": "XVIII Competencia Nacional de Cuadrillas de Rescate",
-   "fecha": "25 nov",
-   "lugar": "Torreón, Coahuila",
-   "descripcion": "La cuadrilla de rescate de Aranzazu participó en la XVIII Competencia Nacional de Cuadrillas de Rescate.",
-   "imagen": "eventos/concursobr4.jpg",
-   "foto": 4,
-   "fotosEvento": 8
-  },
-  {
-   "id": "concursobrig-4",
-   "evento": "concursobrig",
-   "categoria": "Capacitación",
-   "titulo": "XVIII Competencia Nacional de Cuadrillas de Rescate",
-   "fecha": "25 nov",
-   "lugar": "Torreón, Coahuila",
-   "descripcion": "La cuadrilla de rescate de Aranzazu participó en la XVIII Competencia Nacional de Cuadrillas de Rescate.",
-   "imagen": "eventos/concursobr5.jpg",
-   "foto": 5,
-   "fotosEvento": 8
-  },
-  {
-   "id": "concursobrig-5",
-   "evento": "concursobrig",
-   "categoria": "Capacitación",
-   "titulo": "XVIII Competencia Nacional de Cuadrillas de Rescate",
-   "fecha": "25 nov",
-   "lugar": "Torreón, Coahuila",
-   "descripcion": "La cuadrilla de rescate de Aranzazu participó en la XVIII Competencia Nacional de Cuadrillas de Rescate.",
-   "imagen": "eventos/concursobr6.jpg",
-   "foto": 6,
-   "fotosEvento": 8
-  },
-  {
-   "id": "concursobrig-6",
-   "evento": "concursobrig",
-   "categoria": "Capacitación",
-   "titulo": "XVIII Competencia Nacional de Cuadrillas de Rescate",
-   "fecha": "25 nov",
-   "lugar": "Torreón, Coahuila",
-   "descripcion": "La cuadrilla de rescate de Aranzazu participó en la XVIII Competencia Nacional de Cuadrillas de Rescate.",
-   "imagen": "eventos/concursobr7.jpg",
-   "foto": 7,
-   "fotosEvento": 8
-  },
-  {
-   "id": "concursobrig-7",
-   "evento": "concursobrig",
-   "categoria": "Capacitación",
-   "titulo": "XVIII Competencia Nacional de Cuadrillas de Rescate",
-   "fecha": "25 nov",
-   "lugar": "Torreón, Coahuila",
-   "descripcion": "La cuadrilla de rescate de Aranzazu participó en la XVIII Competencia Nacional de Cuadrillas de Rescate.",
-   "imagen": "eventos/concursobr8.jpg",
-   "foto": 8,
-   "fotosEvento": 8
   }
  ],
  "avisosTicker": [
-  "Platica de Seguridad: Valores Cominvi"
+  "Platica de Seguridad: Senales De Lamapara En Interior Mina"
  ],
  "clima": {
   "lugar": "Concepción del Oro",
