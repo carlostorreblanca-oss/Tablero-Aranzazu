@@ -1976,6 +1976,8 @@ function App() {
 
   /* Cintilla: avisos + cumpleaños de hoy generados */
   const tickerItems = useMemo(() => {
+    const soloInv = videosVigentes(data.videos, today).filter(v => v.exclusivo && v.aviso).map(v => v.aviso);
+    if (soloInv.length) return soloInv;
     const t0 = utc(today.y, today.m, today.d);
     const hoy = (data.personal || []).filter(p => { if (!p.cumpleanos) return false; const [mm, dd] = p.cumpleanos.split('-').map(Number); return mm === today.m && dd === today.d; }).map(p => p.nombre);
     /* Avisos con vigencia: aparecen a las 00:00 de 'desde' y se quitan al terminar el día 'hasta' (hora de Zacatecas) */
@@ -1990,7 +1992,7 @@ function App() {
     destacadosVigentes(data.destacados, today).slice().reverse().forEach(d => { if (d.aviso) items.unshift(d.aviso); });
     if (hoy.length) items.splice(1, 0, `Hoy celebramos el cumpleaños de ${hoy.length > 1 ? hoy.slice(0, -1).join(', ') + ' y ' + hoy[hoy.length - 1] : hoy[0]}. ¡Muchas felicidades de parte de toda la familia CoMinVi!`);
     return items;
-  }, [data, today.y, today.m, today.d]);
+  }, [data, today.y, today.m, today.d, today.h, today.mi]);
 
   return html`<${React.Fragment}>
     <div className="viewport" ref=${vp}>
