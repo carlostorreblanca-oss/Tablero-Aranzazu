@@ -5,10 +5,10 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-21 06:32",
+  "actualizado": "2026-12-21 17:32",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1797811437722,
+   "baseDatos": 1797876154904,
    "csvh": "36416c645adf"
   },
   "tema": "dic"
@@ -2435,15 +2435,6 @@
    "puesto": "Ayudante de Operador Minero Continuo",
    "unidad": "Operaciones",
    "cumpleanos": "09-08",
-   "ingreso": "2026-04-09",
-   "foto": ""
-  },
-  {
-   "id": 306,
-   "nombre": "Escobedo Garcia Ricardo",
-   "puesto": "Ayudante de Operador Minero Continuo",
-   "unidad": "Operaciones",
-   "cumpleanos": "02-25",
    "ingreso": "2026-04-09",
    "foto": ""
   },
