@@ -5,10 +5,10 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-23 10:48",
+  "actualizado": "2026-12-23 17:32",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1797984228991,
+   "baseDatos": 1798048996689,
    "csvh": "36416c645adf"
   },
   "tema": "dic"
@@ -716,15 +716,6 @@
    "puesto": "Ayudante de Polvorero",
    "unidad": "Operaciones",
    "cumpleanos": "06-11",
-   "ingreso": "2019-09-27",
-   "foto": ""
-  },
-  {
-   "id": 84,
-   "nombre": "Valdez Barcenas Miguel Eduardo",
-   "puesto": "Operador de Jumbo Anclador",
-   "unidad": "Operaciones",
-   "cumpleanos": "09-15",
    "ingreso": "2019-09-27",
    "foto": ""
   },
