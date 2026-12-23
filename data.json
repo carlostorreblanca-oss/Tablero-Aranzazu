@@ -5,10 +5,10 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-22 10:14",
+  "actualizado": "2026-12-23 06:32",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1797897777223,
+   "baseDatos": 1797984228991,
    "csvh": "36416c645adf"
   },
   "tema": "dic"
@@ -17,36 +17,36 @@
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "22 dic 2026",
-   "diasAcumulados": 21,
+   "corte": "23 dic 2026",
+   "diasAcumulados": 22,
    "total": {
-    "dia": 85,
-    "acum": 2853,
+    "dia": 86,
+    "acum": 2951,
     "meta": 4892,
-    "plan": 3314,
-    "pctProgramado": 68
+    "plan": 3472,
+    "pctProgramado": 71
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 5,
-     "acum": 73,
+     "dia": 1,
+     "acum": 74,
      "meta": 152,
-     "plan": 103
+     "plan": 108
     },
     {
      "nombre": "Supervisores",
-     "dia": 6,
-     "acum": 395,
+     "dia": 5,
+     "acum": 406,
      "meta": 620,
-     "plan": 420
+     "plan": 440
     },
     {
      "nombre": "Operadores",
-     "dia": 74,
-     "acum": 2385,
+     "dia": 80,
+     "acum": 2471,
      "meta": 4120,
-     "plan": 2791
+     "plan": 2924
     }
    ],
    "toleranciaAmarillo": 5
@@ -3123,15 +3123,6 @@
    "foto": ""
   },
   {
-   "id": 414,
-   "nombre": "Zavala Rodriguez Juan Antonio",
-   "puesto": "Ayudante de Alpha",
-   "unidad": "Operaciones",
-   "cumpleanos": "12-05",
-   "ingreso": "2026-07-30",
-   "foto": ""
-  },
-  {
    "id": 417,
    "nombre": "Saenz Rosales Raul Fernando",
    "puesto": "Operador de Jumbo Lineal",
@@ -3855,7 +3846,7 @@
   }
  ],
  "avisosTicker": [
-  "Platica de Seguridad: Procedimiento Seguro De Trabajo De Barrenacion Con Jumbo"
+  "Platica de Seguridad: Tablero Geomecanico"
  ],
  "clima": {
   "lugar": "Concepción del Oro",
