@@ -5,7 +5,7 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-25 10:47",
+  "actualizado": "2026-12-25 17:32",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
    "baseDatos": 1798154381778,
@@ -3593,7 +3593,7 @@
    "descripcion": "Cena de Nochebuena para el personal en turno, con pechuga cordon bleu, espagueti, puré y verduras.",
    "imagen": "eventos/cenanavida1.jpg",
    "foto": 1,
-   "fotosEvento": 5
+   "fotosEvento": 7
   },
   {
    "id": "cenanavidad-1",
@@ -3605,7 +3605,7 @@
    "descripcion": "Cena de Nochebuena para el personal en turno, con pechuga cordon bleu, espagueti, puré y verduras.",
    "imagen": "eventos/cenanavida2.jpg",
    "foto": 2,
-   "fotosEvento": 5
+   "fotosEvento": 7
   },
   {
    "id": "cenanavidad-2",
@@ -3617,7 +3617,7 @@
    "descripcion": "Cena de Nochebuena para el personal en turno, con pechuga cordon bleu, espagueti, puré y verduras.",
    "imagen": "eventos/cenanavida3.jpg",
    "foto": 3,
-   "fotosEvento": 5
+   "fotosEvento": 7
   },
   {
    "id": "cenanavidad-3",
@@ -3629,7 +3629,7 @@
    "descripcion": "Cena de Nochebuena para el personal en turno, con pechuga cordon bleu, espagueti, puré y verduras.",
    "imagen": "eventos/cenanavida4.jpg",
    "foto": 4,
-   "fotosEvento": 5
+   "fotosEvento": 7
   },
   {
    "id": "cenanavidad-4",
@@ -3641,7 +3641,31 @@
    "descripcion": "Cena de Nochebuena para el personal en turno, con pechuga cordon bleu, espagueti, puré y verduras.",
    "imagen": "eventos/cenanavida5.jpg",
    "foto": 5,
-   "fotosEvento": 5
+   "fotosEvento": 7
+  },
+  {
+   "id": "cenanavidad-5",
+   "evento": "cenanavidad",
+   "categoria": "Celebración",
+   "titulo": "Cena navideña",
+   "fecha": "24 dic",
+   "lugar": "Cabrestante y María Elena",
+   "descripcion": "Cena de Nochebuena para el personal en turno, con pechuga cordon bleu, espagueti, puré y verduras.",
+   "imagen": "eventos/cenanavida6.jpg",
+   "foto": 6,
+   "fotosEvento": 7
+  },
+  {
+   "id": "cenanavidad-6",
+   "evento": "cenanavidad",
+   "categoria": "Celebración",
+   "titulo": "Cena navideña",
+   "fecha": "24 dic",
+   "lugar": "Cabrestante y María Elena",
+   "descripcion": "Cena de Nochebuena para el personal en turno, con pechuga cordon bleu, espagueti, puré y verduras.",
+   "imagen": "eventos/cenanavida7.jpg",
+   "foto": 7,
+   "fotosEvento": 7
   },
   {
    "id": "brigadadic18-0",
