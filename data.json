@@ -4334,6 +4334,19 @@
    "nota": "Solo quienes estén presentes en el evento participan en la rifa de regalos.",
    "exclusivo": true,
    "aviso": "Posada Navideña CoMinVi 2026 · Domingo 27 de diciembre · 4:00 a 9:00 p. m. · Campamento Cabrestante · Comida, música, show, regalos y muchas sorpresas · Solo quienes estén presentes participan en la rifa de regalos · ¡Te esperamos!"
+  },
+  {
+   "id": "navidad-2026",
+   "video": "eventos/navidad-2026.mp4",
+   "poster": "eventos/navidad-2026.jpg",
+   "duracion": 60,
+   "segundos": 61,
+   "desde": "2026-12-20T00:00",
+   "hasta": "2026-12-27T20:00",
+   "titulo": "Navidad en interior mina",
+   "centrado": true,
+   "proporcion": "9 / 16",
+   "exclusivo": true
   }
  ]
 }
