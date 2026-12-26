@@ -5,10 +5,10 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-25 17:32",
+  "actualizado": "2026-12-26 06:32",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1798154381778,
+   "baseDatos": 1798243358182,
    "csvh": "36416c645adf"
   },
   "tema": "dic"
@@ -17,36 +17,36 @@
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "23 dic 2026",
-   "diasAcumulados": 22,
+   "corte": "26 dic 2026",
+   "diasAcumulados": 25,
    "total": {
-    "dia": 86,
-    "acum": 2951,
+    "dia": 59,
+    "acum": 3190,
     "meta": 4892,
-    "plan": 3472,
-    "pctProgramado": 71
+    "plan": 3945,
+    "pctProgramado": 81
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 1,
-     "acum": 74,
+     "dia": 3,
+     "acum": 83,
      "meta": 152,
-     "plan": 108
+     "plan": 123
     },
     {
      "nombre": "Supervisores",
-     "dia": 5,
-     "acum": 406,
+     "dia": 18,
+     "acum": 455,
      "meta": 620,
-     "plan": 440
+     "plan": 500
     },
     {
      "nombre": "Operadores",
-     "dia": 80,
-     "acum": 2471,
+     "dia": 38,
+     "acum": 2652,
      "meta": 4120,
-     "plan": 2924
+     "plan": 3323
     }
    ],
    "toleranciaAmarillo": 5
@@ -3825,7 +3825,7 @@
   }
  ],
  "avisosTicker": [
-  "Platica de Seguridad: Parada De Seguridad"
+  "Platica de Seguridad: Ausentismo Laboral"
  ],
  "clima": {
   "lugar": "Concepción del Oro",
