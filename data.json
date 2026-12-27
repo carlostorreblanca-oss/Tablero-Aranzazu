@@ -5,10 +5,10 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-26 08:21",
+  "actualizado": "2026-12-27 06:32",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1798243358182,
+   "baseDatos": 1798329782964,
    "csvh": "36416c645adf"
   },
   "tema": "dic"
@@ -17,36 +17,36 @@
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "26 dic 2026",
-   "diasAcumulados": 25,
+   "corte": "27 dic 2026",
+   "diasAcumulados": 26,
    "total": {
-    "dia": 59,
-    "acum": 3190,
+    "dia": 85,
+    "acum": 3390,
     "meta": 4892,
-    "plan": 3945,
-    "pctProgramado": 81
+    "plan": 4103,
+    "pctProgramado": 84
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 3,
-     "acum": 83,
+     "dia": 7,
+     "acum": 94,
      "meta": 152,
-     "plan": 123
+     "plan": 127
     },
     {
      "nombre": "Supervisores",
-     "dia": 18,
-     "acum": 455,
+     "dia": 10,
+     "acum": 570,
      "meta": 620,
-     "plan": 500
+     "plan": 520
     },
     {
      "nombre": "Operadores",
-     "dia": 38,
-     "acum": 2652,
+     "dia": 68,
+     "acum": 2726,
      "meta": 4120,
-     "plan": 3323
+     "plan": 3455
     }
    ],
    "toleranciaAmarillo": 5
@@ -2196,15 +2196,6 @@
    "foto": ""
   },
   {
-   "id": 271,
-   "nombre": "Rodriguez Galvan Diego Misael",
-   "puesto": "Perforista Maquina de Pierna",
-   "unidad": "Operaciones",
-   "cumpleanos": "11-13",
-   "ingreso": "2025-12-01",
-   "foto": ""
-  },
-  {
    "id": 273,
    "nombre": "Briones Ledezma Pedro Antonio",
    "puesto": "Ayudante de Voladuras",
@@ -3825,7 +3816,8 @@
   }
  ],
  "avisosTicker": [
-  "Platica de Seguridad: Ausentismo Laboral"
+  "Hoy: Campaña de amacice",
+  "Platica de Seguridad: CCRM Desprendimiento De Roca (Controles Criticos)"
  ],
  "clima": {
   "lugar": "Concepción del Oro",
