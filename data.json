@@ -5,7 +5,7 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-27 06:32",
+  "actualizado": "2026-12-27 09:32",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
    "baseDatos": 1798329782964,
@@ -3580,11 +3580,11 @@
    "categoria": "Celebración",
    "titulo": "Cena navideña",
    "fecha": "24 dic",
-   "lugar": "Cabrestante y María Elena",
+   "lugar": "Cabrestante, María Elena e interior mina",
    "descripcion": "Cena de Nochebuena para el personal en turno, con pechuga cordon bleu, espagueti, puré y verduras.",
-   "imagen": "eventos/cenanavida1.jpg",
+   "imagen": "eventos/cenanavida76.jpg",
    "foto": 1,
-   "fotosEvento": 7
+   "fotosEvento": 8
   },
   {
    "id": "cenanavidad-1",
@@ -3592,11 +3592,11 @@
    "categoria": "Celebración",
    "titulo": "Cena navideña",
    "fecha": "24 dic",
-   "lugar": "Cabrestante y María Elena",
+   "lugar": "Cabrestante, María Elena e interior mina",
    "descripcion": "Cena de Nochebuena para el personal en turno, con pechuga cordon bleu, espagueti, puré y verduras.",
-   "imagen": "eventos/cenanavida2.jpg",
+   "imagen": "eventos/cenanavida3.jpg",
    "foto": 2,
-   "fotosEvento": 7
+   "fotosEvento": 8
   },
   {
    "id": "cenanavidad-2",
@@ -3604,11 +3604,11 @@
    "categoria": "Celebración",
    "titulo": "Cena navideña",
    "fecha": "24 dic",
-   "lugar": "Cabrestante y María Elena",
+   "lugar": "Cabrestante, María Elena e interior mina",
    "descripcion": "Cena de Nochebuena para el personal en turno, con pechuga cordon bleu, espagueti, puré y verduras.",
-   "imagen": "eventos/cenanavida3.jpg",
+   "imagen": "eventos/cenanavida5.jpg",
    "foto": 3,
-   "fotosEvento": 7
+   "fotosEvento": 8
   },
   {
    "id": "cenanavidad-3",
@@ -3616,11 +3616,11 @@
    "categoria": "Celebración",
    "titulo": "Cena navideña",
    "fecha": "24 dic",
-   "lugar": "Cabrestante y María Elena",
+   "lugar": "Cabrestante, María Elena e interior mina",
    "descripcion": "Cena de Nochebuena para el personal en turno, con pechuga cordon bleu, espagueti, puré y verduras.",
    "imagen": "eventos/cenanavida4.jpg",
    "foto": 4,
-   "fotosEvento": 7
+   "fotosEvento": 8
   },
   {
    "id": "cenanavidad-4",
@@ -3628,11 +3628,11 @@
    "categoria": "Celebración",
    "titulo": "Cena navideña",
    "fecha": "24 dic",
-   "lugar": "Cabrestante y María Elena",
+   "lugar": "Cabrestante, María Elena e interior mina",
    "descripcion": "Cena de Nochebuena para el personal en turno, con pechuga cordon bleu, espagueti, puré y verduras.",
-   "imagen": "eventos/cenanavida5.jpg",
+   "imagen": "eventos/cenanavida9.jpg",
    "foto": 5,
-   "fotosEvento": 7
+   "fotosEvento": 8
   },
   {
    "id": "cenanavidad-5",
@@ -3640,11 +3640,11 @@
    "categoria": "Celebración",
    "titulo": "Cena navideña",
    "fecha": "24 dic",
-   "lugar": "Cabrestante y María Elena",
+   "lugar": "Cabrestante, María Elena e interior mina",
    "descripcion": "Cena de Nochebuena para el personal en turno, con pechuga cordon bleu, espagueti, puré y verduras.",
-   "imagen": "eventos/cenanavida6.jpg",
+   "imagen": "eventos/cenanavida7.jpg",
    "foto": 6,
-   "fotosEvento": 7
+   "fotosEvento": 8
   },
   {
    "id": "cenanavidad-6",
@@ -3652,11 +3652,23 @@
    "categoria": "Celebración",
    "titulo": "Cena navideña",
    "fecha": "24 dic",
-   "lugar": "Cabrestante y María Elena",
+   "lugar": "Cabrestante, María Elena e interior mina",
    "descripcion": "Cena de Nochebuena para el personal en turno, con pechuga cordon bleu, espagueti, puré y verduras.",
-   "imagen": "eventos/cenanavida7.jpg",
+   "imagen": "eventos/cenanavida12.jpg",
    "foto": 7,
-   "fotosEvento": 7
+   "fotosEvento": 8
+  },
+  {
+   "id": "cenanavidad-7",
+   "evento": "cenanavidad",
+   "categoria": "Celebración",
+   "titulo": "Cena navideña",
+   "fecha": "24 dic",
+   "lugar": "Cabrestante, María Elena e interior mina",
+   "descripcion": "Cena de Nochebuena para el personal en turno, con pechuga cordon bleu, espagueti, puré y verduras.",
+   "imagen": "eventos/cenanavida16.jpg",
+   "foto": 8,
+   "fotosEvento": 8
   },
   {
    "id": "brigadadic18-0",
@@ -3666,9 +3678,9 @@
    "fecha": "18 dic",
    "lugar": "Sala de capacitación",
    "descripcion": "Sesión de capacitación para la brigada de emergencia sobre la NOM-002-STPS-2010, prevención y combate de incendios.",
-   "imagen": "eventos/brigadadic1.jpg",
+   "imagen": "eventos/brigadadic4.jpg",
    "foto": 1,
-   "fotosEvento": 5
+   "fotosEvento": 4
   },
   {
    "id": "brigadadic18-1",
@@ -3680,7 +3692,7 @@
    "descripcion": "Sesión de capacitación para la brigada de emergencia sobre la NOM-002-STPS-2010, prevención y combate de incendios.",
    "imagen": "eventos/brigadadic2.jpg",
    "foto": 2,
-   "fotosEvento": 5
+   "fotosEvento": 4
   },
   {
    "id": "brigadadic18-2",
@@ -3690,9 +3702,9 @@
    "fecha": "18 dic",
    "lugar": "Sala de capacitación",
    "descripcion": "Sesión de capacitación para la brigada de emergencia sobre la NOM-002-STPS-2010, prevención y combate de incendios.",
-   "imagen": "eventos/brigadadic3.jpg",
+   "imagen": "eventos/brigadadic1.jpg",
    "foto": 3,
-   "fotosEvento": 5
+   "fotosEvento": 4
   },
   {
    "id": "brigadadic18-3",
@@ -3702,21 +3714,9 @@
    "fecha": "18 dic",
    "lugar": "Sala de capacitación",
    "descripcion": "Sesión de capacitación para la brigada de emergencia sobre la NOM-002-STPS-2010, prevención y combate de incendios.",
-   "imagen": "eventos/brigadadic4.jpg",
+   "imagen": "eventos/brigadadic3.jpg",
    "foto": 4,
-   "fotosEvento": 5
-  },
-  {
-   "id": "brigadadic18-4",
-   "evento": "brigadadic18",
-   "categoria": "Capacitación",
-   "titulo": "Brigada de emergencia: prevención y combate de incendios",
-   "fecha": "18 dic",
-   "lugar": "Sala de capacitación",
-   "descripcion": "Sesión de capacitación para la brigada de emergencia sobre la NOM-002-STPS-2010, prevención y combate de incendios.",
-   "imagen": "eventos/brigadadic5.jpg",
-   "foto": 5,
-   "fotosEvento": 5
+   "fotosEvento": 4
   },
   {
    "id": "comiterosa-0",
@@ -3728,7 +3728,7 @@
    "descripcion": "Capacitación para las mujeres del proyecto y reunión para conformar el Comité Rosa, con presentación sobre el origen y la evolución de la equidad.",
    "imagen": "eventos/comiterosa1.jpg",
    "foto": 1,
-   "fotosEvento": 4
+   "fotosEvento": 3
   },
   {
    "id": "comiterosa-1",
@@ -3740,7 +3740,7 @@
    "descripcion": "Capacitación para las mujeres del proyecto y reunión para conformar el Comité Rosa, con presentación sobre el origen y la evolución de la equidad.",
    "imagen": "eventos/comiterosa2.jpg",
    "foto": 2,
-   "fotosEvento": 4
+   "fotosEvento": 3
   },
   {
    "id": "comiterosa-2",
@@ -3752,19 +3752,7 @@
    "descripcion": "Capacitación para las mujeres del proyecto y reunión para conformar el Comité Rosa, con presentación sobre el origen y la evolución de la equidad.",
    "imagen": "eventos/comiterosa3.jpg",
    "foto": 3,
-   "fotosEvento": 4
-  },
-  {
-   "id": "comiterosa-3",
-   "evento": "comiterosa",
-   "categoria": "Capacitación",
-   "titulo": "Reunión para la conformación del Comité Rosa",
-   "fecha": "18 dic",
-   "lugar": "Sala de Pueble",
-   "descripcion": "Capacitación para las mujeres del proyecto y reunión para conformar el Comité Rosa, con presentación sobre el origen y la evolución de la equidad.",
-   "imagen": "eventos/comiterosa4.jpg",
-   "foto": 4,
-   "fotosEvento": 4
+   "fotosEvento": 3
   },
   {
    "id": "turnodic07-0",
@@ -3774,9 +3762,9 @@
    "fecha": "7 dic",
    "lugar": "Comedor del proyecto",
    "descripcion": "Comida en el comedor por el cambio de turno, con hamburguesa de arrachera, papas y refresco para el personal.",
-   "imagen": "eventos/turnodic071.jpg",
+   "imagen": "eventos/turnodic072.jpg",
    "foto": 1,
-   "fotosEvento": 4
+   "fotosEvento": 2
   },
   {
    "id": "turnodic07-1",
@@ -3786,33 +3774,9 @@
    "fecha": "7 dic",
    "lugar": "Comedor del proyecto",
    "descripcion": "Comida en el comedor por el cambio de turno, con hamburguesa de arrachera, papas y refresco para el personal.",
-   "imagen": "eventos/turnodic072.jpg",
-   "foto": 2,
-   "fotosEvento": 4
-  },
-  {
-   "id": "turnodic07-2",
-   "evento": "turnodic07",
-   "categoria": "Convivencia",
-   "titulo": "Comida de cambio de turno · hamburguesa de arrachera",
-   "fecha": "7 dic",
-   "lugar": "Comedor del proyecto",
-   "descripcion": "Comida en el comedor por el cambio de turno, con hamburguesa de arrachera, papas y refresco para el personal.",
-   "imagen": "eventos/turnodic073.jpg",
-   "foto": 3,
-   "fotosEvento": 4
-  },
-  {
-   "id": "turnodic07-3",
-   "evento": "turnodic07",
-   "categoria": "Convivencia",
-   "titulo": "Comida de cambio de turno · hamburguesa de arrachera",
-   "fecha": "7 dic",
-   "lugar": "Comedor del proyecto",
-   "descripcion": "Comida en el comedor por el cambio de turno, con hamburguesa de arrachera, papas y refresco para el personal.",
    "imagen": "eventos/turnodic074.jpg",
-   "foto": 4,
-   "fotosEvento": 4
+   "foto": 2,
+   "fotosEvento": 2
   }
  ],
  "avisosTicker": [
