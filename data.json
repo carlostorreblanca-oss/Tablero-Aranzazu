@@ -5,10 +5,10 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-27 10:41",
+  "actualizado": "2026-12-28 06:26",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1798329782964,
+   "baseDatos": 1798416264761,
    "csvh": "36416c645adf"
   },
   "tema": "dic"
@@ -3575,6 +3575,102 @@
  ],
  "eventosFotos": [
   {
+   "id": "posada-0",
+   "evento": "posada",
+   "categoria": "Celebración",
+   "titulo": "Posada Navideña CoMinVi 2026",
+   "fecha": "27 dic",
+   "lugar": "Campamento Cabrestante",
+   "descripcion": "Posada navideña del personal de Aranzazu en la cancha de Cabrestante, con tacos, botana y convivencia bajo las carpas.",
+   "imagen": "eventos/posada1.jpg",
+   "foto": 1,
+   "fotosEvento": 8
+  },
+  {
+   "id": "posada-1",
+   "evento": "posada",
+   "categoria": "Celebración",
+   "titulo": "Posada Navideña CoMinVi 2026",
+   "fecha": "27 dic",
+   "lugar": "Campamento Cabrestante",
+   "descripcion": "Posada navideña del personal de Aranzazu en la cancha de Cabrestante, con tacos, botana y convivencia bajo las carpas.",
+   "imagen": "eventos/posada2.jpg",
+   "foto": 2,
+   "fotosEvento": 8
+  },
+  {
+   "id": "posada-2",
+   "evento": "posada",
+   "categoria": "Celebración",
+   "titulo": "Posada Navideña CoMinVi 2026",
+   "fecha": "27 dic",
+   "lugar": "Campamento Cabrestante",
+   "descripcion": "Posada navideña del personal de Aranzazu en la cancha de Cabrestante, con tacos, botana y convivencia bajo las carpas.",
+   "imagen": "eventos/posada3.jpg",
+   "foto": 3,
+   "fotosEvento": 8
+  },
+  {
+   "id": "posada-3",
+   "evento": "posada",
+   "categoria": "Celebración",
+   "titulo": "Posada Navideña CoMinVi 2026",
+   "fecha": "27 dic",
+   "lugar": "Campamento Cabrestante",
+   "descripcion": "Posada navideña del personal de Aranzazu en la cancha de Cabrestante, con tacos, botana y convivencia bajo las carpas.",
+   "imagen": "eventos/posada4.jpg",
+   "foto": 4,
+   "fotosEvento": 8
+  },
+  {
+   "id": "posada-4",
+   "evento": "posada",
+   "categoria": "Celebración",
+   "titulo": "Posada Navideña CoMinVi 2026",
+   "fecha": "27 dic",
+   "lugar": "Campamento Cabrestante",
+   "descripcion": "Posada navideña del personal de Aranzazu en la cancha de Cabrestante, con tacos, botana y convivencia bajo las carpas.",
+   "imagen": "eventos/posada5.jpg",
+   "foto": 5,
+   "fotosEvento": 8
+  },
+  {
+   "id": "posada-5",
+   "evento": "posada",
+   "categoria": "Celebración",
+   "titulo": "Posada Navideña CoMinVi 2026",
+   "fecha": "27 dic",
+   "lugar": "Campamento Cabrestante",
+   "descripcion": "Posada navideña del personal de Aranzazu en la cancha de Cabrestante, con tacos, botana y convivencia bajo las carpas.",
+   "imagen": "eventos/posada6.jpg",
+   "foto": 6,
+   "fotosEvento": 8
+  },
+  {
+   "id": "posada-6",
+   "evento": "posada",
+   "categoria": "Celebración",
+   "titulo": "Posada Navideña CoMinVi 2026",
+   "fecha": "27 dic",
+   "lugar": "Campamento Cabrestante",
+   "descripcion": "Posada navideña del personal de Aranzazu en la cancha de Cabrestante, con tacos, botana y convivencia bajo las carpas.",
+   "imagen": "eventos/posada7.jpg",
+   "foto": 7,
+   "fotosEvento": 8
+  },
+  {
+   "id": "posada-7",
+   "evento": "posada",
+   "categoria": "Celebración",
+   "titulo": "Posada Navideña CoMinVi 2026",
+   "fecha": "27 dic",
+   "lugar": "Campamento Cabrestante",
+   "descripcion": "Posada navideña del personal de Aranzazu en la cancha de Cabrestante, con tacos, botana y convivencia bajo las carpas.",
+   "imagen": "eventos/posada8.jpg",
+   "foto": 8,
+   "fotosEvento": 8
+  },
+  {
    "id": "cenanavidad-0",
    "evento": "cenanavidad",
    "categoria": "Celebración",
@@ -3753,35 +3849,10 @@
    "imagen": "eventos/comiterosa3.jpg",
    "foto": 3,
    "fotosEvento": 3
-  },
-  {
-   "id": "turnodic07-0",
-   "evento": "turnodic07",
-   "categoria": "Convivencia",
-   "titulo": "Comida de cambio de turno · hamburguesa de arrachera",
-   "fecha": "7 dic",
-   "lugar": "Comedor del proyecto",
-   "descripcion": "Comida en el comedor por el cambio de turno, con hamburguesa de arrachera, papas y refresco para el personal.",
-   "imagen": "eventos/turnodic072.jpg",
-   "foto": 1,
-   "fotosEvento": 2
-  },
-  {
-   "id": "turnodic07-1",
-   "evento": "turnodic07",
-   "categoria": "Convivencia",
-   "titulo": "Comida de cambio de turno · hamburguesa de arrachera",
-   "fecha": "7 dic",
-   "lugar": "Comedor del proyecto",
-   "descripcion": "Comida en el comedor por el cambio de turno, con hamburguesa de arrachera, papas y refresco para el personal.",
-   "imagen": "eventos/turnodic074.jpg",
-   "foto": 2,
-   "fotosEvento": 2
   }
  ],
  "avisosTicker": [
-  "Hoy: Campaña de amacice",
-  "Platica de Seguridad: CCRM Desprendimiento De Roca (Controles Criticos)"
+  "Platica de Seguridad: Procedimiento Seguro De Trabajo De Mantenimiento Preventivo Y Correctivo Maquinaria Pesada"
  ],
  "clima": {
   "lugar": "Concepción del Oro",
