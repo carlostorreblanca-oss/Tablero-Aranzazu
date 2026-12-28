@@ -302,15 +302,15 @@ button{font:inherit;color:inherit}
 .res-head .eyebrow{flex:none;font-size:15px}
 .res-head .corte{margin-left:auto;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .res-head .fecha-chip{font-size:15px;padding:5px 11px}
-.res-tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:12px}
-.rt{display:grid;row-gap:7px;min-width:0;padding-right:12px;border-right:1px solid var(--line)}
+.res-tiles{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr) minmax(0,1.3fr) minmax(0,1.05fr) minmax(0,.95fr);column-gap:12px}
+.rt{display:grid;grid-template-columns:minmax(0,1fr);row-gap:7px;min-width:0;padding-right:12px;border-right:1px solid var(--line)}
 .rt:last-child{border-right:0;padding-right:0}
 .rt-k{display:grid;row-gap:4px;font:600 15px/1 var(--f-body);color:var(--fg);text-transform:uppercase;letter-spacing:.06em;white-space:nowrap;overflow:hidden}
 .rt-k i{font-style:normal;font-size:12px;color:var(--ink);letter-spacing:.12em;overflow:hidden;text-overflow:ellipsis}
 .rt-v{display:flex;align-items:baseline;justify-content:space-between;gap:6px}
 .rt-v b{font:800 28px/0.9 var(--f-display);white-space:nowrap}
-.rt-v b small{font-size:18px;margin-left:3px;color:var(--muted)}
-.rt-p{font:800 19px/1 var(--f-display)}
+.rt-v b small{font-size:.64em;margin-left:3px;color:var(--muted)}
+.rt-p{font:800 18px/1 var(--f-display);white-space:nowrap}
 .rt-p.pend{font:700 13px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border:1px dashed var(--line);border-radius:99px;padding:5px 9px}
 .rt-p.ok{color:var(--ok-ink)}.rt-p.warn{color:var(--warn-ink)}.rt-p.bad{color:var(--bad-ink)}
 .rt .bar{height:9px}.rt .bar .pace{top:-4px;bottom:-4px}
@@ -1666,7 +1666,18 @@ function Results({ res, today }) {
     T('Desarrollo', f1(m.desarrollo), 'm', m.desarrollo, m.planDesarrollo, `Plan ${f1(m.planDesarrollo)} m · ${sg(m.desarrollo - m.planDesarrollo)}${f1(Math.abs(m.desarrollo - m.planDesarrollo))} m`, mesN + ' acumulado'),
     d.disparosPlan ? T('Disparos', `${d.disparos} de ${d.disparosPlan}`, '', d.disparos, d.disparosPlan, `Relleno RF día ${f0(d.rellenoRF)} · mes ${f0(m.rellenoRF)} m³${(d.rellenoCRF || m.rellenoCRF) ? ' · CRF ' + f0(m.rellenoCRF) + ' m³' : ''}`, 'Día ' + diaN) : null
   ].filter(Boolean);
-  return html`<section className="panel results" aria-label="Resultados operativos">
+  /* Si una cifra no cabe en su columna (p. ej. 6 dígitos), se reduce la letra de esa columna hasta que quepa */
+  const refRes = useRef(null);
+  useLayoutEffect(() => {
+    const el = refRes.current; if (!el) return;
+    el.querySelectorAll('.rt-v').forEach(v => {
+      const b = v.querySelector('b'), q = v.querySelector('.rt-p'); if (!b) return;
+      b.style.fontSize = ''; if (q) q.style.fontSize = '';
+      const disp = v.getBoundingClientRect().width, nec = b.getBoundingClientRect().width + (q ? q.getBoundingClientRect().width + 6 : 0);
+      if (disp > 0 && nec > disp - 2) { const f = Math.max(.6, (disp - 4) / nec); b.style.fontSize = (parseFloat(getComputedStyle(b).fontSize) * f).toFixed(1) + 'px'; if (q) q.style.fontSize = (parseFloat(getComputedStyle(q).fontSize) * f).toFixed(1) + 'px'; }
+    });
+  });
+  return html`<section ref=${refRes} className="panel results" aria-label="Resultados operativos">
     <div className="res-head"><div className="eyebrow"><${Icon} name="pickaxe" size=${20}/>Resultados operativos</div><span className="corte num">toneladas secas · acumulado contra plan al día</span>${res.corte && html`<span className="fecha-chip num">Corte al ${res.corte}</span>`}</div>
     <div className="res-tiles">${tiles.map(x => html`<div className="rt" key=${x.k}>
       <span className="rt-k"><i>${x.per}</i>${x.k}</span>
