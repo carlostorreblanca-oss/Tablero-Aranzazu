@@ -5,10 +5,10 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-28 11:59",
+  "actualizado": "2026-12-29 06:32",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1798416264761,
+   "baseDatos": 1798502659166,
    "csvh": "36416c645adf"
   },
   "tema": "dic"
@@ -17,36 +17,36 @@
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "28 dic 2026",
-   "diasAcumulados": 27,
+   "corte": "29 dic 2026",
+   "diasAcumulados": 28,
    "total": {
-    "dia": 36,
-    "acum": 3438,
+    "dia": 57,
+    "acum": 3517,
     "meta": 4892,
-    "plan": 4261,
-    "pctProgramado": 87
+    "plan": 4419,
+    "pctProgramado": 90
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 4,
-     "acum": 99,
+     "dia": 1,
+     "acum": 100,
      "meta": 152,
-     "plan": 132
+     "plan": 137
     },
     {
      "nombre": "Supervisores",
-     "dia": 12,
-     "acum": 590,
+     "dia": 10,
+     "acum": 601,
      "meta": 620,
-     "plan": 540
+     "plan": 560
     },
     {
      "nombre": "Operadores",
-     "dia": 20,
-     "acum": 2749,
+     "dia": 46,
+     "acum": 2816,
      "meta": 4120,
-     "plan": 3588
+     "plan": 3721
     }
    ],
    "toleranciaAmarillo": 5
@@ -1872,15 +1872,6 @@
    "foto": ""
   },
   {
-   "id": 230,
-   "nombre": "Hernandez Resendiz Diego",
-   "puesto": "Mecanico",
-   "unidad": "Mantenimiento",
-   "cumpleanos": "04-08",
-   "ingreso": "2025-05-16",
-   "foto": ""
-  },
-  {
    "id": 232,
    "nombre": "Vazquez Parra Cirilo",
    "puesto": "Operador de Trompo",
@@ -2970,15 +2961,6 @@
    "foto": ""
   },
   {
-   "id": 392,
-   "nombre": "Lazarin Castañeda Gloria Alejandra",
-   "puesto": "Auxiliar de Calidad",
-   "unidad": "Calidad",
-   "cumpleanos": "11-16",
-   "ingreso": "2025-10-03",
-   "foto": ""
-  },
-  {
    "id": 393,
    "nombre": "Martinez Villanueva Juan Nieves",
    "puesto": "Supervisor de Mantenimiento",
@@ -3852,7 +3834,7 @@
   }
  ],
  "avisosTicker": [
-  "Platica de Seguridad: Procedimiento Seguro De Trabajo De Mantenimiento Preventivo Y Correctivo Maquinaria Pesada"
+  "Platica de Seguridad: Procedimiento Seguro De Trabajo De Amacice Manual"
  ],
  "clima": {
   "lugar": "Concepción del Oro",
