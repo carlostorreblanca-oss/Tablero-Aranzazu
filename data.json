@@ -5,10 +5,10 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-29 11:02",
+  "actualizado": "2026-12-30 06:32",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1798502659166,
+   "baseDatos": 1798588994619,
    "csvh": "36416c645adf"
   },
   "tema": "dic"
@@ -17,36 +17,36 @@
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "29 dic 2026",
-   "diasAcumulados": 28,
+   "corte": "30 dic 2026",
+   "diasAcumulados": 29,
    "total": {
-    "dia": 57,
-    "acum": 3517,
+    "dia": 74,
+    "acum": 3604,
     "meta": 4892,
-    "plan": 4419,
-    "pctProgramado": 90
+    "plan": 4576,
+    "pctProgramado": 94
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 1,
-     "acum": 100,
+     "dia": 3,
+     "acum": 103,
      "meta": 152,
-     "plan": 137
+     "plan": 142
     },
     {
      "nombre": "Supervisores",
-     "dia": 10,
-     "acum": 601,
+     "dia": 21,
+     "acum": 625,
      "meta": 620,
-     "plan": 560
+     "plan": 580
     },
     {
      "nombre": "Operadores",
-     "dia": 46,
-     "acum": 2816,
+     "dia": 50,
+     "acum": 2876,
      "meta": 4120,
-     "plan": 3721
+     "plan": 3854
     }
    ],
    "toleranciaAmarillo": 5
@@ -3834,7 +3834,7 @@
   }
  ],
  "avisosTicker": [
-  "Platica de Seguridad: Procedimiento Seguro De Trabajo De Amacice Manual"
+  "Platica de Seguridad: Nom-036-1-Stps-2018 Manejo Manual De Cargas"
  ],
  "clima": {
   "lugar": "Concepción del Oro",
