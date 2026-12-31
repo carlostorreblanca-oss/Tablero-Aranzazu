@@ -5,7 +5,7 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-31 06:32",
+  "actualizado": "2026-12-31 09:32",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
    "baseDatos": 1798675372384,
@@ -3885,11 +3885,12 @@
  ],
  "capacitacion": {
   "activo": true,
-  "archivo": "20261114.xlsx",
+  "archivo": "20261231.xlsx",
   "titulo": "Programa de habilidades por vencer",
   "lugar": "Sala de Capacitación, a un costado del almacén",
   "hora": "7:00",
   "capacitadores": [
+   "Ernesto Hernández",
    "Adrián Fonseca"
   ],
   "notaNoche": "Noche: cambia a turno de día",
@@ -3898,182 +3899,198 @@
   "minCapacitacion": 4,
   "lista": [
    {
-    "idBase": 211,
-    "nombre": "Núñez de la Rosa Juan Gregorio",
-    "puesto": "Ayudante de mecánico",
-    "habilidades": [
-     "Bloqueo de energía"
-    ],
-    "cuadrilla": "dia",
-    "fecha": "2026-11-15",
-    "hora": "",
-    "cambiaTurno": false
-   },
-   {
-    "idBase": 159,
-    "nombre": "Torres Mendoza Roberto",
-    "puesto": "Operador de bajo perfil",
-    "habilidades": [
-     "Bloqueo de energía"
-    ],
-    "cuadrilla": "dia",
-    "fecha": "2026-11-15",
-    "hora": "",
-    "cambiaTurno": false
-   },
-   {
-    "idBase": 353,
-    "nombre": "Vallejo García Hugo",
-    "puesto": "Superv. eléctrico",
-    "habilidades": [
-     "Bloqueo de energía"
-    ],
-    "cuadrilla": "dia",
-    "fecha": "2026-11-15",
-    "hora": "",
-    "cambiaTurno": false
-   },
-   {
-    "idBase": 159,
-    "nombre": "Torres Mendoza Roberto",
-    "puesto": "Operador de bajo perfil",
-    "habilidades": [
-     "Operación cbp"
-    ],
-    "cuadrilla": "dia",
-    "fecha": "2026-11-16",
-    "hora": "",
-    "cambiaTurno": false
-   },
-   {
-    "idBase": 208,
-    "nombre": "Pinales Ubario Jesús Alfredo",
-    "puesto": "Operador de retroexcav.",
-    "habilidades": [
-     "Bloqueo de energía"
-    ],
-    "cuadrilla": "noche",
-    "fecha": "2026-11-15",
-    "hora": "",
-    "cambiaTurno": true
-   },
-   {
-    "idBase": 105,
-    "nombre": "Verdin Arango Fortino",
-    "puesto": "Mecánico",
-    "habilidades": [
-     "Bloqueo de energía"
-    ],
-    "cuadrilla": "noche",
-    "fecha": "2026-11-15",
-    "hora": "",
-    "cambiaTurno": true
-   },
-   {
-    "idBase": 349,
-    "nombre": "Ramírez Bueno Ángel",
-    "puesto": "Supervisor eléctrico",
-    "habilidades": [
-     "Trabajo caliente"
-    ],
-    "cuadrilla": "noche",
-    "fecha": "2026-11-15",
-    "hora": "",
-    "cambiaTurno": true
-   },
-   {
-    "idBase": 52,
-    "nombre": "Raudales Iñiguez Josue",
-    "puesto": "Soldador",
-    "habilidades": [
-     "Trabajo caliente"
-    ],
-    "cuadrilla": "noche",
-    "fecha": "2026-11-15",
-    "hora": "",
-    "cambiaTurno": true
-   },
-   {
-    "idBase": 184,
-    "nombre": "Gallegos Escobedo Ismael",
-    "puesto": "Ayudante de j. anclador",
-    "habilidades": [
-     "Manejo explosivos"
-    ],
-    "cuadrilla": "noche",
-    "fecha": "2026-11-16",
-    "hora": "",
-    "cambiaTurno": true
-   },
-   {
-    "idBase": 126,
-    "nombre": "Hernández Escobedo Jesús Manuel",
-    "puesto": "Ayudante general",
-    "habilidades": [
-     "Manejo explosivos"
-    ],
-    "cuadrilla": "noche",
-    "fecha": "2026-11-16",
-    "hora": "",
-    "cambiaTurno": true
-   },
-   {
-    "idBase": 208,
-    "nombre": "Pinales Ubario Jesús Alfredo",
-    "puesto": "Operador de retroexcav.",
-    "habilidades": [
-     "Operación de retroexcav."
-    ],
-    "cuadrilla": "noche",
-    "fecha": "2026-11-17",
-    "hora": "",
-    "cambiaTurno": true
-   },
-   {
-    "idBase": 210,
-    "nombre": "Cepeda Coronado Iván",
+    "idBase": 155,
+    "nombre": "Rodríguez Mejia Nestor Daniel",
     "puesto": "Ayudante de j. anclador",
     "habilidades": [
      "Bloqueo de energía"
     ],
     "cuadrilla": "dia",
-    "fecha": "2026-11-18",
+    "fecha": "2027-01-02",
     "hora": "",
     "cambiaTurno": false
    },
    {
-    "idBase": 199,
-    "nombre": "Arenas Macias Víctor Hugo",
-    "puesto": "Soldador",
+    "idBase": 44,
+    "nombre": "Rodríguez Mendoza Agustín",
+    "puesto": "Oficial voladuras",
     "habilidades": [
      "Trabajo en altura"
     ],
     "cuadrilla": "dia",
-    "fecha": "2026-11-18",
+    "fecha": "2027-01-02",
     "hora": "",
     "cambiaTurno": false
    },
    {
-    "idBase": 40,
-    "nombre": "Alday Miranda José Miguel",
-    "puesto": "Ayudante de j. anclador",
+    "idBase": 146,
+    "nombre": "Vallejo Frias Jan Carlos",
+    "puesto": "Ayudante general",
     "habilidades": [
-     "Operación de j. anclador"
+     "Trabajo en altura"
     ],
     "cuadrilla": "dia",
-    "fecha": "2026-11-19",
+    "fecha": "2027-01-02",
     "hora": "",
     "cambiaTurno": false
    },
    {
-    "idBase": 12,
-    "nombre": "Méndez Zamacona Juan Eduardo",
-    "puesto": "Operador de retroexcav.",
+    "idBase": 161,
+    "nombre": "Escareño Vázquez Miguel Ángel",
+    "puesto": "Operador de trompo",
     "habilidades": [
-     "Operación de telehandler"
+     "Espacio confinado"
     ],
     "cuadrilla": "dia",
-    "fecha": "2026-11-20",
+    "fecha": "2027-01-02",
+    "hora": "",
+    "cambiaTurno": false
+   },
+   {
+    "idBase": 26,
+    "nombre": "Galaviz Regalado Nicolas Roberto",
+    "puesto": "Operador de bajo perfil",
+    "habilidades": [
+     "Bloqueo de energía"
+    ],
+    "cuadrilla": "noche",
+    "fecha": "2027-01-02",
+    "hora": "",
+    "cambiaTurno": true
+   },
+   {
+    "idBase": 30,
+    "nombre": "Guzmán Ortega Jesús",
+    "puesto": "Operador de trompo",
+    "habilidades": [
+     "Bloqueo de energía"
+    ],
+    "cuadrilla": "noche",
+    "fecha": "2027-01-02",
+    "hora": "",
+    "cambiaTurno": true
+   },
+   {
+    "idBase": 213,
+    "nombre": "Resendiz Ramírez Jacinto",
+    "puesto": "Ayudante de jumbo",
+    "habilidades": [
+     "Bloqueo de energía",
+     "Trabajo en altura"
+    ],
+    "cuadrilla": "noche",
+    "fecha": "2027-01-02",
+    "hora": "",
+    "cambiaTurno": true
+   },
+   {
+    "idBase": null,
+    "nombre": "Hernandez Lopez Martin",
+    "puesto": "Almacenista",
+    "habilidades": [
+     "Operación de montocargas"
+    ],
+    "cuadrilla": "noche",
+    "fecha": "2027-01-03",
+    "hora": "",
+    "cambiaTurno": true
+   },
+   {
+    "idBase": 148,
+    "nombre": "Romero Rios Cristian Darinel",
+    "puesto": "Operador de c. volteo",
+    "habilidades": [
+     "Operación de camión volteo"
+    ],
+    "cuadrilla": "noche",
+    "fecha": "2027-01-04",
+    "hora": "",
+    "cambiaTurno": true
+   },
+   {
+    "idBase": 46,
+    "nombre": "Alvarado González Martín",
+    "puesto": "Operador de b. larga",
+    "habilidades": [
+     "Operación raptor"
+    ],
+    "cuadrilla": "noche",
+    "fecha": "2027-01-05",
+    "hora": "",
+    "cambiaTurno": true
+   },
+   {
+    "idBase": 26,
+    "nombre": "Galaviz Regalado Nicolas Roberto",
+    "puesto": "Operador de bajo perfil",
+    "habilidades": [
+     "Operación de camión b.p."
+    ],
+    "cuadrilla": "noche",
+    "fecha": "2027-01-05",
+    "hora": "",
+    "cambiaTurno": true
+   },
+   {
+    "idBase": 338,
+    "nombre": "Hernández Trejo Martín",
+    "puesto": "Superv. b. larga",
+    "habilidades": [
+     "Bloqueo de energía",
+     "Trabajo en altura"
+    ],
+    "cuadrilla": "dia",
+    "fecha": "2027-01-08",
+    "hora": "",
+    "cambiaTurno": false
+   },
+   {
+    "idBase": 212,
+    "nombre": "Aguilar López Francisco",
+    "puesto": "Ayudante de jumbo",
+    "habilidades": [
+     "Bloqueo de energía",
+     "Trabajo en altura"
+    ],
+    "cuadrilla": "dia",
+    "fecha": "2027-01-08",
+    "hora": "",
+    "cambiaTurno": false
+   },
+   {
+    "idBase": 133,
+    "nombre": "Álvarez González Dagoberto",
+    "puesto": "Mecánico",
+    "habilidades": [
+     "Bloqueo de energía",
+     "Trabajo en altura"
+    ],
+    "cuadrilla": "dia",
+    "fecha": "2027-01-08",
+    "hora": "",
+    "cambiaTurno": false
+   },
+   {
+    "idBase": 73,
+    "nombre": "González García Epigmenio",
+    "puesto": "Operador de c. volteo",
+    "habilidades": [
+     "Operación polvorera"
+    ],
+    "cuadrilla": "dia",
+    "fecha": "2027-01-09",
+    "hora": "",
+    "cambiaTurno": false
+   },
+   {
+    "idBase": 1,
+    "nombre": "González Yruz Víctor Manuel",
+    "puesto": "Ayudante de voladuras",
+    "habilidades": [
+     "Manejo de explosivos"
+    ],
+    "cuadrilla": "dia",
+    "fecha": "2027-01-10",
     "hora": "",
     "cambiaTurno": false
    }
