@@ -5,10 +5,10 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-30 08:15",
+  "actualizado": "2026-12-31 06:32",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
-   "baseDatos": 1798588994619,
+   "baseDatos": 1798675372384,
    "csvh": "36416c645adf"
   },
   "tema": "dic"
@@ -17,36 +17,36 @@
   "fechaUltimoAccidente": "2026-01-06",
   "recordDias": 0,
   "ccrm": {
-   "corte": "30 dic 2026",
-   "diasAcumulados": 29,
+   "corte": "31 dic 2026",
+   "diasAcumulados": 30,
    "total": {
-    "dia": 74,
-    "acum": 3604,
+    "dia": 123,
+    "acum": 3730,
     "meta": 4892,
-    "plan": 4576,
-    "pctProgramado": 94
+    "plan": 4734,
+    "pctProgramado": 97
    },
    "niveles": [
     {
      "nombre": "Gerentes",
-     "dia": 3,
-     "acum": 103,
+     "dia": 1,
+     "acum": 107,
      "meta": 152,
-     "plan": 142
+     "plan": 147
     },
     {
      "nombre": "Supervisores",
-     "dia": 21,
-     "acum": 625,
+     "dia": 16,
+     "acum": 641,
      "meta": 620,
-     "plan": 580
+     "plan": 600
     },
     {
      "nombre": "Operadores",
-     "dia": 50,
-     "acum": 2876,
+     "dia": 106,
+     "acum": 2982,
      "meta": 4120,
-     "plan": 3854
+     "plan": 3987
     }
    ],
    "toleranciaAmarillo": 5
@@ -3557,6 +3557,18 @@
  ],
  "eventosFotos": [
   {
+   "id": "cenaanonuevo-0",
+   "evento": "cenaanonuevo",
+   "categoria": "Celebración",
+   "titulo": "Cena de Año Nuevo",
+   "fecha": "31 dic",
+   "lugar": "Comedores Cabrestante y María Elena",
+   "descripcion": "Invitación a la cena de fin de año para el personal de Aranzazu en los comedores de Cabrestante y María Elena.",
+   "imagen": "eventos/cenaanonue1.jpg",
+   "foto": 1,
+   "fotosEvento": 1
+  },
+  {
    "id": "posada-0",
    "evento": "posada",
    "categoria": "Celebración",
@@ -3795,46 +3807,10 @@
    "imagen": "eventos/brigadadic3.jpg",
    "foto": 4,
    "fotosEvento": 4
-  },
-  {
-   "id": "comiterosa-0",
-   "evento": "comiterosa",
-   "categoria": "Capacitación",
-   "titulo": "Reunión para la conformación del Comité Rosa",
-   "fecha": "18 dic",
-   "lugar": "Sala de Pueble",
-   "descripcion": "Capacitación para las mujeres del proyecto y reunión para conformar el Comité Rosa, con presentación sobre el origen y la evolución de la equidad.",
-   "imagen": "eventos/comiterosa1.jpg",
-   "foto": 1,
-   "fotosEvento": 3
-  },
-  {
-   "id": "comiterosa-1",
-   "evento": "comiterosa",
-   "categoria": "Capacitación",
-   "titulo": "Reunión para la conformación del Comité Rosa",
-   "fecha": "18 dic",
-   "lugar": "Sala de Pueble",
-   "descripcion": "Capacitación para las mujeres del proyecto y reunión para conformar el Comité Rosa, con presentación sobre el origen y la evolución de la equidad.",
-   "imagen": "eventos/comiterosa2.jpg",
-   "foto": 2,
-   "fotosEvento": 3
-  },
-  {
-   "id": "comiterosa-2",
-   "evento": "comiterosa",
-   "categoria": "Capacitación",
-   "titulo": "Reunión para la conformación del Comité Rosa",
-   "fecha": "18 dic",
-   "lugar": "Sala de Pueble",
-   "descripcion": "Capacitación para las mujeres del proyecto y reunión para conformar el Comité Rosa, con presentación sobre el origen y la evolución de la equidad.",
-   "imagen": "eventos/comiterosa3.jpg",
-   "foto": 3,
-   "fotosEvento": 3
   }
  ],
  "avisosTicker": [
-  "Platica de Seguridad: Nom-036-1-Stps-2018 Manejo Manual De Cargas"
+  "Platica de Seguridad: Riesgos De Hipertencion"
  ],
  "clima": {
   "lugar": "Concepción del Oro",
