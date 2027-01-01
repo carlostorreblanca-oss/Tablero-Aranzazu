@@ -5,13 +5,13 @@
   "unidad": "Unidad Aranzazu",
   "ubicacion": "Concepción del Oro, Zacatecas",
   "zonaHoraria": "America/Mexico_City",
-  "actualizado": "2026-12-31 09:32",
+  "actualizado": "2027-01-01 06:32",
   "fuenteRH": {
    "tablero": "Tablero RH Aranzazu",
    "baseDatos": 1798675372384,
    "csvh": "36416c645adf"
   },
-  "tema": "dic"
+  "tema": "ene-feb"
  },
  "seguridad": {
   "fechaUltimoAccidente": "2026-01-06",
@@ -3809,9 +3809,7 @@
    "fotosEvento": 4
   }
  ],
- "avisosTicker": [
-  "Platica de Seguridad: Riesgos De Hipertencion"
- ],
+ "avisosTicker": [],
  "clima": {
   "lugar": "Concepción del Oro",
   "actualizado": "2026-10-21 08:00",
